@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 28 de Noviembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>28 de noviembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Anthropic lanza Claude Ship: agentes que revisan, arreglan y aprueban tus PRs</h3>
+      <p class="what">Claude Ship es un sistema de tres agentes para GitHub: Code Review analiza PRs contra el codebase, PR Steward arregla CI roto y merge conflicts, y Claude Approvals valida PRs contra una policy en <code>.claude/approvals.yml</code>. Disponible en planes Team y Enterprise, se activa con <code>/ship</code> desde Claude Code.</p>
+      <p class="why">Si ya usas Claude Code, esto cierra el loop de PR sin salir del terminal &mdash; menos context switching, deploy m&aacute;s r&aacute;pido.</p>
+      <p class="source"><a href="https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/">TechRepublic</a> &bull; <a href="https://dev.to/hassan_devs/claude-ship-the-pull-request-is-getting-an-agent-46cg">DEV Community</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor publica spec oficial de plugins y repositorio de herramientas para devs</h3>
+      <p class="what">Cursor lanz&oacute; especificaciones oficiales de plugins y un repositorio central de herramientas para frameworks, servicios SaaS y developer tools. Esto abre un ecosistema estandarizado para extender el IDE con integraciones de primera clase.</p>
+      <p class="why">Si vendes herramientas dev o tienes un SaaS, ahora puedes crear un plugin oficial de Cursor que tus usuarios instalen directamente.</p>
+      <p class="source"><a href="https://devhunt.org/news/2026-11-28">DevHunt</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Microsoft Agent 365 ya gestiona agentes de terceros desde un solo panel</h3>
+      <p class="what">Agent 365 funciona como control plane unificado para agentes de IA en la empresa. Cada agente recibe un Entra Agent ID propio con gesti&oacute;n de ciclo de vida autom&aacute;tica: expira agentes inactivos y bloquea los marcados como riesgosos. Incluido en Microsoft 365 E7.</p>
+      <p class="why">Para productos B2B con agentes, integrarse al registro de Agent 365 puede ser la puerta de entrada a enterprise.</p>
+      <p class="source"><a href="https://learn.microsoft.com/en-us/microsoft-agent-365/">Microsoft Learn</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Cloudflare lanza Search for Agents: contenido estructurado para agentes sin crawling</h3>
+      <p class="what">Cloudflare introdujo Search for Agents el 25 de noviembre, que permite a agentes de IA encontrar contenido de un sitio en formato estructurado sin necesidad de crawlear. Es una alternativa al scraping para que agentes accedan a datos de sitios web de forma controlada.</p>
+      <p class="why">Si tu producto depende de que agentes consuman datos web, esto te da un canal limpio y autorizado vs. parsear HTML.</p>
+      <p class="source"><a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agent Store</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones t&eacute;cnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google AI Edge: agentes offline en mobile con FunctionGemma de 270M params</h3>
+      <p class="what">Google expandi&oacute; AI Edge Gallery a iOS y agreg&oacute; demos de agentes on-device (Mobile Actions, Tiny Garden). FunctionGemma, un modelo de 270M par&aacute;metros, convierte lenguaje natural en llamadas a funciones locales sin conexi&oacute;n. Todo corre en dispositivo.</p>
+      <p class="why">270M params que hacen function calling offline en m&oacute;vil es exactamente lo que necesitas para features inteligentes que funcionen sin internet en tu app Android.</p>
+      <p class="source"><a href="https://developers.googleblog.com/on-device-function-calling-in-google-ai-edge-gallery/">Google Developers Blog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Vercel Workflow SDK 5.8: ejecuci&oacute;n especulativa reduce overhead entre pasos de agentes</h3>
+      <p class="what">La versi&oacute;n 5.8 del Workflow SDK de Vercel trae un motor reescrito con ejecuci&oacute;n especulativa en pasos retryables. Seg&uacute;n Vercel, reduce significativamente el overhead y costo de compute entre llamadas a modelos en workflows agentes.</p>
+      <p class="why">Si corres agentes multi-step en Vercel, actualizar el SDK puede bajar tus costos de infraestructura sin cambiar c&oacute;digo.</p>
+      <p class="source"><a href="https://vercel.com/docs">Vercel Docs</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Google DeepCrossAttention: routing din&aacute;mico entre capas de transformers</h3>
+      <p class="what">Google Research public&oacute; DeepCrossAttention, una arquitectura transformer que reemplaza conexiones residuales est&aacute;ticas con routing din&aacute;mico aprendido entre capas. Reportan entrenamiento m&aacute;s r&aacute;pido que transformers est&aacute;ndar.</p>
+      <p class="why">A&uacute;n es research, pero si se confirma, modelos futuros podr&iacute;an entrenar m&aacute;s r&aacute;pido = precios m&aacute;s bajos para todos.</p>
+      <p class="source"><a href="https://aitoolly.com/ai-news/2026-11-28">AI Toolly</a></p>
+    </div>
+
+    <!-- EJE 3: Creaci&oacute;n de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Agent Plugins 1.0: est&aacute;ndar abierto de OpenAI, Microsoft, Cursor y Vercel para plugins de agentes</h3>
+      <p class="what">Agent Plugins 1.0 es un formato compartido para que un mismo plugin funcione en Cursor, Copilot, ChatGPT y otros. Incluye Agent Skills y servidores MCP. Google se uni&oacute; al est&aacute;ndar el d&iacute;a del lanzamiento. Los plugins se instalan con <code>/add-plugin</code>.</p>
+      <p class="why">Un solo plugin para todos los AI coding tools = build once, distribute everywhere. Si tienes un dev tool, esto reduce tu esfuerzo de integraci&oacute;n 5x.</p>
+      <p class="source"><a href="https://machineherald.io/article/2026-08/13-openai-amazon-microsoft-cursor-and-vercel-launch-agent-plugins-10-as-google-joins-the-open-standard-on-day-one/">Machine Herald</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Meta Muse se prepara para UK: agente personal con compras y retail integrados</h3>
+      <p class="what">Meta est&aacute; a semanas de lanzar Muse en UK, su agente personal que compra, reserva y negocia por el usuario. Ya est&aacute; en US, M&eacute;xico, Singapur y Jap&oacute;n. En UK incluir&aacute; integraciones con retailers para compras directas desde el agente. 5 bancos brit&aacute;nicos ya bloquearon acceso de agentes a cuentas.</p>
+      <p class="why">Los agentes que compran por el usuario son el nuevo canal de venta &mdash; si tienes un marketplace, necesitas pensar en c&oacute;mo tu plataforma se expone a estos agentes.</p>
+      <p class="source"><a href="https://fourweekmba.com/ai-meta-readies-uk-muse-launch-as-5-uk-banks-block-ai-agents/">FourWeekMBA</a> &bull; <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Meta Blog</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Novedades de Claude y el ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Anthropic reescribi&oacute; la API de Claude en Rust: -70% CPU sin downtime</h3>
+      <p class="what">El 25 de noviembre Anthropic anunci&oacute; que reescribi&oacute; la Claude API en Rust, reduciendo el uso de CPU ~70% sin tiempo de inactividad. La migraci&oacute;n se complet&oacute; en producci&oacute;n de forma transparente.</p>
+      <p class="why">Menos CPU en Anthropic = m&aacute;s headroom para escalar, lo que eventualmente se traduce en mejor latencia y posiblemente mejores precios.</p>
+      <p class="source"><a href="https://www.geeky-gadgets.com/anthropic-claude-november-2026-features/">Geeky Gadgets</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>UK Parliament pide a Anthropic el reporte METR sin redactar antes del 4 de diciembre</h3>
+      <p class="what">Liam Byrne, presidente del comit&eacute; de tecnolog&iacute;a del Parlamento brit&aacute;nico, exige a Anthropic la copia completa del reporte METR sobre aceleraci&oacute;n de I+D con IA dentro de la empresa, m&aacute;s una explicaci&oacute;n de las redacciones. Fecha l&iacute;mite: 4 de diciembre.</p>
+      <p class="why">Se&ntilde;al de que la regulaci&oacute;n de IA se est&aacute; endureciendo en UK &mdash; si construyes sobre Claude, vale la pena monitorear c&oacute;mo Anthropic navega esto.</p>
+      <p class="source"><a href="https://aitoolly.com/ai-news/2026-11-28">AI Toolly</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item">
+      <h3>Fitbit Premium con coach Gemini lidera el mercado de AI health coaching</h3>
+      <p class="what">Seg&uacute;n roundups de noviembre 2026, el coach potenciado por Gemini en Fitbit Premium es actualmente el l&iacute;der en coaching de salud con IA. Google lanz&oacute; una colaboraci&oacute;n con Stephen Curry para el &ldquo;Gemini wellness coach&rdquo; v&iacute;a la app Fitbit.</p>
+      <p class="why">El AI coaching en wearables ya es mainstream &mdash; si construyes en health/fitness, competir&aacute;s contra coaches embebidos en hardware, no solo apps.</p>
+      <p class="source"><a href="https://ness-health.com/blog/ai-health-coaches-compared">Ness Health</a> &bull; <a href="https://misec.net/best-ai-fitness-trackers-with-personalized-health-coaching">MiSec</a></p>
+    </div>
+
+    <footer>
+      <p>Generado autom&aacute;ticamente &bull; Fuentes verificadas al 28 de noviembre de 2026</p>
+      <p>Filtrado para: Android &bull; Marketplaces &bull; Founders t&eacute;cnicos &bull; Senior devs construyendo producto</p>
+    </footer>
+  </div>
+</body>
+</html>
