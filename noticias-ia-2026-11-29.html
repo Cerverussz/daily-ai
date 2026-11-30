@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 29 de Noviembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>29 de noviembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Gemini 4 Carbon abierto a developers: disponible en AI Studio y Android Studio</h3>
+      <p class="what">Google abri&oacute; Gemini 4 Carbon a developers en la API de pago de AI Studio y Android Studio, tras dos semanas restringido a un programa de ciberseguridad. Los suscriptores de AI Ultra tambi&eacute;n lo reciben en la app Gemini y Antigravity.</p>
+      <p class="why">El pricing introductorio de $2/$10 por mill&oacute;n de tokens termina hoy (30 nov); si vas a probarlo para tu app Android o backend, haz lock-in de rates ahora.</p>
+      <p class="source"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers/">Google Blog</a> &bull; <a href="https://techenclave.com/news/items/google-opens-gemini-4-carbon-to-paying-developers">TechEnclave</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Azure AI Gateway llega a GA: gateway multi-proveedor para apps y agentes AI</h3>
+      <p class="what">Microsoft lanz&oacute; Azure AI Gateway como servicio independiente GA (antes era un tier de API Management). Soporta Foundry, Azure OpenAI, Anthropic, Bedrock y Vertex AI con token limits, content safety policies y tool threat protection integrados.</p>
+      <p class="why">Si manejas m&uacute;ltiples proveedores de AI en producci&oacute;n, esto reemplaza el proxy custom que probablemente mantienen a mano con rate limiting y observabilidad incluidos.</p>
+      <p class="source"><a href="https://mc.merill.net/message/AZ580080">Azure Updates</a> &bull; <a href="https://azure.github.io/aigateway/release-notes/">Release Notes</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Mistral Managed Agents (preview) + AWS Nitro Sandboxes para ejecuci&oacute;n aislada</h3>
+      <p class="what">Mistral abri&oacute; Managed Agents en public preview, enfocado en detectar fallos silenciosos en agentes en producci&oacute;n. En paralelo, AWS lanz&oacute; Nitro Sandboxes: entornos aislados donde los agentes pueden ejecutar c&oacute;digo de forma segura.</p>
+      <p class="why">Dos piezas del puzzle de agentes en producci&oacute;n que antes ten&iacute;as que armar t&uacute;: monitoreo de fallos silenciosos y sandboxing de ejecuci&oacute;n.</p>
+      <p class="source"><a href="https://aiagentstore.ai/ai-agent-news/this-week">AI Agent Store</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones t&eacute;cnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; MCP Skills en public beta: los servidores ahora ense&ntilde;an workflows, no solo exponen tools</h3>
+      <p class="what">Anthropic lanz&oacute; Skills over MCP el 24 de noviembre, permitiendo que servidores MCP entreguen instrucciones de workflow estandarizadas junto con sus tools. Tasks (operaciones en background) y Elicitation (pedir input al usuario mid-call) pasaron a GA el mismo d&iacute;a.</p>
+      <p class="why">Si expones un servicio via MCP, ahora puedes guiar al agente sobre c&oacute;mo usar tus tools en secuencia correcta en vez de esperar que lo descubra solo.</p>
+      <p class="source"><a href="https://www.matthewswong.com/en/blog/skills-over-mcp-tasks-elicitation-file-uploads/">Matthew S. Wong</a> &bull; <a href="https://www.kucoin.com/news/flash/anthropic-expands-model-context-protocol-with-skills-in-public-beta">KuCoin News</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Cursor Projects se vuelve multiplayer: agentes coordinados entre equipos</h3>
+      <p class="what">Cursor lanz&oacute; la actualizaci&oacute;n multiplayer para Projects: teammates comparten workspace y sus agentes coordinadores intercambian planes, detectan trabajo superpuesto y marcan dependencias antes de que el c&oacute;digo llegue a un PR. Cada usuario mantiene su coordinator privado sobre una capa de contexto compartido.</p>
+      <p class="why">Para equipos peque&ntilde;os donde 2-3 devs lanzan agentes en paralelo, esto reduce merge conflicts y trabajo duplicado sin necesitar un project manager humano coordinando.</p>
+      <p class="source"><a href="https://fourweekmba.com/ai-cursor-makes-projects-multiplayer-61-days-after-launch/">FourWeekMBA</a> &bull; <a href="https://unite.ai/cursor-adds-team-collaboration-and-agent-handoffs-to-projects">Unite.AI</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Cognition lanza SWE-2 Flash: coding model r&aacute;pido a 200 tok/s y 1/5 del precio</h3>
+      <p class="what">Cognition sac&oacute; SWE-2 Flash, basado en Inkling-Small de Thinking Machines (276B total, 12B activos), como hermano r&aacute;pido y barato de SWE-2. Genera ~200 tokens/segundo, 3x la velocidad de SWE-2 a un quinto del costo. Trial gratuito disponible hasta hoy.</p>
+      <p class="why">Un modelo de coding que corre a 200 tok/s a bajo costo es ideal para pipelines de code review autom&aacute;tico o generaci&oacute;n de tests en CI donde la latencia importa.</p>
+      <p class="source"><a href="https://www.producthunt.com/posts/1304696">Product Hunt</a> &bull; <a href="https://cognition.ai/blog/Research/1">Cognition Blog</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Cursor publica specs oficiales de plugins y repositorio para dev tools</h3>
+      <p class="what">Cursor public&oacute; las especificaciones oficiales de su sistema de plugins junto con un repositorio de plugins para frameworks, herramientas de desarrollo y productos SaaS populares. Es la primera vez que abren formalmente su ecosistema de extensiones.</p>
+      <p class="why">Si vendes una herramienta dev o un SaaS, publicar un plugin de Cursor es el nuevo equivalente a tener una extensi&oacute;n de VS Code: canal directo al developer workflow.</p>
+      <p class="source"><a href="https://devhunt.org/news/2026-11-29">DevHunt</a></p>
+    </div>
+
+    <!-- EJE 3: Creaci&oacute;n de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Product Hunt Nov 29: Voice Cursor, Flashloop y RankDraft &mdash; tools para founders</h3>
+      <p class="what">Destacados del d&iacute;a: Voice Cursor permite controlar tu computador por voz para coding y tareas. Flashloop unifica los principales modelos de AI video e imagen en una sola app. RankDraft es un pipeline de contenido AI con aprobaci&oacute;n humana antes de publicar.</p>
+      <p class="why">Voice Cursor y RankDraft resuelven problemas reales de productividad para solo-founders: input hands-free y content pipeline con quality gate sin contratar editor.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-11-29">StartupCorners</a> &bull; <a href="https://startupcorners.com/digest/product-digest-2026-11-30">StartupCorners (Nov 30)</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Munito AI: API de inferencia en la UE para modelos open-source</h3>
+      <p class="what">Munito AI lanz&oacute; una API de inferencia hospedada exclusivamente en la Uni&oacute;n Europea para correr modelos open-source con compliance GDPR nativo. Apunta a startups y empresas europeas que necesitan soberan&iacute;a de datos sin montar infraestructura propia.</p>
+      <p class="why">Si tu producto tiene usuarios europeos o necesitas data residency en la UE, esto elimina la fricci&oacute;n de hostear modelos open-source t&uacute; mismo.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-11-30">StartupCorners</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Noviembre cargado de Anthropic: Fable 5.2, Meetings, Sheets, Computer Use y m&aacute;s</h3>
+      <p class="what">Anthropic envi&oacute; una r&aacute;faga de features en noviembre: Fable 5.2 (30% m&aacute;s r&aacute;pido, mejor en coding y razonamiento a $8/$40M tokens), Claude Meetings para Google Meet (beta Team/Enterprise), Claude Sheets (250+ funciones, 500K+ celdas), Computer Use (beta Team/Enterprise), e Interactive Connectors para todos los planes.</p>
+      <p class="why">Fable 5.2 es el modelo que probablemente deber&iacute;as usar en producci&oacute;n ahora: mejor relaci&oacute;n velocidad/calidad; Meetings y Sheets abren casos de uso enterprise sin salir del ecosistema Claude.</p>
+      <p class="source"><a href="https://www.sva.com/insights/claudes-busy-november-new-ai-models-seven-artifact-types-and-a-meeting-assistant">SVA Insights</a> &bull; <a href="https://platform.claude.com/docs/en/release-notes/overview">Claude Platform Release Notes</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Enterprise Frontier Safeguards: seguridad avanzada en beta para Claude Platform</h3>
+      <p class="what">Lanzado el 23 de noviembre en beta, disponible en Claude Platform y partners cloud. Ofrece protecciones adicionales para organizaciones que despliegan Claude en entornos enterprise con requerimientos de compliance estrictos.</p>
+      <p class="why">Si est&aacute;s evaluando Claude para un cliente enterprise o un producto B2B regulado, esto remueve una de las objeciones t&iacute;picas de los equipos de seguridad.</p>
+      <p class="source"><a href="https://www.geeky-gadgets.com/anthropic-claude-november-2026-features/">Geeky Gadgets</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Whoop 5 + AI coaching mejorado y Gemini wellness coach con Stephen Curry en Fitbit</h3>
+      <p class="what">Whoop actualiz&oacute; su AI coaching en 2026 usando datos biom&eacute;tricos del Whoop 5 para recomendaciones personalizadas de recovery y entrenamiento. Google lanz&oacute; un wellness coach con Gemini en Fitbit, con Stephen Curry como partner, convirtiendo datos de wearables en planes de acci&oacute;n individualizados.</p>
+      <p class="why">El patr&oacute;n es claro: wearable data + LLM = coaching personalizado; si construyes en sports tech, el moat est&aacute; en la integraci&oacute;n vertical con datos propios, no en el modelo.</p>
+      <p class="source"><a href="https://skycrumbs.com/blog/ai-wellness-coaching-apps-2026">Skycrumbs</a> &bull; <a href="https://smarthealthclubs.com/blog/3-fitness-wellness-trends-that-will-shape-2026/">SmartHealthClubs</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 29/11/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
