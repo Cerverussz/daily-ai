@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 30 de Noviembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>30 de noviembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 4: Claude y Anthropic (lead story) -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Anthropic retrasa su pr&oacute;ximo modelo por seguridad: Dario Amodei pide &ldquo;l&iacute;mites de velocidad&rdquo; para la industria</h3>
+      <p class="what">Dario Amodei anunci&oacute; que Anthropic pospone el preentrenamiento de su pr&oacute;ximo modelo de noviembre a enero (m&iacute;nimo 6 semanas), redirigiendo m&aacute;s de 100 ingenieros a trabajo de alineamiento y seguridad de pesos. Tambi&eacute;n propuso legislaci&oacute;n para que agencias gubernamentales puedan frenar temporalmente el desarrollo de modelos que superen ciertos umbrales de capacidad sin mejoras de seguridad correspondientes.</p>
+      <p class="why">Si dependes de los modelos frontier de Anthropic para tu producto, planifica que el siguiente salto generacional llegar&aacute; en Q1 2027, no antes.</p>
+      <p class="source"><a href="https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development">Bloomberg</a> &bull; <a href="https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414">ABC News</a> &bull; <a href="https://qz.com/anthropic-amodei-ai-speed-limits-training-delay-113026">Quartz</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic retira Sonnet 4.5 y elimina fast mode de Opus 4.8 &mdash; efectivo hoy</h3>
+      <p class="what">claude-sonnet-4-5 llega a su fecha de retiro hoy 30 de noviembre; el reemplazo recomendado es Sonnet 5.5. Tambi&eacute;n se elimina el fast mode de Opus 4.8 (requests con fast mode ahora devuelven error en vez de fallback). Opus 4.5 se retirar&aacute; el 22 de enero de 2027.</p>
+      <p class="why">Si tu backend usa Sonnet 4.5 o Opus 4.8 fast, hoy es el d&iacute;a de migrar o tu servicio se rompe.</p>
+      <p class="source"><a href="https://platform.claude.com/docs/en/resources/model-deprecations">Anthropic Model Deprecations</a> &bull; <a href="https://www.developersdigest.tech/blog/claude-opus-4-8-fast-mode-removal-migrate-opus-5-5-2026">Developers Digest</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic post-IPO: acciones ANT con volatilidad tras debut a $83</h3>
+      <p class="what">Tras su IPO el 18 de noviembre a $83/acci&oacute;n bajo el s&iacute;mbolo ANT, las acciones cayeron ~11% en el segundo d&iacute;a de trading. El anuncio de hoy sobre el retraso del modelo podr&iacute;a a&ntilde;adir presi&oacute;n adicional al precio.</p>
+      <p class="why">Para founders que eval&uacute;an dependencia de proveedor: Anthropic ahora tiene presi&oacute;n p&uacute;blica de accionistas, lo que puede impactar decisiones de pricing y features.</p>
+      <p class="source"><a href="https://www.geeky-gadgets.com/anthropic-claude-november-2026-features/">Geeky Gadgets</a> &bull; <a href="https://releasebot.io/updates/anthropic/claude">Releasebot</a></p>
+    </div>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Unsiloed AI levanta $7.5M para hacer documentos empresariales consumibles por agentes AI</h3>
+      <p class="what">Startup de YC con 7 personas que extrae datos estructurados de tablas, gr&aacute;ficos y layouts complejos en documentos empresariales, con 99.78% de precisi&oacute;n en ~84K data points de documentos financieros. Soporta despliegue on-prem, air-gapped, y desde $0.01/p&aacute;gina.</p>
+      <p class="why">Si tu producto necesita ingerir PDFs o documentos complejos para alimentar agentes, esto resuelve el cuello de botella de parsing que todos terminamos construyendo a mano.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/">TechCrunch</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google mata Jules y consolida todo en Antigravity: el IDE agente-first</h3>
+      <p class="what">Jules entr&oacute; en modo read-only el 11 de noviembre y cerrar&aacute; definitivamente el 31 de diciembre. Google absorbe sus capacidades de coding asincr&oacute;nico en Antigravity, su plataforma que reemplaz&oacute; Gemini CLI desde Google I/O 2026.</p>
+      <p class="why">Si usabas Jules para tareas background de coding, migra ahora a Antigravity o Claude Code; la gu&iacute;a oficial de exit apunta a Claude Code como alternativa directa.</p>
+      <p class="source"><a href="https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to">TechRadar</a> &bull; <a href="https://fourweekmba.com/ai-google-shuts-jules-exit-guide-points-users-to-claude-code/">FourWeekMBA</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item">
+      <h3>Claude Code se mantiene #1 en rankings de AI coding de noviembre 2026</h3>
+      <p class="what">LogRocket y m&uacute;ltiples comparativas independientes posicionan a Claude Code con Opus 5.5 como la mejor herramienta de AI coding para la mayor&iacute;a de desarrolladores. GitHub Copilot mantiene 79M+ installs en VS Code, pero pierde terreno en tareas complejas de agente.</p>
+      <p class="why">El stack ganador sigue siendo Claude Code para tareas de terminal/agente + Cursor para edici&oacute;n interactiva diaria.</p>
+      <p class="source"><a href="https://blog.logrocket.com/ai-dev-tool-power-rankings/">LogRocket</a> &bull; <a href="https://better-design.com/blog/best-ai-for-coding">Better Design</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Willow.ai lanza Atlas-1: modelo STT que desaf&iacute;a a ElevenLabs y OpenAI</h3>
+      <p class="what">Willow lanz&oacute; Atlas-1, su modelo de speech-to-text con 1.2% WER en audio limpio y 2.1% en condiciones reales. Disponible como producto de dictado en Mac, Windows e iOS con escritura asistida por AI.</p>
+      <p class="why">Si tu app necesita transcripci&oacute;n en tiempo real (coaching, marketplace de servicios), hay una nueva opci&oacute;n competitiva fuera de los gigantes.</p>
+      <p class="source"><a href="https://aiweekly.co/fr/alerts/willow-lance-atlas-1-son-modle-stt-frontier-pour-la-dicte">AI Weekly</a> &bull; <a href="https://theresanaiforthat.com/model/atlas-1/">There's An AI For That</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude Meetings, Whiteboards y Sheets: Anthropic ataca la productividad empresarial</h3>
+      <p class="what">Lanzados el 10 de noviembre para planes Team y Enterprise. Meetings se integra con Google Meet para convertir reuniones en planes y tareas accionables. Whiteboards y Sheets a&ntilde;aden colaboraci&oacute;n visual y datos estructurados al ecosistema Claude.</p>
+      <p class="why">Para founders con equipos peque&ntilde;os, esto reemplaza 2-3 herramientas de productividad y mantiene todo el contexto dentro del ecosistema donde ya vive tu AI.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/">TechCrunch</a> &bull; <a href="https://www.geeky-gadgets.com/anthropic-claude-november-2026-features/">Geeky Gadgets</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Artifacts como apps de escritorio: Claude permite instalar p&aacute;ginas como apps nativas</h3>
+      <p class="what">Nueva beta permite a usuarios de Claude Desktop (Mac/Windows) instalar artifacts como aplicaciones de escritorio independientes. Tambi&eacute;n se a&ntilde;adi&oacute; selecci&oacute;n entre canales Stable y Latest para actualizaciones.</p>
+      <p class="why">Si construyes herramientas internas con artifacts de Claude, ahora puedes distribuirlas como mini-apps sin infraestructura propia.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude">Releasebot</a> &bull; <a href="https://claudelog.com/claude-news/">Claude News</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Fable 5.2 de Anthropic: hasta 30% m&aacute;s r&aacute;pido que Fable 5.1</h3>
+      <p class="what">Lanzado el 9 de noviembre junto con Mythos 5.2 (restringido a organizaciones verificadas). Fable 5.2 mejora velocidad sin sacrificar calidad, posicion&aacute;ndose como opci&oacute;n para tareas de alto throughput.</p>
+      <p class="why">Si tu producto usa Fable/Haiku para inferencia r&aacute;pida en volumen, el upgrade es directo y reduce latencia sin cambio de c&oacute;digo.</p>
+      <p class="source"><a href="https://www.geeky-gadgets.com/anthropic-claude-november-2026-features/">Geeky Gadgets</a> &bull; <a href="https://releasebot.io/updates/anthropic/claude">Releasebot</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Fitbit Air a $99 como puerta de entrada a suscripci&oacute;n de AI health coaching con Gemini</h3>
+      <p class="what">Google lanz&oacute; el Fitbit Air a $99, dise&ntilde;ado como hardware de entrada a Google Health Premium ($99/a&ntilde;o), que incluye coaching de salud personalizado con Gemini AI basado en datos de ritmo card&iacute;aco, sue&ntilde;o y actividad.</p>
+      <p class="why">Este es el modelo de negocio hardware-barato + suscripci&oacute;n-AI que todo marketplace de servicios de salud y fitness deber&iacute;a estudiar.</p>
+      <p class="source"><a href="https://www.aimagicx.com/blog/ai-health-wearables-smart-rings-monitors-guide-2026">AI Magicx</a> &bull; <a href="https://thewellproven.com/fitness-wearables-2026/">The Well Proven</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Smart contact lenses para deportistas: m&eacute;tricas de salud en tiempo real sin dispositivo externo</h3>
+      <p class="what">TechCrunch report&oacute; el 29 de noviembre sobre lentes de contacto inteligentes capaces de mostrar frecuencia card&iacute;aca, hidrataci&oacute;n y niveles de fatiga directamente en la visi&oacute;n del atleta, junto con vendajes inteligentes para monitoreo continuo.</p>
+      <p class="why">A&uacute;n en etapa temprana, pero si construyes en sports tech, estos form factors van a generar nuevos tipos de datos que tus plataformas necesitar&aacute;n integrar.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/">TechCrunch</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 30/11/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
