@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 2 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>2 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <h2 class="section-title">1. Aplicaciones profesionales de IA</h2>
+
+    <div class="news-item hot">
+      <h3>🔥 AWS lanza Claude on-premises: empresas pueden correr Claude en sus propios data centers</h3>
+      <div class="what">En AWS re:Invent, Amazon y Anthropic anunciaron que las empresas podr&aacute;n ejecutar Claude dentro de sus propios data centers mediante AWS AI Factories y Bedrock. Tambi&eacute;n lanzan Claude Managed Agents para Amazon Bedrock, permitiendo correr agentes empresariales dentro de infraestructura propia.</div>
+      <div class="why">Si construyes productos B2B que usan LLMs, esto abre la puerta a vender a clientes enterprise que antes rechazaban enviar datos a la nube.</div>
+      <div class="source"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a> &bull; <a href="https://claude.com/blog/claude-platform-on-aws">Anthropic Blog</a></div>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google renombra Spark a "Tasks" y lo hace gratuito: agente de IA personal para todos</h3>
+      <div class="what">Google rebautiz&oacute; su agente Spark como Tasks, lo abri&oacute; a usuarios gratuitos en 6 pa&iacute;ses (EE.UU., Jap&oacute;n, Corea del Sur, Canad&aacute;, Australia e India) y lo ejecuta sobre el nuevo modelo Gemini 4 Hydrogen. Tasks puede gestionar flujos entre Gmail, Calendar y Docs de forma aut&oacute;noma.</div>
+      <div class="why">Un agente gratuito integrado en el ecosistema Google cambia la baseline de lo que los usuarios esperan &mdash; cualquier marketplace o SaaS que no automatice workflows se sentir&aacute; anticuado.</div>
+      <div class="source"><a href="https://www.androidcentral.com/apps-software/ai/google-just-made-its-best-gemini-agent-free-heres-where-you-can-get-it">Android Central</a> &bull; <a href="https://www.thurrott.com/?p=344038">Thurrott</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Nvidia y Nokia validan AI-RAN para robots con percepci&oacute;n en el edge en red comercial T-Mobile</h3>
+      <div class="what">Nvidia, Nokia y T-Mobile demostraron robots corriendo modelos Cosmos de percepci&oacute;n en el edge de una red AI-RAN comercial, logrando respuestas casi el doble de r&aacute;pidas que con modelos cloud-hosted. Es la primera validaci&oacute;n en un entorno real de producci&oacute;n.</div>
+      <div class="why">Edge AI en redes comerciales abre oportunidades para apps que necesitan inferencia ultra-r&aacute;pida sin depender de tu propio servidor &mdash; piensa en experiencias en estadios o eventos en vivo.</div>
+      <div class="source"><a href="https://globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html">GlobeNewswire</a></div>
+    </div>
+
+    <h2 class="section-title">2. Innovaciones t&eacute;cnicas</h2>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor se renombra a Grok Build con workspace de agentes paralelos</h3>
+      <div class="what">xAI rebautiz&oacute; Cursor como Grok Build y lanz&oacute; un open beta de un workspace completamente redise&ntilde;ado con agentes paralelos. Los equipos que usan el agente en Slack o GitHub deben migrar a @Build antes del 7 de diciembre.</div>
+      <div class="why">Si usas Cursor en tu flujo diario, prep&aacute;rate para la migraci&oacute;n. El modelo de agentes paralelos podr&iacute;a cambiar c&oacute;mo se hacen PRs y code review en equipos peque&ntilde;os.</div>
+      <div class="source"><a href="https://winbuzzer.com/2026/12/01/cursor-becomes-grok-build-with-a-rebuilt-ai-coding-workspace-xcxwbn/">WinBuzzer</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic retrasa pre-entrenamiento de su pr&oacute;ximo modelo frontier a enero 2027</h3>
+      <div class="what">El CEO de Anthropic anunci&oacute; en un ensayo que el pre-entrenamiento del pr&oacute;ximo modelo frontier se pospone al menos 6 semanas (de noviembre a enero 2027) para mejorar seguridad de pesos y alignment. No se revel&oacute; nombre ni fecha de lanzamiento.</div>
+      <div class="why">Si planeas features que dependan del pr&oacute;ximo salto de capacidad de Claude, ajusta tu roadmap &mdash; lo que tienes hoy (Opus 5.5, Fable 5.2) es lo que habr&aacute; por un buen rato.</div>
+      <div class="source"><a href="https://gcn.com/anthropic-delays-next-claude-model/23710/">GCN</a> &bull; <a href="https://adaptd.ai/updates/anthropic-delays-next-claude-model/">Adaptd</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Nvidia y SpaceX revelan hardware para servidores de IA orbitales</h3>
+      <div class="what">Las dos compa&ntilde;&iacute;as presentaron hardware dise&ntilde;ado para servidores de IA que operar&aacute;n en &oacute;rbita, con lanzamiento programado para 2027. Marca un hito en la expansi&oacute;n de infraestructura de supercomputaci&oacute;n al espacio.</div>
+      <div class="why">A&uacute;n lejano para builders independientes, pero se&ntilde;ala que la infraestructura de inference est&aacute; a punto de dejar de ser un problema puramente terrestre.</div>
+      <div class="source"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/">The Neuron</a></div>
+    </div>
+
+    <h2 class="section-title">3. Negocios y productos con IA</h2>
+
+    <div class="news-item">
+      <h3>Tendencia: founders abandonan el "chatbot wrapper" y construyen productos ag&eacute;nticos</h3>
+      <div class="what">An&aacute;lisis de mercado muestran que los founders ya no son recompensados por agregar un chat a su producto. El foco se mueve hacia agentes que ejecutan tareas completas y hacia optimizar costo de inferencia, no entrenar modelos propios.</div>
+      <div class="why">La lecci&oacute;n es clara: tu diferenciador no es el LLM sino el workflow que resuelves. Invierte en la orquestaci&oacute;n del agente, no en el modelo.</div>
+      <div class="source"><a href="https://blog.mean.ceo/ai-startup-trends-december-2026/">Mean CEO</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Rocket New (vibe-coding startup) cierra operaciones el 31 de diciembre</h3>
+      <div class="what">Respaldada por Salesforce Ventures y Accel, Rocket New notific&oacute; a sus usuarios que apagar&aacute; su plataforma de vibe-coding. Ollie, un asistente de IA enfocado en privacidad, tambi&eacute;n cerr&oacute; en noviembre tras no diferenciarse lo suficiente.</div>
+      <div class="why">Post-mortem &uacute;til: en un mercado saturado de AI coding tools, "privacidad" o "vibe" como &uacute;nico diferenciador no es suficiente para retener usuarios.</div>
+      <div class="source"><a href="https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026">Analytics India Magazine</a></div>
+    </div>
+
+    <h2 class="section-title">4. Ecosistema Claude / Anthropic</h2>
+
+    <div class="news-item">
+      <h3>Claude Projects redise&ntilde;ado entra en beta para Team y Enterprise</h3>
+      <div class="what">La nueva versi&oacute;n de Claude Projects entr&oacute; en beta el 30 de noviembre y se activar&aacute; por defecto para organizaciones Team elegibles el 9 de diciembre. Claude Design (claude.ai/design) cierra el 14 de diciembre.</div>
+      <div class="why">Si usas Claude en equipo, revisa la nueva interfaz de Projects esta semana antes de que se active autom&aacute;ticamente &mdash; y migra cualquier cosa que tengas en Claude Design.</div>
+      <div class="source"><a href="https://releasebot.io/updates/anthropic/claude-developer-platform">Releasebot</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Deprecaciones: Sonnet 4.5 retirado de API, Sonnet 4.6 sale del selector el 8 de diciembre</h3>
+      <div class="what">Claude Sonnet 4.5 fue retirado de la API el 30 de noviembre. Sonnet 4.6 saldr&aacute; del selector de modelos en chat el 8 de diciembre. Opus 4.5 est&aacute; programado para retiro de la API el 22 de enero de 2027.</div>
+      <div class="why">Si tu producto apunta a model IDs espec&iacute;ficos en la API, actualiza antes del 8 de diciembre o tus llamadas empezar&aacute;n a fallar.</div>
+      <div class="source"><a href="https://releasebot.io/updates/anthropic/claude-developer-platform">Releasebot</a></div>
+    </div>
+
+    <h2 class="section-title">5. Seguridad &mdash; Alerta para developers</h2>
+
+    <div class="news-item hot">
+      <h3>🔥 487 repos en GitHub distribuyen malware disfrazado de skills de Claude Code</h3>
+      <div class="what">La campa&ntilde;a "TrojanPony" plant&oacute; versiones falsas de skills populares de Claude Code en GitHub (como ponytail-improved y agents-council). Funcionan como las originales pero instalan el troyano MopsStealer en Windows, robando credenciales. Algunos repos a&uacute;n est&aacute;n activos y pasaron 3 escaneos de seguridad.</div>
+      <div class="why">Revisa AHORA de d&oacute;nde instalaste tus skills y plugins de Claude Code. Solo instala desde repos verificados del autor original y audita archivos antes de ejecutar.</div>
+      <div class="source"><a href="https://notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html">Notebookcheck</a> &bull; <a href="https://www.csoonline.com/article/4206851/trojanized-ai-skills-gain-1.7m-installs-in-agent-targeted-attack.html">CSO Online</a></div>
+    </div>
+
+    <footer>
+      <p>Generado autom&aacute;ticamente &bull; Fuentes verificadas contra m&uacute;ltiples agregadores &bull; Algunas noticias provienen de fuentes secundarias, verifica antes de actuar</p>
+    </footer>
+  </div>
+</body>
+</html>
