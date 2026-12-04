@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 3 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>3 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon lanza Ergo: su primer modelo open-weight para coding agente (1.1T params)</h3>
+      <p class="what">Amazon present&oacute; en re:Invent su primer modelo AI desarrollado internamente y liberado con pesos abiertos. Ergo tiene 1.1 trillones de par&aacute;metros, est&aacute; dise&ntilde;ado para tareas de coding de largo horizonte y agentes aut&oacute;nomos, y funciona con Claude Code, Codex, OpenCode y Kiro.</p>
+      <p class="why">Un modelo open-weight de este calibre en Bedrock y Hugging Face te da una opci&oacute;n seria para self-hosting de agentes de coding sin depender de APIs cerradas.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> &bull; <a href="https://aws.amazon.com/ergo">AWS</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 AWS + Anthropic: Claude disponible on-premises por primera vez</h3>
+      <p class="what">En re:Invent 2026, AWS y Anthropic anunciaron que las empresas podr&aacute;n ejecutar Claude en sus propios data centers a trav&eacute;s de AWS AI Factories y Bedrock. Es la primera vez que un modelo frontier de Anthropic sale de la nube.</p>
+      <p class="why">Si tu producto maneja datos sensibles (salud, finanzas, gobierno), esto elimina la barrera regulatoria de enviar datos a la nube para usar Claude.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a> &bull; <a href="https://aichief.com/news/aws-and-anthropic-announce-first-on-premises-availability-of-claude/">AI Chief</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>SpaceX completa rebrand de Cursor a Grok Build tras adquisici&oacute;n de $60B</h3>
+      <p class="what">Cursor oficialmente pas&oacute; a llamarse Grok Build como app de escritorio, integrando el TUI existente de Grok Build como producto complementario. OpenAI cort&oacute; acceso a sus modelos tras la adquisici&oacute;n por SpaceX en agosto.</p>
+      <p class="why">El mercado de coding assistants se fragmenta: si depend&iacute;as de Cursor + OpenAI, necesitas re-evaluar tu stack antes de que los modelos de OpenAI desaparezcan del producto.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://www.neowin.net/news/openai-reverses-its-decision-to-cut-off-cursor-strikes-a-new-deal-with-elon-musks-spacex/">Neowin</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item">
+      <h3>Google DeepMind lanza CellGemma: modelo open-source para predecir respuestas celulares a drogas</h3>
+      <p class="what">CellGemma corre sobre la arquitectura Gemma 4 E4B con ~20K tokens dedicados a genes, y predice c&oacute;mo las c&eacute;lulas responden a tratamientos candidatos. Es open-source (Apache 2.0) y corre en una sola GPU de workstation.</p>
+      <p class="why">Un modelo especializado open-source que corre en hardware accesible marca el patr&oacute;n de c&oacute;mo la AI se est&aacute; verticalizando: el siguiente puede ser para tu dominio.</p>
+      <p class="source"><a href="https://deepmind.google/models/gemma/cellgemma/">DeepMind</a> &bull; <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Google Blog</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cognition (Devin) levanta $2B Series E a $48B: coding agents como categor&iacute;a enterprise</h3>
+      <p class="what">Cognition cerr&oacute; una Serie E de m&aacute;s de $2B casi duplicando su valuaci&oacute;n a $48B. La compa&ntilde;&iacute;a reporta run-rate de ~$900M, arriba desde $492M hace 6 meses, con 90% de su propio c&oacute;digo escrito por Devin.</p>
+      <p class="why">Los n&uacute;meros confirman que coding agents no son un nicho: es una categor&iacute;a enterprise de casi $1B ARR en 2 a&ntilde;os, y el mercado apenas empieza.</p>
+      <p class="source"><a href="https://siliconangle.com/?p=846143">SiliconAngle</a> &bull; <a href="https://dealroom.co/news/149496-cognition-raises-2b-series-e-at-48b-valuation-to-scale-devin/">Dealroom</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Code Market Share: supera a GitHub Copilot como coding assistant primario</h3>
+      <p class="what">Seg&uacute;n First Page Sage, Claude Code super&oacute; a GitHub Copilot como el asistente de coding primario m&aacute;s usado a mediados de 2026. Una encuesta de JetBrains muestra Copilot 29%, Cursor 18%, Claude Code 18% en un split m&aacute;s cerrado.</p>
+      <p class="why">La tendencia es clara: el tooling de coding se est&aacute; moviendo hacia agentes aut&oacute;nomos (Claude Code, Devin) y lejos de autocompletado; tu workflow de desarrollo deber&iacute;a reflejar eso.</p>
+      <p class="source"><a href="https://firstpagesage.com/seo-blog/ai-coding-assistant-market-share/">First Page Sage</a> &bull; <a href="https://dev.to/aladdinx/best-ai-coding-tools-for-developers-in-2026-we-tested-claude-code-copilot-and-cursor-4k9e">DEV.to</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 athletedata lanza MCP Server: conecta 40+ apps de fitness con Claude y ChatGPT</h3>
+      <p class="what">athletedata (100K+ atletas, 190+ pa&iacute;ses) lanz&oacute; su MCP Server que conecta datos de Garmin, WHOOP, Oura, Strava, Apple Health y 35+ apps m&aacute;s directamente con Claude, ChatGPT y otros asistentes AI via OAuth 2.1.</p>
+      <p class="why">Este es el playbook para cualquier vertical: exponerte como MCP server convierte a los asistentes AI en tu canal de distribuci&oacute;n; si tienes un marketplace de servicios, considera este patr&oacute;n.</p>
+      <p class="source"><a href="https://www.athletedata.health/mcp">athletedata</a> &bull; <a href="https://insider.fitt.co/press-release/athletedata-passes-100000-athletes-and-launches-its-mcp-server-connecting-more-than-40-fitness-apps-to-claude-and-chatgpt/">Fitt Insider</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Claude llega al Apple Watch: modo voz, switching de modelos y uso sin iPhone</h3>
+      <p class="what">Anthropic lanz&oacute; la primera app de Claude para Apple Watch (watchOS 26+). Permite iniciar chats por voz, retomar conversaciones recientes y cambiar de modelo desde la mu&ntilde;eca, funcionando de forma independiente via WiFi/celular.</p>
+      <p class="why">La AI conversacional en wearables abre un nuevo surface para productos: si tu app tiene un componente de coaching o asistencia, el Watch es ahora un canal viable.</p>
+      <p class="source"><a href="https://www.macrumors.com/2026/12/01/claude-app-apple-watch/">MacRumors</a> &bull; <a href="https://support.claude.com/en/articles/18637277">Anthropic Support</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Managed Agents llega a Amazon Bedrock en beta p&uacute;blica</h3>
+      <p class="what">Nuevo servicio de Anthropic en AWS para ejecutar agentes Claude de larga duraci&oacute;n con estado persistente, sandboxing seguro y arranque r&aacute;pido. Permite tareas que corren minutos u horas dentro de la infraestructura del cliente.</p>
+      <p class="why">Si estabas armando infra custom para agentes con estado (procesamiento de &oacute;rdenes, onboarding, pipelines), esto reduce semanas de plumbing a configuraci&oacute;n.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude-developer-platform">Releasebot</a> &bull; <a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-platform-on-aws-anthropics-native-platform-through-your-aws-account/">AWS Blog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic unifica Chat y Cowork: planes Team migran al 1 de diciembre</h3>
+      <p class="what">Los planes Team de Claude ahora tienen una experiencia unificada de chat y tareas largas (Cowork) activada por defecto. La experiencia separada se retira el 1 de febrero de 2027.</p>
+      <p class="why">Si usas Claude en equipo, el cambio significa que tus flujos de tareas largas y chat diario convergen en una sola interfaz; ajusta tus workflows antes de febrero.</p>
+      <p class="source"><a href="https://superpowerdaily.com/posts/anthropic-sets-december-1-default-switch-to-combined-claude-chat-and-tasks-for-team-plans">SuperPower Daily</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 WHOOP MotionTrace: AI detecta autom&aacute;ticamente 200+ ejercicios de fuerza</h3>
+      <p class="what">WHOOP anunci&oacute; MotionTrace, basado en la adquisici&oacute;n de Motra, que usa AI para reconocer autom&aacute;ticamente m&aacute;s de 200 ejercicios de fuerza (con pesas y bodyweight), contando sets y reps sin input manual. Llega en febrero 2027.</p>
+      <p class="why">El tracking autom&aacute;tico de strength training era el mayor gap en wearables; si construyes algo en fitness tech, este es el nuevo baseline que tus usuarios esperar&aacute;n.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/">TechCrunch</a> &bull; <a href="https://androidauthority.com/whoop-motiontrace-automatic-strength-training-tracking-3741839">Android Authority</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>REJH Solutions abre portal gratuito de riesgo de lesiones AI para 7 ligas europeas de f&uacute;tbol</h3>
+      <p class="what">REJH Solutions lanz&oacute; un portal p&uacute;blico gratuito de Be-Healthy.AI que monitorea riesgo de lesiones en tiempo real para siete ligas europeas de f&uacute;tbol, usando exclusivamente datos p&uacute;blicos.</p>
+      <p class="why">Un modelo freemium con datos p&uacute;blicos en sports analytics demuestra que no necesitas data propietaria para construir un producto &uacute;til en este espacio.</p>
+      <p class="source"><a href="https://dailyaibrief.com/news/rejh-be-healthy-ai-free-football-injury-risk-portal-clJpLXrp">Daily AI Brief</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 03/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
