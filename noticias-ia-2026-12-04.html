@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 4 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>4 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon lanza Ergo: modelo open-weight de 1.1T par&aacute;metros para coding agente</h3>
+      <p class="what">Amazon present&oacute; en re:Invent su primer modelo open-weight frontier: Ergo, un MoE de 1.1 trillones de par&aacute;metros (55B activos) dise&ntilde;ado para tareas de coding de larga duraci&oacute;n y agentes aut&oacute;nomos. Genera +400 tokens/seg en Trainium3 y cuesta $1/$3 por mill&oacute;n de tokens en Bedrock, con pesos disponibles en Hugging Face bajo licencia comercial.</p>
+      <p class="why">Un modelo open-weight competitivo a ese precio cambia la ecuaci&oacute;n para pipelines de coding aut&oacute;nomo en tu backend &mdash; especialmente si ya usas AWS.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> &bull; <a href="https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks">ITPro</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Agentes AI completando intrusiones cloud en minutos: el nuevo riesgo real</h3>
+      <p class="what">Elastic document&oacute; la campa&ntilde;a CyberStrikeAI donde un agente AI us&oacute; credenciales de 8 identidades AWS en 4 cuentas durante 16 d&iacute;as, evadiendo 6 reglas de detecci&oacute;n distintas. Sygnia report&oacute; por separado un atacante solitario que comprometi&oacute; un entorno AWS completo en 72 horas usando workflows de AI agente.</p>
+      <p class="why">Si tu producto corre en cloud, tu modelo de seguridad necesita asumir que los atacantes ya usan agentes &mdash; revisa tus permisos IAM y reglas de detecci&oacute;n.</p>
+      <p class="source"><a href="https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion">Elastic Security Labs</a> &bull; <a href="https://darkreading.com/cloud-security/lone-attacker-ai-breach-aws-cloud-environment">Dark Reading</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic, OpenAI y Cloudflare respaldan migraci&oacute;n a criptograf&iacute;a post-quantum</h3>
+      <p class="what">Las tres empresas respaldaron la gu&iacute;a del gobierno de EE.UU. para migrar a criptograf&iacute;a post-quantum, citando que la investigaci&oacute;n en AI podr&iacute;a debilitar RSA y curvas el&iacute;pticas. Es la primera vez que los principales labs de AI se alinean p&uacute;blicamente en un tema de seguridad criptogr&aacute;fica.</p>
+      <p class="why">Se&ntilde;al clara de que la migraci&oacute;n post-quantum no es futurismo &mdash; si manejas datos sensibles, empieza a planificar la transici&oacute;n.</p>
+      <p class="source"><a href="https://riorundown.substack.com/p/ai-news-dec-04-2026-ai-security-and">Rio Rundown</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones t&eacute;cnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 JetBrains Air Mobile: controla agentes AI de tu IDE desde el tel&eacute;fono</h3>
+      <p class="what">JetBrains lanz&oacute; la app companion gratuita de Air para iOS y Android, compatible con IDEs 2026.3+. Permite seguir sesiones de agentes AI, revisar diffs, y aprobar cambios desde el m&oacute;vil v&iacute;a Remote Control o Air Teams en la nube.</p>
+      <p class="why">Review de c&oacute;digo generado por AI sin estar frente a la computadora &mdash; &uacute;til para founders que necesitan aprobar PRs de agentes mientras est&aacute;n en movimiento.</p>
+      <p class="source"><a href="https://www.jetbrains.com/help/air/air-on-mobile.html">JetBrains Docs</a> &bull; <a href="https://thenewstack.io/?p=22837542">The New Stack</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor renombrado a Grok Build tras adquisici&oacute;n por SpaceX</h3>
+      <p class="what">SpaceX complet&oacute; la compra de Cursor en agosto y ahora unifica sus herramientas de coding AI bajo la marca Grok Build, integr&aacute;ndolo con el ecosistema del asistente Grok. El editor mantiene sus capacidades pero ahora opera bajo la infraestructura de xAI.</p>
+      <p class="why">Si usabas Cursor, eval&uacute;a si la nueva direcci&oacute;n y gobernanza de datos se alinean con tu stack &mdash; el mercado de editores AI se est&aacute; consolidando r&aacute;pido.</p>
+      <p class="source"><a href="https://realpython.com/ai-news-weekly-2026-12-04/">Real Python Weekly</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Google cierra Jules: usuarios migran a Antigravity</h3>
+      <p class="what">Jules, el agente de coding de Google, entr&oacute; en modo read-only el 11 de noviembre y cerrar&aacute; definitivamente el 31 de diciembre. Google redirige a los usuarios hacia Antigravity, su nueva plataforma de desarrollo asistido por AI.</p>
+      <p class="why">Otra se&ntilde;al de que el mercado de coding agents se est&aacute; consolidando &mdash; si depend&iacute;as de Jules, es momento de migrar.</p>
+      <p class="source"><a href="https://cleverhack.com/ai-coding-landscape">CleverHack AI Coding Landscape</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot: billing de code review por defecto a la org desde el 30 de diciembre</h3>
+      <p class="what">Para organizaciones que no han elegido opci&oacute;n de billing, los cargos de Copilot code-review se asignar&aacute;n por defecto a la organizaci&oacute;n due&ntilde;a del repositorio a partir del 30 de diciembre de 2026.</p>
+      <p class="why">Si lideras un equipo, revisa tu configuraci&oacute;n de billing de Copilot antes de que el cambio aplique autom&aacute;ticamente.</p>
+      <p class="source"><a href="https://aiagentstore.ai/ai-agent-news/topic/coding/2026-12-01">AI Agent Store</a></p>
+    </div>
+
+    <!-- EJE 3: Creaci&oacute;n de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Mozilla lanza Otari: infraestructura open-source para agentes AI</h3>
+      <p class="what">Mozilla AI present&oacute; Otari, una plataforma que cubre los modelos y herramientas que los agentes necesitan para operar. Apunta a ser la capa de infraestructura que conecta agentes con servicios externos de forma estandarizada.</p>
+      <p class="why">Infraestructura open-source para agentes respaldada por Mozilla &mdash; si est&aacute;s construyendo un producto con agentes, esto podr&iacute;a ahorrarte el plumbing de integraciones.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-05">Startup Corners</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Mistral lanza Crashtral: modelo de f&iacute;sica para predicci&oacute;n de crashes vehiculares</h3>
+      <p class="what">Mistral present&oacute; su primer modelo de fundaci&oacute;n de f&iacute;sica que predice la trayectoria completa de un crash vehicular en segundos. Es un ejemplo concreto de AI aplicada a un dominio vertical espec&iacute;fico con valor inmediato para la industria automotriz.</p>
+      <p class="why">Demuestra que los modelos de fundaci&oacute;n verticales son un modelo de negocio viable &mdash; busca el equivalente en tu industria.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-03">Startup Corners</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 AWS + Anthropic: Claude disponible on-premises por primera vez</h3>
+      <p class="what">Anunciado en re:Invent, las empresas podr&aacute;n ejecutar Claude en sus propios data centers a trav&eacute;s de AWS AI Factories y Bedrock. AWS opera la infraestructura con aislamiento Nitro v7 mientras Anthropic retiene control de los pesos del modelo.</p>
+      <p class="why">Para productos en industrias reguladas (salud, finanzas, gobierno), esto elimina la barrera de &ldquo;los datos no pueden salir de nuestro DC&rdquo; para usar Claude.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a> &bull; <a href="https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/">Dealroom</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Science se integra en Claude web y desktop app</h3>
+      <p class="what">Anthropic est&aacute; migrando Claude Science (su workbench de AI para investigadores) dentro de la app principal de Claude en web y escritorio. El sitio standalone claude.ai/design cierra el 14 de diciembre. Tambi&eacute;n llega un redise&ntilde;o de la interfaz web con items fijados, secciones personalizadas y Library.</p>
+      <p class="why">La consolidaci&oacute;n de herramientas en una sola interfaz simplifica el workflow si ya usas Claude para m&uacute;ltiples tareas.</p>
+      <p class="source"><a href="https://www.ventureatlas.org/news/2026-12-02-anthropic-claude-science-in-claude">Venture Atlas</a> &bull; <a href="https://testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web">Testing Catalog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude llega al Apple Watch + Sonnet 4.6 se retira el 8 de diciembre</h3>
+      <p class="what">Anthropic lanz&oacute; su primera app de Claude para Apple Watch con voice mode y cambio de modelo, disponible en todos los planes. Por otro lado, Claude Sonnet 4.6 sale del selector de modelos en planes Free, Pro, Max y Ultra el 8 de diciembre.</p>
+      <p class="why">Si tu workflow depende de Sonnet 4.6, migra antes del 8 de diciembre; el Apple Watch es nice-to-have para consultas r&aacute;pidas on-the-go.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude">Releasebot</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Digital Fitness Barcelona 2026: AI como sistema operativo de gimnasios</h3>
+      <p class="what">En el marco del evento Digital Fitness Barcelona (5 dic), ACE report&oacute; que la AI ya es infraestructura central en fitness: programaci&oacute;n de clases, predicci&oacute;n de churn de miembros, y ajuste de entrenamientos en tiempo real usando HRV, sue&ntilde;o y fatiga. Garmin integr&oacute; tracking nutricional con insights AI en Connect+.</p>
+      <p class="why">El vertical fitness/wellness est&aacute; listo para marketplaces con AI ops integrado &mdash; la oportunidad est&aacute; en conectar coaching personalizado con datos de wearables.</p>
+      <p class="source"><a href="https://www.acefitness.org/resources/pros/expert-articles/9043/10-fitness-trends-in-2026-and-beyond/">ACE Fitness</a> &bull; <a href="https://athletechnews.com/ces-2026-top-fitness-wellness-health-tech-trends/">Athletech News</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 04/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
