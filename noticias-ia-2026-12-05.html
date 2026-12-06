@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 5 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>5 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon lanza Ergo: modelo open-weights de 1.1T par&aacute;metros para coding agents</h3>
+      <p class="what">Amazon liber&oacute; Ergo, su primer modelo open-weights frontier, con 1.1T par&aacute;metros (55B activos, MoE) y 1M de contexto. Dise&ntilde;ado espec&iacute;ficamente para agentes de software, est&aacute; disponible en Bedrock, Kiro, y para self-hosting v&iacute;a Hugging Face. Genera 400 tokens/s con un modo Turbo en preview.</p>
+      <p class="why">Un modelo gratuito optimizado para coding agents que puedes hostear t&uacute; mismo cambia la ecuaci&oacute;n costo/control para cualquier producto que necesite generaci&oacute;n de c&oacute;digo en backend.</p>
+      <p class="source"><a href="https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters">Neowin</a> &bull; <a href="https://aws.amazon.com/ergo">AWS</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 F5 compra Zenity por $700M: seguridad runtime para flotas de agentes AI</h3>
+      <p class="what">F5 adquiere Zenity, startup de seguridad para agentes AI, por ~$700M en efectivo. Zenity aplica modelos de comportamiento para interceptar y validar acciones de agentes antes de ejecutarlas, integr&aacute;ndose con la telemetr&iacute;a de tr&aacute;fico de F5. Es la cuarta adquisici&oacute;n AI de F5 desde 2025.</p>
+      <p class="why">Si est&aacute;s desplegando agentes aut&oacute;nomos en producci&oacute;n, la gobernanza runtime dej&oacute; de ser opcional &mdash; este deal se&ntilde;ala que es un mercado real.</p>
+      <p class="source"><a href="https://geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook">GeekWire</a> &bull; <a href="https://www.f5.com/zenity">F5</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google AI Edge Gallery: reconocimiento de voz y TTS completamente on-device en Android</h3>
+      <p class="what">Google lanz&oacute; ASR y TTS offline en AI Edge Gallery usando Gemini Nano. Funciona sin conexi&oacute;n a internet directamente en el dispositivo Android. Adem&aacute;s, LiteRT-LM ahora soporta Gemma 4 Multi-Token Prediction, logrando hasta 2.2x m&aacute;s velocidad en inferencia on-device.</p>
+      <p class="why">Voz offline nativa en Android sin dependencia de APIs cloud abre features de accesibilidad y UX que antes requer&iacute;an latencia de red.</p>
+      <p class="source"><a href="https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/">Google Developers Blog</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Qualcomm anuncia coprocessador AI dedicado para Android</h3>
+      <p class="what">Qualcomm planea presentar en MWC 2027 un chip companion dedicado exclusivamente a procesamiento AI para tel&eacute;fonos y tablets Android. El objetivo es acelerar agentes on-device y tareas de inferencia local sin competir por recursos con el SoC principal.</p>
+      <p class="why">Un chip AI separado en cada Android significa que puedes dise&ntilde;ar features de agentes locales sin preocuparte por throttling o impacto en bater&iacute;a del procesador principal.</p>
+      <p class="source"><a href="https://www.phonearena.com/news/qualcomm-will-announce-a-new-chip-that-could-make-future-android-phones-much-better-at-ai_id185369">PhoneArena</a> &bull; <a href="https://www.analyticsinsight.net/news/qualcomm-bets-big-on-on-device-ai-plans-dedicated-companion-chip-for-android-phones">Analytics Insight</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Copilot Fusion lidera el Coding Agent Index; Google cierra Jules</h3>
+      <p class="what">Copilot Fusion (GitHub) tom&oacute; el primer lugar en el Artificial Analysis Coding Agent Index. En paralelo, Google cierra Jules (su coding agent) el 31 de diciembre y migra usuarios a Antigravity con Gemini 4 Live. El paisaje de AI coding se consolida r&aacute;pido.</p>
+      <p class="why">La consolidaci&oacute;n del mercado de coding agents significa menos opciones pero m&aacute;s maduras &mdash; eval&uacute;a si tu stack actual sigue siendo &oacute;ptimo.</p>
+      <p class="source"><a href="https://aiagentsdirectory.com/news/ai-agents-news-brief-december-5-2026">AI Agents Directory</a> &bull; <a href="https://cleverhack.com/ai-coding-landscape">Cleverhack</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 JetBrains Air lanza app companion gratuita para iOS y Android</h3>
+      <p class="what">JetBrains Air ship&oacute; el 1 de diciembre una app gratuita para iOS y Android que complementa su IDE cloud. Permite revisar c&oacute;digo, gestionar builds, y recibir notificaciones de CI/CD desde el m&oacute;vil con AI integrada.</p>
+      <p class="why">Desarrollo m&oacute;vil-first para devs: poder revisar PRs y aprobar deploys desde el tel&eacute;fono con asistencia AI reduce fricci&oacute;n en equipos distribuidos.</p>
+      <p class="source"><a href="https://cleverhack.com/ai-coding-landscape">AI Coding Landscape 2026</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Software Factory Security: control de acceso para flotas de coding agents</h3>
+      <p class="what">Nueva herramienta que implementa pol&iacute;ticas de acceso y permisos para m&uacute;ltiples agentes de coding AI operando en un mismo codebase o pipeline. Permite definir qu&eacute; archivos, repos y acciones puede ejecutar cada agente.</p>
+      <p class="why">Si usas m&uacute;ltiples coding agents en tu proyecto (Claude Code + Copilot + Cursor), necesitas controlar qu&eacute; puede tocar cada uno &mdash; este es el primer producto dedicado a ese problema.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-03">StartupCorners</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Omneky lanza agente de growth marketing siempre activo</h3>
+      <p class="what">Omneky lanz&oacute; un agente AI que toma un brief de marketing y genera, despliega y optimiza campa&ntilde;as publicitarias de forma aut&oacute;noma. Ajusta creativos, audiencias y pujas continuamente sin intervenci&oacute;n manual.</p>
+      <p class="why">Para founders t&eacute;cnicos sin equipo de marketing, un agente que ejecuta paid acquisition end-to-end reduce una barrera cr&iacute;tica de go-to-market.</p>
+      <p class="source"><a href="https://aiagentstore.ai/ai-agent-news/topic/startups/2026-12-01">AI Agent Store</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>AWS re:Invent: Claude on-premises por primera vez + Managed Agents en Bedrock</h3>
+      <p class="what">En re:Invent 2026, AWS y Anthropic anunciaron que Claude puede correr on-premises v&iacute;a AI Factories (Trainium + GPUs Nvidia en tu data center, gestionado por AWS). Tambi&eacute;n lanzaron Managed Agents para Bedrock en preview: agentes de larga duraci&oacute;n con herramientas corriendo dentro de la cuenta AWS del cliente.</p>
+      <p class="why">Claude on-prem desbloquea sectores regulados (salud, finanzas, gobierno) que no pod&iacute;an usar cloud &mdash; nuevo mercado si tu producto sirve a esas industrias.</p>
+      <p class="source"><a href="https://claude.com/blog/new-ways-to-build-with-claude-on-aws">Anthropic</a> &bull; <a href="https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/">GeekWire</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Science se integra en Claude principal; Terraform provider en beta</h3>
+      <p class="what">Anthropic retira la app standalone de Claude Science (cierre 16 dic / 8 ene Enterprise) e integra sus capacidades en Claude web y desktop. Adem&aacute;s, lanz&oacute; un Terraform provider en beta para gestionar organizaciones y Managed Agents como c&oacute;digo.</p>
+      <p class="why">Infrastructure-as-code para agentes AI es una se&ntilde;al clara de que Anthropic apunta a enterprises &mdash; tu integraci&oacute;n con Claude puede ser declarativa y versionada.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude">Releasebot</a> &bull; <a href="https://www.ventureatlas.org/news/2026-12-02-anthropic-claude-science-in-claude">Venture Atlas</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Plataforma conecta 40+ apps de fitness con Claude y ChatGPT como coaching layer</h3>
+      <p class="what">Una plataforma de datos para atletas integra m&aacute;s de 40 apps de fitness (Garmin, Strava, Whoop, etc.) y expone los datos a Claude y ChatGPT para an&aacute;lisis conversacional. Permite a usuarios preguntar en lenguaje natural sobre sus tendencias de entrenamiento, recuperaci&oacute;n y nutrici&oacute;n.</p>
+      <p class="why">Este es exactamente el patr&oacute;n de marketplace + AI layer: agregar datos fragmentados de m&uacute;ltiples fuentes y a&ntilde;adir inteligencia conversacional encima.</p>
+      <p class="source"><a href="https://insider.fitt.co/">Fitt Insider</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Garmin a&ntilde;ade tracking de nutrici&oacute;n con insights AI en Connect+</h3>
+      <p class="what">Garmin integr&oacute; registro de ingesta alimentaria en su app Connect, y los suscriptores de Connect+ reciben an&aacute;lisis AI sobre c&oacute;mo la nutrici&oacute;n y h&aacute;bitos de estilo de vida afectan su rendimiento deportivo y recuperaci&oacute;n.</p>
+      <p class="why">Garmin cerrando el loop nutrici&oacute;n-entrenamiento-recuperaci&oacute;n con AI muestra que los wearables son la puerta de entrada a coaching personalizado &mdash; oportunidad para APIs y servicios complementarios.</p>
+      <p class="source"><a href="https://insider.fitt.co/">Fitt Insider</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 05/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
