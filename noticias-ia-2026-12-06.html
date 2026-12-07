@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 6 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>6 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon Ergo: primer modelo open-weight de Amazon, 1.1T params, enfocado en coding agents</h3>
+      <p class="what">Amazon lanz&oacute; Ergo en re:Invent, un modelo MoE de 1.1 trillones de par&aacute;metros (55B activos por token) bajo licencia open-weight con uso comercial. Disponible en Hugging Face y Bedrock a $1/M tokens de input, dise&ntilde;ado espec&iacute;ficamente para tareas de coding y agentes aut&oacute;nomos.</p>
+      <p class="why">A $1/M tokens con weights abiertos, es una alternativa real para pipelines de coding automatizado en tu backend sin vendor lock-in.</p>
+      <p class="source"><a href="https://www.aboutamazon.com/md/amazon-ergo">About Amazon</a> &bull; <a href="https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters">Neowin</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 AWS lleva Claude on-premises por primera vez con AI Factories + Bedrock</h3>
+      <p class="what">Anunciado en re:Invent 2026, AWS permite ejecutar Claude (Opus, Sonnet, Haiku, Fable) dentro del data center del cliente mediante AI Factories, infraestructura dedicada de AWS instalada on-premises. Los prompts, outputs y archivos quedan inaccesibles tanto para AWS como para Anthropic.</p>
+      <p class="why">Para productos que manejan datos sensibles (salud, finanzas, gobierno), esto elimina la barrera de compliance que imped&iacute;a usar Claude en producci&oacute;n.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a> &bull; <a href="https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/">GeekWire</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Notion Notetaker: transcripci&oacute;n de reuniones con contexto para agentes AI</h3>
+      <p class="what">Notion lanz&oacute; su notetaker integrado que transcribe llamadas de cualquier herramienta de video, genera res&uacute;menes con action items, y alimenta autom&aacute;ticamente el contexto de los agentes AI de Notion. Incluye speaker labels en Zoom y Google Meet.</p>
+      <p class="why">Si tu equipo ya vive en Notion, esto reemplaza herramientas separadas de transcripci&oacute;n y conecta meeting notes directamente con tu flujo de trabajo.</p>
+      <p class="source"><a href="https://www.notion.com/releases/2026-12-01">Notion Releases</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor ahora es Grok Build: SpaceX renombra el editor tras adquisici&oacute;n de $60B</h3>
+      <p class="what">SpaceX renombr&oacute; oficialmente Cursor a Grok Build el 30 de noviembre, unificando el editor desktop y el TUI bajo la marca Grok. El Agents Window fue reescrito desde cero y reportan 3x m&aacute;s responsividad. Usuarios deben migrar integraciones de @Cursor a @Build antes del 7 de diciembre.</p>
+      <p class="why">Si dependes de Cursor en tu workflow diario, prep&aacute;rate para la migraci&oacute;n de integraciones y eval&uacute;a si el nuevo Agents Window cambia tu flujo de trabajo con agentes.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://winbuzzer.com/2026/12/01/cursor-becomes-grok-build-with-a-rebuilt-ai-coding-workspace-xcxwbn/">WinBuzzer</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot: dependency scans en code review (preview) y deprecaci&oacute;n de MAI-Code-1.1-Flash</h3>
+      <p class="what">Copilot code review ahora puede ejecutar dependency scans como parte del review (off por defecto, consume cr&eacute;ditos AI extra). MAI-Code-1.1-Flash ser&aacute; retirado el 18 de diciembre, reemplazado por MAI Code 2 Flash. JetBrains plugin a&ntilde;ade Automation (preview) para tareas programadas.</p>
+      <p class="why">Si usas Copilot para reviews automatizados en tu repo, activa dependency scans para detectar vulnerabilidades antes del merge.</p>
+      <p class="source"><a href="https://github.blog/changelog/">GitHub Changelog</a> &bull; <a href="https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-november-28-december-4-2026">EveryDev AI</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Qwen4-35B-A3B: modelo MoE con 1M tokens de contexto desde Alibaba</h3>
+      <p class="what">Alibaba lanz&oacute; Qwen4-35B-A3B, un modelo MoE con s&oacute;lo 3B par&aacute;metros activos pero 1,048,576 tokens de contexto nativo. Posicionado para tareas de procesamiento de documentos largos y coding donde el contexto extenso es cr&iacute;tico.</p>
+      <p class="why">3B activos con 1M de contexto lo hace viable para edge deployment o servidores modestos procesando documentos masivos.</p>
+      <p class="source"><a href="https://pricepertoken.com/news/model-releases">PricePerToken</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Marketplaces de agentes AI: el modelo emergente para indie builders</h3>
+      <p class="what">Plataformas como Afelu y mysoft.ai est&aacute;n creando marketplaces donde creators venden agentes AI ejecutables (no solo prompts). mysoft.ai ofrece 5% de comisi&oacute;n de por vida a sus primeros 100 sellers con escrow y payouts via Stripe. El patr&oacute;n com&uacute;n: discovery + ejecuci&oacute;n + monetizaci&oacute;n en un solo lugar.</p>
+      <p class="why">Si est&aacute;s construyendo herramientas AI, venderlas como agentes ejecutables en un marketplace es un canal de distribuci&oacute;n que no exist&iacute;a hace 6 meses.</p>
+      <p class="source"><a href="https://www.indiehackers.com/post/why-i-m-building-an-ai-marketplace-instead-of-another-saas-7958a7651b">Indie Hackers</a> &bull; <a href="https://www.producthunt.com/products/mysoft-ai">Product Hunt</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Software Factory Security: control de acceso para agentes de coding en equipos</h3>
+      <p class="what">Nuevo producto lanzado esta semana que implementa pol&iacute;ticas de acceso y gobernanza espec&iacute;ficas para agentes AI de coding en entornos de equipo. Resuelve el problema de qu&eacute; puede y no puede hacer un agente AI en tu codebase en producci&oacute;n.</p>
+      <p class="why">A medida que m&aacute;s equipos usan Claude Code y Copilot aut&oacute;nomos, la gobernanza de agentes pasa de nice-to-have a requisito.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-03">Startup Corners</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude llega al Apple Watch: voz-first, todos los planes, independiente del iPhone</h3>
+      <p class="what">Anthropic lanz&oacute; la app oficial de Claude para Apple Watch (watchOS 26+), disponible en todos los planes incluyendo Free. Funciona por WiFi o celular independientemente del iPhone, permite cambiar modelos y voz desde la mu&ntilde;eca. Claude llega al wrist antes que ChatGPT.</p>
+      <p class="why">Si est&aacute;s pensando en interfaces voice-first para tu producto, este es el benchmark de UX minimalista en wearables que vale estudiar.</p>
+      <p class="source"><a href="https://digitaltrends.com/wearables/claude-finally-has-an-apple-watch-app-and-you-just-talk-to-it">Digital Trends</a> &bull; <a href="https://www.igeeksblog.com/claude-apple-watch-app/">iGeeksBlog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Managed Agents en Bedrock: agentes hosted con estado persistente (preview)</h3>
+      <p class="what">Presentado en re:Invent, Claude Managed Agents permite construir y ejecutar agentes Claude de larga duraci&oacute;n dentro de tu entorno AWS con estado persistente, sandboxing, y controles de seguridad nativos de Bedrock. Ideal para tareas que corren minutos u horas.</p>
+      <p class="why">Si necesitas agentes con estado para flujos complejos (onboarding, procesamiento de &oacute;rdenes), esto te ahorra construir la infra de orquestaci&oacute;n.</p>
+      <p class="source"><a href="https://aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents">About Amazon</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>claude.ai/design cierra el 14 de diciembre; Claude Sonnet 4.6 sale del selector el 8 de diciembre</h3>
+      <p class="what">Anthropic est&aacute; consolidando su ecosistema: el sitio standalone claude.ai/design se cierra el 14 de diciembre, y Claude Sonnet 4.6 ser&aacute; removido del model selector el 8 de diciembre. Los usuarios deben migrar a las alternativas actuales.</p>
+      <p class="why">Si tu producto depende de Sonnet 4.6 via API, verifica compatibilidad con el modelo sucesor antes del 8 de diciembre.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude">Releasebot - Claude Updates</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item">
+      <h3>CellGemma de Google DeepMind: modelo open-source que predice respuesta celular a f&aacute;rmacos</h3>
+      <p class="what">DeepMind lanz&oacute; CellGemma (Apache 2.0), modelo de 8B params entrenado con 564M+ perfiles de actividad gen&eacute;tica. Ejecuta en una sola GPU y ya identific&oacute; compuestos que ayudan a c&eacute;lulas CAR-T a eliminar tumores en cultivos de laboratorio. No es un tratamiento a&uacute;n, pero acelera dr&aacute;sticamente el screening virtual de drogas.</p>
+      <p class="why">AI + salud pasando de papers a herramientas open-source ejecutables en hardware accesible &mdash; el patr&oacute;n que habilita startups de biotech lean.</p>
+      <p class="source"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">Google Blog</a> &bull; <a href="https://www.techrepublic.com/article/news-google-deepmind-cellgemma-drug-research/">TechRepublic</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 06/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
