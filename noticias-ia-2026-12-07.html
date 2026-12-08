@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 7 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>7 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Apple evalúa crear un App Store para agentes AI — Bloomberg</h3>
+      <p class="what">Según Mark Gurman (Bloomberg, 6 dic), Apple discute internamente un storefront donde instalar una app también instalaría su agente AI companion, similar a las extensiones de iMessage. El plan apuntaría a aceptar agentes para review en primavera 2027, usando App Intents como superficie de integración.</p>
+      <p class="why">Si construyes un marketplace o app de servicios, esto abre un canal de distribución completamente nuevo: tu agente AI vendiendo y operando dentro del ecosistema iOS.</p>
+      <p class="source"><a href="https://www.techradar.com/au/ai-platforms-assistants/forget-the-app-store-apple-could-be-about-to-launch-the-agent-store-for-ai-apps-and-it-could-transform-how-you-use-your-iphone">TechRadar</a> &bull; <a href="https://www.tomsguide.com/ai/apple-may-be-building-an-ai-app-store-and-it-could-change-the-iphone-forever">Tom's Guide</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>AWS lleva Claude a data centers propios del cliente por primera vez</h3>
+      <p class="what">Anunciado en re:Invent (2 dic), empresas pueden correr Claude Opus, Sonnet, Haiku y Fable on-premises via AWS AI Factories y Amazon Bedrock. Los prompts y outputs quedan inaccesibles tanto para AWS como para Anthropic, según ambas compañías.</p>
+      <p class="why">Para productos que manejan datos sensibles (salud, finanzas, gobierno), esto elimina la objeción principal contra usar Claude en producción.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a> &bull; <a href="https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/">GeekWire</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>FBI advierte: hackers usan agentes AI para ciberataques automatizados</h3>
+      <p class="what">El FBI alertó (6 dic) que actores maliciosos están utilizando agentes AI para automatizar reconocimiento, escaneo de vulnerabilidades y ejecución de ataques a escala. Es la primera advertencia formal de una agencia de seguridad sobre agentes autónomos ofensivos en producción.</p>
+      <p class="why">Si expones APIs o servicios, el threat model cambió: ya no son scripts sino agentes adaptativos, lo que hace más urgente implementar rate limiting inteligente y detección de patrones anómalos.</p>
+      <p class="source"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/">The Neuron</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Qualcomm anuncia coprocesador AI dedicado para Android — MWC 2027</h3>
+      <p class="what">El CEO Cristiano Amon confirmó (4 dic) que Qualcomm presentará un chip companion AI en MWC Barcelona (marzo 2027). El coprocesador se instala junto al SoC principal con CPU, acelerador AI y tecnología HBC, apuntando a correr modelos de ~100B parámetros on-device.</p>
+      <p class="why">Modelos de 100B params en el teléfono cambian completamente lo que puedes hacer offline en tu app Android: agentes complejos, procesamiento de lenguaje natural y visión sin round-trip al cloud.</p>
+      <p class="source"><a href="https://androidauthority.com/qualcomm-ai-coprocessor-2027-3742869">Android Authority</a> &bull; <a href="https://sammobile.com/news/qualcomm-ai-coprocessor-high-end-phones-tablets">SamMobile</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>OpenAI y Anthropic revelan que sus modelos encontraron vulnerabilidades en criptografía de internet</h3>
+      <p class="what">En un comunicado conjunto (5 dic), ambas empresas dijeron que modelos no publicados encontraron independientemente debilidades en las matemáticas detrás del cifrado de internet. No publicaron detalles técnicos y aceleran su migración a criptografía post-cuántica para H1 2027.</p>
+      <p class="why">Esto confirma que la migración a post-quantum crypto ya no es "para algún día" sino urgente, especialmente si tu producto maneja pagos o datos personales.</p>
+      <p class="source"><a href="https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/">BleepingComputer</a> &bull; <a href="https://digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security">Digital Trends</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>DeepMind publica 27,000+ formalizaciones matemáticas generadas por Gemini 4 en Lean 4</h3>
+      <p class="what">Google DeepMind liberó un dataset de formalizaciones de papers de investigación matemática, generadas automáticamente por Gemini 4 y verificadas en Lean 4. Es el mayor corpus de matemáticas formalizadas por AI hasta la fecha.</p>
+      <p class="why">Lean 4 + AI para verificación formal de código es cada vez más viable; esto baja la barrera para aplicar verificación formal en software crítico de tu producto.</p>
+      <p class="source"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/">The Neuron</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; La era de los agentes redefine la distribución: de apps a agentes como canal</h3>
+      <p class="what">Con Apple evaluando un Agent Store y Google ya ofreciendo Android MCP para conectar apps con agentes on-device, la distribución de software está migrando de "el usuario abre tu app" a "un agente usa tu servicio". Los developers que exponen App Intents o MCP servers tienen ventaja de first-mover.</p>
+      <p class="why">Si estás construyendo un marketplace, tu próximo canal de adquisición no es SEO ni ads sino hacer tu servicio consumible por agentes AI: invierte en tu API y en exponer funcionalidad via MCP.</p>
+      <p class="source"><a href="https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388">PhoneArena</a> &bull; <a href="https://developer.android.com/blog/posts/android-intelligence-system-in-app-agents-ads">Android Developers</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>YouTube reduce payouts de suscripción para música 100% generada por AI</h3>
+      <p class="what">YouTube anunció que reducirá los pagos por suscripción a tracks completamente generados por AI, aunque no los prohíbe de la plataforma. La medida no afecta ingresos por publicidad y aplica solo a contenido sin intervención humana significativa.</p>
+      <p class="why">Si tu producto genera contenido con AI para monetizar en plataformas, el modelo de "generar en masa y cobrar" se está cerrando; la diferenciación humana en el loop se vuelve requisito para monetización.</p>
+      <p class="source"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/">The Neuron</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Claude Sonnet 4.6 sale del selector de modelos hoy (8 dic) — migra a Sonnet 5.5</h3>
+      <p class="what">Desde hoy, Claude Sonnet 4.6 desaparece del selector en Free, Pro, Max y Ultra (desktop y mobile). El 17 de diciembre también sale de la lista de modelos en Claude Code. Las conversaciones existentes migran automáticamente al continuar.</p>
+      <p class="why">Si tienes workflows o scripts que especifican Sonnet 4.6, actualízalos a Sonnet 5.5 antes del 17 dic para evitar interrupciones en Claude Code.</p>
+      <p class="source"><a href="https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector">Anthropic Changelog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic retrasa 6+ semanas el preentrenamiento de su próximo modelo frontier</h3>
+      <p class="what">Anthropic pospuso el inicio del preentrenamiento de su siguiente modelo frontier de noviembre a enero como mínimo. Las acciones de la compañía subieron tras el anuncio, interpretado como disciplina en costos.</p>
+      <p class="why">Significa que Claude Fable 5.2 y Opus 5.5 serán los modelos top de Anthropic al menos hasta Q2 2027; planifica tu stack de AI con esa estabilidad en mente.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic">Releasebot</a> &bull; <a href="https://www.bloomberg.com/anthropic">Bloomberg</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Velocity AI levanta $2M para wearable + coach AI de fuerza, apunta a CES 2027</h3>
+      <p class="what">La startup Velocity AI cerró una ronda pre-seed de casi $2M para un wearable con coaching de fuerza basado en AI. El dispositivo combina sensores de movimiento con un modelo que genera planes de entrenamiento adaptativos en tiempo real. Demo en CES 2027.</p>
+      <p class="why">Wearable + AI coach personalizado es el patrón que está ganando en fitness tech; si construyes en este espacio, el diferenciador ya no es el hardware sino la calidad del modelo de coaching.</p>
+      <p class="source"><a href="https://insider.fitt.co/">Fitt Insider</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>FDA abre discusión formal sobre AI generativa en dispositivos médicos</h3>
+      <p class="what">La FDA inició (primera semana de dic) un proceso formal de evaluación sobre cómo regular AI generativa en dispositivos médicos, mientras estados individuales comienzan a legislar sobre chatbots de salud. Es el primer framework regulatorio específico para GenAI en salud en EE.UU.</p>
+      <p class="why">Si tu producto toca salud o bienestar con AI generativa, este framework definirá qué puedes y qué no hacer en el mercado US; vale la pena seguirlo de cerca.</p>
+      <p class="source"><a href="https://mobihealthnews.com/news/health-executives-what-stood-out-2026-part-1">MobiHealthNews</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 07/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
