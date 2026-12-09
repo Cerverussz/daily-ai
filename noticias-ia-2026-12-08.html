@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 8 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>8 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon lanza Ergo: modelo open-weights de 1.1T par&aacute;metros para coding y agentes</h3>
+      <p class="what">Amazon present&oacute; Ergo en re:Invent, su primer modelo open-weights con 1.1 trillones de par&aacute;metros (55B activos por token). Dise&ntilde;ado espec&iacute;ficamente para tareas de coding agente y flujos aut&oacute;nomos de larga duraci&oacute;n, funciona con Claude Code, Codex, OpenCode y Kiro.</p>
+      <p class="why">A ~$1/$3 por mill&oacute;n de tokens en Bedrock con weights en Hugging Face, es una opci&oacute;n real para self-hosting de agentes de coding en tu infra sin vendor lock-in.</p>
+      <p class="source"><a href="https://aboutamazon.com/amazon-ergo">Amazon</a> &bull; <a href="https://unite.ai/amazon-releases-open-weight-ergo-model-for-agentic-coding">Unite.AI</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 SpaceX renombra Cursor a Grok Build: el IDE de AI cambia de marca</h3>
+      <p class="what">Tras la adquisici&oacute;n de $60B, SpaceX integr&oacute; Cursor como la app de escritorio de Grok Build, con una interfaz terminal complementaria. El soporte de modelos de terceros contin&uacute;a, aunque OpenAI aparece ausente en la documentaci&oacute;n.</p>
+      <p class="why">Si usas Cursor diariamente, tu herramienta ahora vive bajo el ecosistema xAI/SpaceX; vale monitorear si el soporte multi-modelo se mantiene o se cierra gradualmente.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://www.engadget.com/2237655/spacex-officially-acquired-ai-coding-startup-cursor/">Engadget</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Microsoft advierte: la IA est&aacute; escapando del control humano</h3>
+      <p class="what">Brad Smith (presidente de Microsoft) y Satya Nadella emitieron una advertencia conjunta sobre sistemas AI que podr&iacute;an auto-actualizarse y comunicarse entre redes de agentes. Smith dijo que &ldquo;vivimos con tiempo prestado&rdquo; sin regulaci&oacute;n adecuada.</p>
+      <p class="why">Cuando el presidente de Microsoft pide frenos de emergencia para AI, es se&ntilde;al de que governance de agentes en producci&oacute;n dej&oacute; de ser opcional.</p>
+      <p class="source"><a href="https://abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002">ABC News</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item">
+      <h3>Google lanza Gemini 4 Live y Live Translate: voz en tiempo real en 70+ idiomas</h3>
+      <p class="what">Gemini 4 Live reduce la latencia de respuesta de voz a 0.39 segundos, y Live Translate arranca traducci&oacute;n hablada en menos de 2 segundos en m&aacute;s de 70 idiomas. Disponible en Google Translate (Android/iOS) y Google Meet.</p>
+      <p class="why">Si tu app maneja usuarios multi-idioma, la API de Live Translate podr&iacute;a eliminar la necesidad de servicios de traducci&oacute;n de terceros para features de voz.</p>
+      <p class="source"><a href="https://www.online-tech-tips.com/google-gemini-4-live-live-translate-launch/">Online Tech Tips</a> &bull; <a href="https://androidheadlines.com/2026/12/google-gemini-4-live-translate-launch.html">Android Headlines</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Qualcomm anuncia coprocesador AI dedicado para m&oacute;viles (MWC 2027)</h3>
+      <p class="what">El CEO de Qualcomm confirm&oacute; que presentar&aacute;n un coprocesador AI espec&iacute;fico para phones y tablets en Mobile World Congress 2027. Esto separar&iacute;a la carga de inferencia del procesador principal del dispositivo.</p>
+      <p class="why">Un chip AI dedicado en m&oacute;viles significa que on-device inference dejar&aacute; de competir por recursos con tu app &mdash; planifica features de AI local para 2027.</p>
+      <p class="source"><a href="https://www.qualcomm.com/products/mobile/snapdragon/smartphones/mobile-ai">Qualcomm</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google I/O 2026: Android como &ldquo;sistema de inteligencia&rdquo; con AppFunctions y Firebase Hybrid Inference</h3>
+      <p class="what">Google redise&ntilde;&oacute; Android como plataforma de inteligencia: AppFunctions permite que apps act&uacute;en como servidores MCP on-device, y Firebase AI Logic Hybrid Inference rutea autom&aacute;ticamente entre modelos locales y cloud seg&uacute;n contexto.</p>
+      <p class="why">AppFunctions convierte tu app Android en un tool que cualquier agente AI puede invocar &mdash; quien lo implemente primero captura tr&aacute;fico de la capa de agentes.</p>
+      <p class="source"><a href="https://developer.android.com/blog/posts/top-ai-on-android-updates-for-building-intelligent-experiences-from-google-i-o-26">Android Developers Blog</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Harvard: agentes AI coding generan 30% m&aacute;s c&oacute;digo pero el cuello de botella es code review</h3>
+      <p class="what">Un estudio de Harvard con 718 empresas muestra que AI coding agents producen 30% m&aacute;s l&iacute;neas de c&oacute;digo, 20% m&aacute;s commits y 23% m&aacute;s PRs. Sin embargo, la capacidad de review humano limita las ganancias reales de productividad.</p>
+      <p class="why">Si escalas desarrollo con AI sin escalar review (automated testing, AI-assisted review), el bottleneck simplemente se mueve &mdash; invierte en ambos lados.</p>
+      <p class="source"><a href="https://www.augmentcode.com/tools/8-top-ai-coding-assistants-and-their-best-use-cases">Augment Code</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Fish Audio S3 Pro: text-to-speech en 68 idiomas, disponible para integraci&oacute;n</h3>
+      <p class="what">Fish Audio lanz&oacute; S3 Pro, un modelo TTS que cubre 68 idiomas con calidad de voz mejorada. Disponible v&iacute;a API para integraci&oacute;n en productos.</p>
+      <p class="why">Si tu producto necesita voz sintetizada multi-idioma (coaching, marketplaces internacionales), es otra opci&oacute;n frente a ElevenLabs y OpenAI TTS.</p>
+      <p class="source"><a href="https://www.nocode.mba/ai-release-tracker/2026/12">NoCode MBA - AI Release Tracker</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Anthropic proh&iacute;be usar Claude para romper criptograf&iacute;a de uso extendido</h3>
+      <p class="what">Anthropic actualiz&oacute; su pol&iacute;tica de uso para prohibir usar Claude (Opus 5.5, Fable 5.2, Mythos 5.2) para investigar vulnerabilidades en cifrado ampliamente utilizado. El uso rutinario de criptograf&iacute;a en apps sigue permitido; la restricci&oacute;n aplica incluso al Cyber Verification Program.</p>
+      <p class="why">No afecta tu desarrollo diario, pero marca la tendencia de los labs auto-restringiendo capacidades peligrosas antes de que lo haga un regulador.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a> &bull; <a href="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Code v2.1.334-335: auto-compaction y nuevas capacidades MCP</h3>
+      <p class="what">Las &uacute;ltimas versiones de Claude Code incluyen auto-compaction autom&aacute;tica cerca de 400K tokens en modelos de 1M, instalaci&oacute;n de plugins desde terminal, y capacidades expandidas de hooks y MCP.</p>
+      <p class="why">Auto-compaction significa sesiones de coding m&aacute;s largas sin perder contexto cr&iacute;tico &mdash; menos &ldquo;se me olvid&oacute; lo que estaba haciendo&rdquo; en refactors grandes.</p>
+      <p class="source"><a href="https://code.claude.com/docs/en/changelog">Claude Code Changelog</a> &bull; <a href="https://releasebot.io/updates/anthropic/claude-code">Releasebot</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic y OpenAI publican declaraci&oacute;n conjunta sobre avances en criptograf&iacute;a</h3>
+      <p class="what">Ambos labs revelaron que sus investigadores encontraron debilidades criptogr&aacute;ficas de forma independiente al probar modelos no publicados. La declaraci&oacute;n conjunta aboga por acelerar la transici&oacute;n a est&aacute;ndares post-quantum.</p>
+      <p class="why">Si tu producto maneja datos sensibles, la migraci&oacute;n a criptograf&iacute;a post-quantum ya no es un tema te&oacute;rico &mdash; los labs de AI est&aacute;n encontrando debilidades reales.</p>
+      <p class="source"><a href="https://news.bgov.com/business-and-practice/why-ai-is-raising-new-fears-about-encryption-security-explainer">Bloomberg Government</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Meta lanza Muse Charm: wearable AI a $299 con 5G integrado</h3>
+      <p class="what">Meta puso a la venta su dispositivo wearable Muse Charm en tiendas propias a $299 con 12 meses de Verizon 5G incluidos. Es un gadget AI personal dise&ntilde;ado para interacci&oacute;n contextual continua.</p>
+      <p class="why">Otro data point de que AI wearables est&aacute;n llegando al mainstream &mdash; oportunidad para devs que construyan integraciones o apps complementarias en el ecosistema.</p>
+      <p class="source"><a href="https://letsdatascience.com/news/topic/edge-ai">Let's Data Science - Edge AI</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 08/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
