@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 9 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>9 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon lanza Ergo: modelo open-weights de 1.1T par&aacute;metros para agentes enterprise</h3>
+      <p class="what">Amazon liber&oacute; Ergo, su primer modelo open-weights orientado a workflows ag&eacute;nticos y desarrollo de software. Corre en Bedrock y tambi&eacute;n se puede descargar para self-hosting, con resultados competitivos en benchmarks de coding y automatizaci&oacute;n.</p>
+      <p class="why">Open-weights de este calibre te permiten correr agentes de coding en tu propia infra sin vendor lock-in ni enviar c&oacute;digo propietario a terceros.</p>
+      <p class="source"><a href="https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat</a> &bull; <a href="https://aboutamazon.com/amazon-ergo">Amazon</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor es ahora Grok Build: SpaceX completa el rebrand del editor AI</h3>
+      <p class="what">SpaceX renombr&oacute; oficialmente Cursor como Grok Build tras la adquisici&oacute;n de $60B. El Agents Window fue reescrito (3x m&aacute;s r&aacute;pido) y los equipos que usaban @Cursor en Slack/GitHub deben migrar a @Build desde el 7 de diciembre.</p>
+      <p class="why">Si tu stack es Cursor + Claude Code, eval&uacute;a si el rebrand cambia integraciones o pricing antes de que la migraci&oacute;n forzada te rompa workflows.</p>
+      <p class="source"><a href="https://analyticsindiamag.com/ai-news/goodbye-cursor-spacex-rebrands-ai-coding-tool-as-grok-build">Analytics India</a> &bull; <a href="https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/">MacObserver</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Nothing Ear Note: earbuds con AI transcription y resumen de reuniones a $199</h3>
+      <p class="what">Nothing lanz&oacute; el 8 de diciembre sus primeros earbuds AI-nativos. Los micr&oacute;fonos del case graban reuniones presenciales, los earbuds capturan llamadas, y la app genera transcripts, res&uacute;menes y action items autom&aacute;ticamente.</p>
+      <p class="why">Hardware + AI en un solo producto consumer a bajo precio &mdash; un patr&oacute;n de producto que se puede replicar en nichos verticales.</p>
+      <p class="source"><a href="https://androidauthority.com/nothing-ear-note-ai-earbuds-features-3738493">Android Authority</a> &bull; <a href="https://digitaltrends.com/home-theater/nothings-ai-notetaking-earbuds-are-launching-on-december-8">Digital Trends</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google AI Edge Gallery: decisiones on-device con Gemini Nano sin model weights en tu APK</h3>
+      <p class="what">Google lanz&oacute; APIs de decisiones estructuradas (Boolean, Choice, Score) que corren v&iacute;a AICore y Gemini Nano con aceleraci&oacute;n NPU/TPU, sin necesidad de empaquetar el modelo en la app. Decision Lab ya est&aacute; disponible en AI Edge Gallery para Android e iOS.</p>
+      <p class="why">Clasificaci&oacute;n y scoring on-device sin costo por request ni latencia de red &mdash; ideal para filtros inteligentes en tu app Android.</p>
+      <p class="source"><a href="https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/">Google Developers Blog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot Code Review se reconstruye: m&uacute;ltiples reviewers y tier Max con 8 agentes</h3>
+      <p class="what">GitHub redise&ntilde;&oacute; su sistema de code review AI para usar m&uacute;ltiples reviewers en diferentes modelos en lugar de uno solo. El nuevo tier Max ejecuta 8 reviewers en 3 modelos distintos para cobertura m&aacute;s amplia.</p>
+      <p class="why">Multi-model review sube la calidad de detecci&oacute;n de bugs l&oacute;gicos; si automatizas PRs en tu equipo, vale la pena comparar con Claude code review.</p>
+      <p class="source"><a href="https://aiagentstore.ai/ai-agent-news/topic/coding/2026-12-08">AI Agent Store</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Qualcomm anuncia chip AI companion dedicado para Android en MWC 2027</h3>
+      <p class="what">Qualcomm presentar&aacute; un coprocesador AI dedicado para smartphones Android, separado del SoC principal, optimizado para agentes on-device y eficiencia energ&eacute;tica. No reemplaza cloud, lo complementa.</p>
+      <p class="why">M&aacute;s poder de c&oacute;mputo AI en el edge significa que features que hoy requieren API calls podr&aacute;n correr localmente en la pr&oacute;xima generaci&oacute;n de dispositivos.</p>
+      <p class="source"><a href="https://www.analyticsinsight.net/news/qualcomm-bets-big-on-on-device-ai-plans-dedicated-companion-chip-for-android-phones">Analytics Insight</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Y Combinator F26 Demo Day: agentes AI, dev infra y fintech dominan el batch</h3>
+      <p class="what">El Demo Day del batch Fall 2026 de YC (2 de diciembre) mostr&oacute; fuerte concentraci&oacute;n en agentes AI, infraestructura para developers, rob&oacute;tica y fintech. El patr&oacute;n claro: startups que construyen agentes verticales para industrias espec&iacute;ficas.</p>
+      <p class="why">Los agentes verticales (fitness, legal, real estate) son el template que YC est&aacute; validando &mdash; si tienes expertise en un dominio, el momento de construir es ahora.</p>
+      <p class="source"><a href="https://agentjesse.ai/lists/y-combinator-fall-2026-companies">Agent Jesse</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Mistral lanza Vibe: asistente desktop para tareas de desarrollo de larga duraci&oacute;n</h3>
+      <p class="what">Mistral liber&oacute; Vibe, un asistente de escritorio (macOS/Windows) dise&ntilde;ado para sesiones largas de desarrollo sobre codebases extensos. Compite directamente con Claude Code y Grok Build en el espacio de AI coding agents.</p>
+      <p class="why">M&aacute;s competencia en AI coding baja precios y sube calidad; prueba Vibe en paralelo con tu stack actual para tareas de refactoring pesado.</p>
+      <p class="source"><a href="https://www.thecodew.com/2026/12/developer-tools-watch-december-10.html">The CODEW</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Anthropic proh&iacute;be usar Claude para romper criptograf&iacute;a &mdash; nueva pol&iacute;tica de seguridad</h3>
+      <p class="what">Anthropic actualiz&oacute; su pol&iacute;tica de uso para prohibir que Claude desarrolle nuevos m&eacute;todos para romper criptograf&iacute;a de uso extendido. Los safeguards est&aacute;n activos en Opus 5.5, Fable 5.2 y Mythos 5.2, afectando menos del 0.006% de sesiones.</p>
+      <p class="why">Uso leg&iacute;timo (agregar encryption a tu app, debugging de crypto bugs) sigue permitido &mdash; la restricci&oacute;n es espec&iacute;fica a research ofensivo.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a> &bull; <a href="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic Security Center en beta p&uacute;blica + Inference Hooks GA para enterprise</h3>
+      <p class="what">El Security Center de Claude Enterprise entr&oacute; en beta p&uacute;blica con gesti&oacute;n centralizada y controles de acceso. Los Inference Hooks (prompt hooks y pre-tool-call hooks) ya est&aacute;n en GA, permitiendo interceptar y validar requests en producci&oacute;n.</p>
+      <p class="why">Inference Hooks en GA te dan control granular sobre qu&eacute; puede hacer Claude en tu pipeline &mdash; esencial si integras Claude en un producto con datos sensibles.</p>
+      <p class="source"><a href="https://claude.com/changelog/enterprise-security-center">Claude Changelog</a> &bull; <a href="https://aiweekly.co/alerts/anthropic-ships-claude-enterprise-security-center-makes-inference-hooks-ga-for">AI Weekly</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 AthleteData llega a 100K atletas y lanza MCP Server: 40+ apps fitness conectadas a Claude</h3>
+      <p class="what">AthleteData super&oacute; los 100,000 atletas y lanz&oacute; su MCP Server que conecta Garmin, WHOOP, Oura, Strava y 40+ apps directamente a Claude y ChatGPT. Calcula m&eacute;tricas como CTL, ATL, TSB, riesgo de lesi&oacute;n y curvas de potencia.</p>
+      <p class="why">Primer MCP Server serio en fitness &mdash; el patr&oacute;n de &ldquo;tu data + agente AI&rdquo; es replicable para cualquier marketplace de servicios profesionales.</p>
+      <p class="source"><a href="https://insider.fitt.co/press-release/athletedata-passes-100000-athletes-and-launches-its-mcp-server-connecting-more-than-40-fitness-apps-to-claude-and-chatgpt/">Fitt Insider</a> &bull; <a href="https://www.athletedata.health/mcp">AthleteData</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Vi apuesta por AI ag&eacute;ntica para operadores de fitness: predicci&oacute;n de churn y retenci&oacute;n</h3>
+      <p class="what">Vi present&oacute; su enfoque de AI ag&eacute;ntica para gyms y studios: usa se&ntilde;ales de comportamiento de-identificadas para predecir cancelaciones de miembros y automatizar acciones de retenci&oacute;n sin sacrificar el toque personal.</p>
+      <p class="why">Churn prediction + automated retention es exactamente el tipo de feature AI que diferencia un marketplace de servicios del siguiente.</p>
+      <p class="source"><a href="https://athletechnews.com/vi-wants-fitness-operators-to-get-more-out-of-ai/">Athletech News</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 09/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
