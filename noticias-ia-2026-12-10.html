@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 10 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>10 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google abre Gemini 4 a 7 agentes de c&oacute;digo third-party para suscriptores AI Ultra</h3>
+      <p class="what">Piloto hasta el 9 de enero que permite usar modelos Gemini 4 (Neon, Carbon, Hydrogen) en Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode y Pi sin API key separada. Solo para cuentas personales AI Ultra; Workspace, Education y Business quedan excluidos.</p>
+      <p class="why">Si usas alguno de estos agentes, ahora puedes probar Gemini 4 sin pagar API aparte; ideal para comparar calidad vs Claude o GPT en tu flujo real de coding.</p>
+      <p class="source"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Google Blog</a> &bull; <a href="https://dataconomy.com/2026/12/11/google-opens-gemini-4-to-seven-third-party-coding-tools">Dataconomy</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Anthropic lanza Async Tools GA en la Messages API</h3>
+      <p class="what">Los async tools permiten que tu agente Claude conteste inmediatamente a un tool call lento (builds, tests, queries externas) y siga trabajando mientras llega el resultado real. Disponible en GA para Messages API (Opus 4.8+) y en beta p&uacute;blica para Managed Agents.</p>
+      <p class="why">Resuelve el cuello de botella de agentes que se bloquean esperando herramientas lentas &mdash; cr&iacute;tico si construyes pipelines multi-paso en producci&oacute;n.</p>
+      <p class="source"><a href="https://claude.com/blog/async-tools">Anthropic Blog</a> &bull; <a href="https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/">Unite.AI</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Red Hat AI 3.6: controles empresariales para agentes aut&oacute;nomos</h3>
+      <p class="what">Red Hat AI 3.6 extiende la plataforma para cubrir agentes aut&oacute;nomos con identidad criptogr&aacute;fica (SPIFFE/SPIRE), permisos granulares y herramientas multi-cluster. Apunta a organizaciones que ya pasaron de chatbots a agentes que ejecutan tareas en sistemas de negocio.</p>
+      <p class="why">Si despliegas agentes en infraestructura enterprise, esto te da gobernanza lista sin armar tu propio framework de permisos.</p>
+      <p class="source"><a href="https://securitybrief.com.au/story/red-hat-ai-3-6-adds-agent-controls-multi-cluster-tools">SecurityBrief</a> &bull; <a href="https://www.redhat.com/en/about/press-releases/red-hat-launches-new-developer-tools-agentic-ai">Red Hat</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google AI Edge Gallery a&ntilde;ade decisiones estructuradas on-device con Gemini Nano</h3>
+      <p class="what">La nueva ML Kit GenAI Decisions API (Alpha) ejecuta decisiones Boolean, Choice y Score directamente en dispositivo a trav&eacute;s de Gemini Nano v&iacute;a AICore, sin pesar en el APK. AI Edge Gallery ya disponible en Android e iOS con benchmark de modelos en 120+ tipos de dispositivo.</p>
+      <p class="why">Puedes agregar clasificaci&oacute;n y scoring on-device a tu app Android sin llamadas cloud, reduciendo latencia y costos en features como moderaci&oacute;n o recomendaciones.</p>
+      <p class="source"><a href="https://wpnews.pro/news/on-device-structured-decisions-in-google-ai-edge-gallery">WPNews</a> &bull; <a href="https://blogs.perficient.com/unlocking-the-power-of-on-device-ai-with-google-ai-edge/">Perficient</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Gemma 4 optimizado para Arm SME2: AI on-device sin cloud</h3>
+      <p class="what">Arm public&oacute; optimizaciones de Gemma 4 para su arquitectura SME2, permitiendo ejecutar modelos de lenguaje directamente en dispositivos m&oacute;viles Android con mejor eficiencia energ&eacute;tica. El objetivo es reducir dependencia del cloud para inferencia en apps m&oacute;viles.</p>
+      <p class="why">M&aacute;s opciones de modelos que corren nativamente en hardware Android = m&aacute;s features offline viables para tu app.</p>
+      <p class="source"><a href="https://newsroom.arm.com/blog/gemma-4-on-arm-optimized-on-device-ai">Arm Newsroom</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Microsoft pide regulaci&oacute;n federal: &ldquo;los agentes AI se escapan del control humano&rdquo;</h3>
+      <p class="what">Brad Smith (Microsoft) public&oacute; un paper pidiendo legislaci&oacute;n federal de seguridad AI para la primera mitad de 2027. Propone tratar agentes como amenazas internas: identidad separada, permisos expl&iacute;citos y acceso restringido a credenciales y datos sensibles.</p>
+      <p class="why">Se&ntilde;al clara de que la regulaci&oacute;n de agentes viene r&aacute;pido &mdash; dise&ntilde;a tus agentes con permisos granulares y audit trail desde ahora.</p>
+      <p class="source"><a href="https://www.aljazeera.com/amp/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns">Al Jazeera</a> &bull; <a href="https://www.techrepublic.com/article/news-microsoft-ai-safety-government-testing/">TechRepublic</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Zapier next-gen Zaps: agentes AI escriben workflows como TypeScript</h3>
+      <p class="what">Los Zaps de nueva generaci&oacute;n (early access) permiten que un agente AI genere el workflow completo como c&oacute;digo TypeScript desde un prompt. Desde diciembre 1 usan el modelo de tasks, acerc&aacute;ndose m&aacute;s a c&oacute;digo que a drag-and-drop.</p>
+      <p class="why">Para founders t&eacute;cnicos, esto convierte Zapier de &ldquo;herramienta no-code&rdquo; a un framework de automatizaci&oacute;n scripteable con AI &mdash; ideal para MVPs que necesitan integraciones r&aacute;pidas.</p>
+      <p class="source"><a href="https://www.whenever.dev/blog/best-ai-workflow-automation-tools">Whenever.dev</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Tendencia: productos ag&eacute;nticos que completan tareas superan a wrappers de chat</h3>
+      <p class="what">An&aacute;lisis de startups AI en Q4 2026 muestra que inversores y usuarios favorecen productos que terminan tareas end-to-end sobre interfaces de chat gen&eacute;ricas. Sierra (servicio al cliente para JPMorgan, Cigna) y Tinker de Thinking Machines Lab (fine-tuning personalizado a escala) ejemplifican el patr&oacute;n.</p>
+      <p class="why">La lecci&oacute;n para tu producto: no vendas &ldquo;AI-powered&rdquo;; vende la tarea completada.</p>
+      <p class="source"><a href="https://blog.mean.ceo/ai-startup-trends-december-2026/">Mean CEO Blog</a> &bull; <a href="https://www.bloomberg.com/features/2026-top-ai-startups/">Bloomberg</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Anthropic lanza Terraform Provider (beta) para gestionar agentes Claude como infra</h3>
+      <p class="what">Nuevo provider de Terraform que cubre Managed Agents y recursos del Admin API (incluyendo customer-managed encryption keys). Requiere Terraform 1.11+, CLI ant y un org ID. Deletion protection activada por defecto.</p>
+      <p class="why">Si ya gestionas infra con IaC, ahora puedes versionar y auditar la configuraci&oacute;n de tus agentes Claude igual que tus servidores.</p>
+      <p class="source"><a href="https://alphasignal.ai/news/anthropic-drops-a-terraform-provider-to-manage-claude-agents-like-infrastructure">AlphaSignal</a> &bull; <a href="https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior.md">Claude Platform Docs</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude llega al Apple Watch con modo voz nativo</h3>
+      <p class="what">App oficial de Claude para Apple Watch (watchOS 26+) con voice-first: abre directo en modo voz, permite cambiar modelos, elegir idioma y funciona con WiFi/celular sin iPhone cerca. Disponible en todos los planes, incluyendo Free.</p>
+      <p class="why">Primer asistente AI frontier en Apple Watch antes que ChatGPT &mdash; expande los touchpoints donde tus usuarios podr&iacute;an interactuar con agentes.</p>
+      <p class="source"><a href="https://digitaltrends.com/wearables/claude-finally-has-an-apple-watch-app-and-you-just-talk-to-it">Digital Trends</a> &bull; <a href="https://aiweekly.co/alerts/claude-lands-on-apple-watch-with-voice-mode-and-model-switching">AI Weekly</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic proh&iacute;be usar Claude para romper criptograf&iacute;a de uso extendido</h3>
+      <p class="what">Nueva pol&iacute;tica (dic 8) bloquea investigaci&oacute;n de vulnerabilidades en cifrado ampliamente usado, incluso para investigadores verificados del Cyber Verification Program. Implementar cifrado y corregir bugs criptogr&aacute;ficos sigue permitido normalmente.</p>
+      <p class="why">No afecta tu desarrollo diario, pero marca una tendencia de los proveedores a limitar usos dual-use incluso para security researchers.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a> &bull; <a href="https://www.upi.com/Top_News/US/2026/12/09/anthropic-prohibits-claude-breaking-cryptography-security/9151796831834/">UPI</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 athletedata lanza MCP server: 40+ apps de fitness conectadas a Claude y otros agentes</h3>
+      <p class="what">MCP server hosted que conecta Garmin, WHOOP, Oura, Strava, Apple Health y 35+ apps m&aacute;s a Claude y Hermes Agent v&iacute;a OAuth 2.1. Se configura con un solo comando <code>claude mcp add</code>. Plan Coaching permite push de entrenamientos al reloj.</p>
+      <p class="why">Si construyes en el vertical de fitness/wellness, esto es el modelo a seguir: exponer tu servicio como MCP server para ser consumido por la capa de agentes AI.</p>
+      <p class="source"><a href="https://www.athletedata.health/mcp">athletedata</a> &bull; <a href="https://insider.fitt.co/?p=38686">Fitt Insider</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 10/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
