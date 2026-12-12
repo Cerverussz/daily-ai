@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 11 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>11 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item">
+      <h3>Google lanza Gemini Transcribe 1 y Transcribe Live 1: transcripción batch y real-time en 93 idiomas</h3>
+      <p class="what">Google liberó dos nuevos modelos de speech-to-text via Gemini API: Transcribe 1 para audio pregrabado (hasta 8 horas, 8 speakers, timestamps por palabra) y Transcribe Live 1 para streaming en tiempo real. Disponibles en Gemini API, Google AI Studio y para clientes business, con rollout a YouTube y Chrome.</p>
+      <p class="why">Si tu producto necesita transcripción, estos modelos eliminan la necesidad de Whisper o servicios terceros — un solo API call con soporte nativo de 93 idiomas.</p>
+      <p class="source"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google AI Blog</a> &bull; <a href="https://androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377">Android Authority</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Midjourney V9 ya es el modelo por defecto: live previews, 4K upscaling y thinking mode</h3>
+      <p class="what">Midjourney V9 se convirtió en el modelo default el 9 de diciembre. Incluye previews en vivo mientras escribes el prompt, upscaler nativo a 4K, un modo de razonamiento ("thinking mode"), y prompts hasta 4x más largos que V8.2. Generaciones ~20% más caras.</p>
+      <p class="why">Para founders que generan assets visuales con AI, V9 reduce drásticamente el ciclo de iteración — ves el resultado mientras tipeas y escalas a 4K sin herramientas externas.</p>
+      <p class="source"><a href="https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode">Alpha Signal</a> &bull; <a href="https://fourweekmba.com/ai-midjourney-ships-v9-halving-its-model-cycle-to-183-days/">FourWeekMBA</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 American Express lanza plugin para ChatGPT: gestión de ofertas sin salir del chat</h3>
+      <p class="what">Amex lanzó un plugin oficial dentro de ChatGPT el 11 de diciembre, permitiendo a cardholders de EE.UU. revisar y activar Amex Offers directamente en conversación. Es el primer banco grande integrando gestión financiera en un LLM consumer.</p>
+      <p class="why">Este es el patrón que se viene para marketplaces: tus usuarios van a interactuar con tu plataforma desde dentro de un agente AI, no desde tu app — si no tienes plugin o MCP server, quedas fuera.</p>
+      <p class="source"><a href="https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-12-2026">Agile Brand Guide</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item">
+      <h3>Nvidia descubre que 1 de cada 17 kernels CUDA escritos por AI tienen violaciones de memoria ocultas</h3>
+      <p class="what">Investigadores de Nvidia analizaron 2,876 kernels CUDA generados por AI que pasaban sus tests y encontraron que el 5.9% tenía buffer overruns, thread races y otros errores de memory-safety que los tests unitarios no detectaban.</p>
+      <p class="why">Si usas AI para generar código de bajo nivel o performance-critical, los tests pasando no significan código seguro — necesitas sanitizers y revisión explícita de memory safety.</p>
+      <p class="source"><a href="https://aiweekly.co/ai-news-today/edition/2026-12-11">AI Weekly</a> &bull; <a href="https://www.usenix.org/node/317858">USENIX Security '26</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude Code adopción al 39% entre devs profesionales; Copilot baja al 21%</h3>
+      <p class="what">Según la encuesta JetBrains de diciembre 2026, el 90% de desarrolladores profesionales usa un agente de coding al menos semanalmente. Claude Code lidera con 39% de uso laboral (subió desde 18% en enero), seguido por GitHub Copilot (21%, bajó desde 29%) y OpenAI Codex (16%).</p>
+      <p class="why">El mercado de coding assistants se consolidó rápido — si estás evaluando herramientas para tu equipo o producto, Claude Code + Cursor es el stack dominante de 2026.</p>
+      <p class="source"><a href="https://www.thecodew.com/2026/12/developer-tools-watch-december-10.html">The CODEW</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Nothing lanza su primer dispositivo AI sin pantalla el 8 de diciembre</h3>
+      <p class="what">Carl Pei confirmó el lanzamiento del primer dispositivo AI-nativo de Nothing: sin pantalla, con botones físicos y personalidad de marca. Posicionado como una herramienta que "no podría haber sido una app", llega tras los fracasos del Humane AI Pin y Rabbit R1.</p>
+      <p class="why">Vale seguirlo como caso de estudio en hardware+AI — si logra product-market fit donde otros fallaron, abre un nuevo canal de distribución para servicios AI.</p>
+      <p class="source"><a href="https://notebookcheck.net/Nothing-s-first-AI-device-will-have-no-screen-and-launches-in-December.1442175.0.html">Notebookcheck</a> &bull; <a href="https://digitaltrends.com/cool-tech/nothing-set-a-december-8-date-for-its-screenless-ai-device-and-note-taking-is-still-just-a-guess">Digital Trends</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Tendencia diciembre 2026: startups exitosas construyen agentes verticales, no herramientas genéricas</h3>
+      <p class="what">Análisis de tendencias de startups AI en diciembre apunta a que los productos ganadores son agentes que "poseen" un workflow completo en un vertical específico, no wrappers genéricos de LLMs. On-device AI y edge computing ganan tracción como diferenciador por privacidad, velocidad y costo.</p>
+      <p class="why">Si estás construyendo un marketplace o SaaS, la lección es clara: no vendas "AI" como feature — automatiza un proceso doloroso completo y hazlo tuyo.</p>
+      <p class="source"><a href="https://blog.mean.ceo/ai-startup-trends-december-2026/">AI Startup Trends</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cognition (Devin) levanta $3B+ a valoración de $78B; rebrandea Windsurf como Devin Desktop</h3>
+      <p class="what">Cognition AI cerró una ronda de más de $3 billones USD a una valoración de $78B según Reuters. La compañía rebrandeó Windsurf como Devin Desktop, consolidando su suite de coding autónomo bajo una sola marca.</p>
+      <p class="why">La escala de funding en AI coding agents valida que la automatización de desarrollo es el mercado más grande de AI enterprise — pero también señala que competir de frente es carísimo.</p>
+      <p class="source"><a href="https://en.wikipedia.org/wiki/Cognition_AI">Wikipedia/Reuters</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Claude Duet se abre a Pro, Max, Ultra y Team en 150+ países</h3>
+      <p class="what">Anthropic expandió el acceso a Claude Duet, su agente proactivo que trabaja en background, a suscriptores Pro, Max, Ultra y Team en más de 150 países. Duet monitorea apps conectadas, envía briefs matutinos y ejecuta tareas delegadas, pidiendo aprobación antes de acciones sensibles.</p>
+      <p class="why">Un agente proactivo que revisa tus herramientas y te alerta es el patrón que definirá la siguiente generación de productividad — vale probarlo para tu workflow de founder.</p>
+      <p class="source"><a href="https://betanews.com/article/proactive-ai-agent-claude-duet/">BetaNews</a> &bull; <a href="https://releasebot.io/updates/anthropic/claude">Releasebot</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic prohíbe usar Claude para romper criptografía ampliamente usada</h3>
+      <p class="what">Desde el 8 de diciembre, la Usage Policy de Anthropic prohíbe explícitamente usar Claude para desarrollar métodos nuevos o mejorados de romper criptografía estándar. Los safeguards están activos en Opus 5.5, Fable 5.2 y Mythos 5.2. Implementar encryption, encontrar bugs en código cripto y seguir mejores prácticas de seguridad sigue permitido.</p>
+      <p class="why">Señal importante del estado del arte: si Anthropic y OpenAI encontraron debilidades en encryption con sus modelos, el surface area de seguridad se expande — revisa tus cipher suites.</p>
+      <p class="source"><a href="https://washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code">Washington Post</a> &bull; <a href="https://www.esecurityplanet.com/artificial-intelligence/news-anthropic-claude-cryptanalysis-restrictions/">eSecurity Planet</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Code 2.1.340: lockedEffortLevel para administradores enterprise</h3>
+      <p class="what">La actualización del 8 de diciembre de Claude Code añade <code>lockedEffortLevel</code> en managed settings, permitiendo a admins fijar el nivel de esfuerzo para toda la organización. También corrige el logout en Enterprise Admin Console para Bedrock, Vertex y Foundry.</p>
+      <p class="why">Si gestionas Claude Code en un equipo, ahora puedes estandarizar la calidad de output y controlar costos sin depender de la configuración individual de cada dev.</p>
+      <p class="source"><a href="https://claude.com/changelog/lock-effort-level">Claude Changelog</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Garmin Connect+ integra tracking nutricional con AI: foto → macros → insights de entrenamiento</h3>
+      <p class="what">Garmin Connect+ ($7/mes) ahora incluye tracking completo de nutrición con reconocimiento de alimentos por foto vía AI, seguimiento de macros/micros, y insights que correlacionan alimentación con sueño y rendimiento deportivo via Active Intelligence. Funciona integrado con los datos de cualquier wearable Garmin.</p>
+      <p class="why">Este es el template para cualquier marketplace de servicios de salud: wearable data + nutrición + AI insights en un solo flujo — Garmin lo cerró verticalmente, pero la oportunidad existe en nichos no-Garmin.</p>
+      <p class="source"><a href="https://www.androidcentral.com/wearables/garmin-nutrition-tracking-relies-on-ai-to-log-food-and-recommend-dietary-changes">Android Central</a> &bull; <a href="https://www.garmin.com/en-US/blog/fitness/how-can-you-track-your-nutrition-with-garmin/">Garmin Blog</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 11/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
