@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 13 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>13 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 GPT-6.3 Astra: modo persistente permite tareas de hasta 24 horas sin interrumpir</h3>
+      <p class="what">OpenAI lanz&oacute; GPT-6.3 Astra el 11 de diciembre con &ldquo;persistent mode&rdquo;, que mantiene una tarea corriendo hasta 24 horas v&iacute;a la Responses API (beta). Incluye comprensi&oacute;n nativa de audio y video, y los suscriptores Plus/Pro/Business reciben 3x m&aacute;s uso que con GPT-6.2.</p>
+      <p class="why">Si est&aacute;s construyendo agentes aut&oacute;nomos que procesan &oacute;rdenes, onboarding o pipelines largos, esto elimina la necesidad de orquestar m&uacute;ltiples llamadas encadenadas.</p>
+      <p class="source"><a href="https://thenewstack.io/openai-gpt-6-3-astra">The New Stack</a> &bull; <a href="https://www.androidheadlines.com/2026/12/openai-gpt-6-3-astra-persistent-mode-features.html">Android Headlines</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Meta bloquea asistentes AI de terceros en WhatsApp Business API desde el 14 de diciembre</h3>
+      <p class="what">Meta expande la aplicaci&oacute;n de su pol&iacute;tica contra chatbots de prop&oacute;sito general en la WhatsApp Business API. Startups como Twin ya recibieron avisos de 30 d&iacute;as. Customer service AI espec&iacute;fico no se ve afectado, pero agentes conversacionales generalistas s&iacute;.</p>
+      <p class="why">Si tu marketplace o producto usa WhatsApp como canal de AI conversacional, necesitas migrar a un flujo de customer service espec&iacute;fico o buscar canales alternativos ya.</p>
+      <p class="source"><a href="https://247wallst.com/investing/2026/12/11/meta-is-closing-whatsapp-to-outside-ai-assistants-who-loses-and-what-meta-gains/">247 Wall St</a> &bull; <a href="https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/">PPC Land</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon Ergo: modelo open-weight de 1.1T par&aacute;metros para coding agents, gratis</h3>
+      <p class="what">Amazon lanz&oacute; Ergo en re:Invent, su primer modelo open-weight (MoE, 55B activos por token). Los pesos est&aacute;n en Hugging Face con licencia comercial, y en Bedrock a $1/$3 por mill&oacute;n de tokens. Lidera benchmarks de coding entre modelos open-weight de EE.UU., aunque Kimi K3.1 Pro lo supera en DeepSWE (77.9 vs 74.2).</p>
+      <p class="why">Un modelo open-weight competitivo para coding agents que puedes hostear t&uacute; mismo, ideal si necesitas control total sobre el pipeline de generaci&oacute;n de c&oacute;digo en tu producto.</p>
+      <p class="source"><a href="https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters">Neowin</a> &bull; <a href="https://unite.ai/amazon-releases-open-weight-ergo-model-for-agentic-coding">Unite.AI</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones t&eacute;cnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor ahora es Grok Build: SpaceX unifica sus herramientas de AI coding</h3>
+      <p class="what">Tras la adquisici&oacute;n de Cursor por SpaceX en agosto, la app de escritorio se renombr&oacute; a Grok Build y el TUI existente pasa a ser su complemento de terminal. La nueva ventana de agentes es 3x m&aacute;s r&aacute;pida y est&aacute; en open beta. Los modelos de OpenAI podr&iacute;an no estar disponibles en el nuevo lineup.</p>
+      <p class="why">Si usas Cursor diariamente, prep&aacute;rate para el cambio de branding y eval&uacute;a si la disponibilidad de modelos de terceros sigue cubriendo tu workflow.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window">Testing Catalog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Google Jules cierra el 31 de diciembre: otro AI coding agent que no sobrevive</h3>
+      <p class="what">Google confirma el cierre de Jules, su agente de coding lanzado como preview. Los usuarios tienen hasta fin de a&ntilde;o para migrar workflows. Google mantiene Gemini en Android Studio como su apuesta principal en AI para desarrolladores.</p>
+      <p class="why">Refuerza la consolidaci&oacute;n del mercado de AI coding: Claude Code, Grok Build y Codex se quedan con la mayor&iacute;a de los developers.</p>
+      <p class="source"><a href="https://beevr.ai/blog/ai-coding-agent-news-december-2026">BeevR</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot depreca modelos el 14 y 18 de diciembre</h3>
+      <p class="what">GitHub ejecuta deprecaciones programadas de modelos en Copilot esta semana. Los equipos que dependen de modelos espec&iacute;ficos en sus pipelines de completado deben verificar compatibilidad antes del 14 de diciembre.</p>
+      <p class="why">Si tienes Copilot integrado en CI o workflows automatizados, rev&iacute;salos esta semana para evitar roturas silenciosas.</p>
+      <p class="source"><a href="https://aiagentstore.ai/ai-agent-news/topic/coding/2026-12-08">AI Agent Store</a></p>
+    </div>
+
+    <!-- EJE 3: Creaci&oacute;n de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Mistral lanza Vibe: agente de coding de escritorio para competir con Claude Code y Codex</h3>
+      <p class="what">Mistral lanz&oacute; Vibe, un agente de coding nativo para macOS y Windows con soporte para modelos propios y de terceros. Versiones para Linux, iOS y Android est&aacute;n planeadas. Ofrece una alternativa europea con foco en privacidad.</p>
+      <p class="why">M&aacute;s opciones para founders t&eacute;cnicos que necesitan un coding agent local sin depender de proveedores estadounidenses, especialmente relevante para productos con requisitos GDPR.</p>
+      <p class="source"><a href="https://www.thecodew.com/2026/12/developer-tools-watch-december-10.html">The CODEW</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>NVIDIA Jetson Thor disponible a $3,499: edge AI para rob&oacute;tica y sensores</h3>
+      <p class="what">El m&oacute;dulo de c&oacute;mputo Jetson Thor ya est&aacute; disponible comercialmente, dise&ntilde;ado para robots humanoides y sistemas con m&uacute;ltiples sensores. Soporta inferencia de modelos grandes directamente en el dispositivo.</p>
+      <p class="why">Si est&aacute;s explorando AI en hardware f&iacute;sico (kioscos, dispositivos de salud, equipamiento deportivo inteligente), este es el nuevo est&aacute;ndar de referencia en edge compute.</p>
+      <p class="source"><a href="https://blog.mean.ceo/ai-product-launches-news-december-2026/">AI Product Launches</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude Duet sale de research preview: disponible en 150+ pa&iacute;ses sin costo extra</h3>
+      <p class="what">Desde el 10 de diciembre, Claude Duet est&aacute; disponible para suscriptores Pro, Max, Ultra y Team sin waitlist ni costo adicional. Funciona en iOS, Android, Mac y web, y ahora se integra con Claude Code. Pide confirmaci&oacute;n ~33% menos antes de actuar en email, calendario y documentos.</p>
+      <p class="why">Un agente de trabajo aut&oacute;nomo incluido en tu plan existente que puede manejar tareas operativas mientras t&uacute; te enfocas en construir producto.</p>
+      <p class="source"><a href="https://claude.com/changelog/claude-duet-out-of-research-preview">Claude Changelog</a> &bull; <a href="https://digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries">Digital Trends</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic proh&iacute;be usar Claude para romper criptograf&iacute;a; sube nivel de riesgo de investigaci&oacute;n AI</h3>
+      <p class="what">Anthropic restringi&oacute; expl&iacute;citamente el uso de Claude (Opus 5.5, Fable 5.2, Mythos 5.2) para investigar vulnerabilidades en criptograf&iacute;a de uso extendido. Tambi&eacute;n elev&oacute; su clasificaci&oacute;n interna de riesgo para investigaci&oacute;n impulsada por AI a &ldquo;incierto&rdquo;.</p>
+      <p class="why">Se&ntilde;al importante de que los labs est&aacute;n poniendo l&iacute;mites reales a capacidades peligrosas, algo que afecta qu&eacute; puedes y qu&eacute; no puedes construir con estos modelos.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a> &bull; <a href="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography">Bloomberg</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Dario Amodei nombrado Persona del A&ntilde;o 2026 por TIME</h3>
+      <p class="what">TIME seleccion&oacute; al CEO de Anthropic como su Persona del A&ntilde;o, reconociendo el impacto de la compa&ntilde;&iacute;a en la carrera global de AI y su enfoque en seguridad. Anthropic tambi&eacute;n avanza hacia su IPO y listado en Nasdaq 100.</p>
+      <p class="why">Anthropic se consolida como el lab de AI m&aacute;s relevante del momento; su ecosistema (Claude Code, MCP, Duet) es una apuesta cada vez m&aacute;s segura para construir encima.</p>
+      <p class="source"><a href="https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026">Build Fast with AI</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item">
+      <h3>AI en fitness llega a $42B en 2026: wearables con coaching adaptativo lideran</h3>
+      <p class="what">El mercado global de smart fitness alcanza $42.15B en 2026 con crecimiento de ~26% anual. Las apps ahora analizan frecuencia card&iacute;aca, calidad de sue&ntilde;o y niveles de estr&eacute;s para crear planes de entrenamiento adaptativos. Garmin a&ntilde;adi&oacute; tracking de ingesta alimentaria con insights AI para miembros Connect+.</p>
+      <p class="why">La capa de AI personalizada sobre datos de salud es el diferenciador; si construyes en este espacio, la integraci&oacute;n con wearables y datos biom&eacute;tricos ya no es opcional.</p>
+      <p class="source"><a href="https://myhealthmate.ai/blog/ai-fitness-health-tracking-revolution">MyHealthMate</a> &bull; <a href="https://athletechnews.com/ces-2026-top-fitness-wellness-health-tech-trends/">Athletech News</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 13/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
