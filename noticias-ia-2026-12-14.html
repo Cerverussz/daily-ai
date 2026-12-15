@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 14 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>14 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 OpenAI lanza GPT-6.3 Astra con persistent mode: agentes que trabajan horas sin parar</h3>
+      <p class="what">OpenAI lanz&oacute; GPT-6.3 Astra el 11 de diciembre con audio y video nativos, y un nuevo persistent mode en Codex y la Responses API que permite al modelo trabajar aut&oacute;nomamente durante horas en tareas complejas. Disponible como <code>gpt-6.3-astra</code> en la API, con l&iacute;mites de uso triplicados para suscriptores Plus, Pro y Business.</p>
+      <p class="why">El persistent mode cambia c&oacute;mo dise&ntilde;as workflows agentes: puedes delegar tareas de refactoring o migraci&oacute;n masiva sin orquestar pasos manuales.</p>
+      <p class="source"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> &bull; <a href="https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon Ergo: modelo open-weight de 1.1T par&aacute;metros para coding agents, self-hosteable</h3>
+      <p class="what">Amazon lanz&oacute; Ergo, su primer modelo open-weight de coding con 1.1T par&aacute;metros totales (55B activos por token) y 1M tokens de contexto. Licencia permisiva para uso comercial, compatible con Claude Code, Codex y Kiro v&iacute;a Bedrock, y auto-hosteable con SGLang/vLLM.</p>
+      <p class="why">A $1/$3 por mill&oacute;n de tokens en Bedrock y con pesos abiertos, es la opci&oacute;n m&aacute;s seria para correr tu propio coding agent sin depender de APIs propietarias.</p>
+      <p class="source"><a href="https://aws.amazon.com/ergo">AWS</a> &bull; <a href="https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters">Neowin</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot integra MAI Code 2: modelo de Microsoft para ediciones complejas</h3>
+      <p class="what">Microsoft agreg&oacute; MAI Code 2 y MAI Code 2 Flash al model picker de Copilot. El modelo completo apunta a debugging profundo y razonamiento cross-repo; Flash cubre ediciones r&aacute;pidas y est&aacute; disponible hasta en el plan Free. Precio promocional: $0.50/$2.50 por mill&oacute;n de tokens hasta mayo 2027.</p>
+      <p class="why">M&aacute;s opciones de modelo en Copilot significan que puedes elegir costo vs. calidad seg&uacute;n la tarea, sin cambiar de herramienta.</p>
+      <p class="source"><a href="https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot">GitHub Blog</a> &bull; <a href="https://www.technobezz.com/news/github-copilot-adds-mai-code-models">Technobezz</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones t&eacute;cnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google cierra Jules el 31 de diciembre; recomienda Claude Code como alternativa</h3>
+      <p class="what">Google anunci&oacute; el cierre definitivo de Jules, su agente de coding asincr&oacute;nico, para el 31 de diciembre. La tecnolog&iacute;a migra a Antigravity, su nueva plataforma agent-first. En la gu&iacute;a de migraci&oacute;n, Google apunta a Claude Code como ejemplo de CLI agent para exportar datos.</p>
+      <p class="why">Si depend&iacute;as de Jules para PRs autom&aacute;ticos o background coding, es momento de migrar; que Google cite a Claude Code dice mucho del estado actual del mercado.</p>
+      <p class="source"><a href="https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to">TechRadar</a> &bull; <a href="https://fourweekmba.com/ai-google-shuts-jules-exit-guide-points-users-to-claude-code/">FourWeekMBA</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>DeepSeek V4.1 Flash: modelo open-weight l&iacute;der en benchmarks de computer use</h3>
+      <p class="what">DeepSeek V4.1 Flash (552B MoE, 1M contexto, MIT) lidera Terminal-Bench 2.1 con 90.6%, superando a GPT-5.6 Sol y Kimi K3. Dise&ntilde;ado para agentes de coding, terminal y computer use, con pesos descargables y servible con SGLang.</p>
+      <p class="why">Si est&aacute;s construyendo agentes que interactuan con UIs o terminales, este modelo open-source compite directamente con las APIs propietarias.</p>
+      <p class="source"><a href="https://deepseek.com/en/news/deepseek-v4-1-flash/">DeepSeek</a> &bull; <a href="https://www.deeplearning.ai/the-batch/deepseeks-flash-leapfrogs-pro-again">DeepLearning.AI</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Aleph Alpha Kolibri 1: modelo europeo open-weight que corre en una sola GPU</h3>
+      <p class="what">Aleph Alpha lanz&oacute; Kolibri 1, un MoE de 78B par&aacute;metros (3.46B activos) bajo Apache 2.0 con 262K tokens de contexto. Corre en una sola H200/B200 en FP8, enfocado en alem&aacute;n e ingl&eacute;s.</p>
+      <p class="why">Modelo peque&ntilde;o, abierto y eficiente para desplegar on-premise en Europa cumpliendo regulaci&oacute;n local, ideal si tu producto necesita soberan&iacute;a de datos.</p>
+      <p class="source"><a href="https://the-decoder.com/aleph-alpha-releases-kolibri-an-open-weight-model-that-makes-the-case-for-european-ai-sovereignty/">The Decoder</a> &bull; <a href="https://alphasignal.ai/news/aleph-alpha-s-kolibri-1-brings-open-german-english-reasoning-to-a-single-gpu">Alpha Signal</a></p>
+    </div>
+
+    <!-- EJE 3: Creaci&oacute;n de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Solo founders con AI: productos rentables sin equipo ni funding</h3>
+      <p class="what">Un an&aacute;lisis de 2026 documenta casos como Photo AI, TypingMind y PDF.ai, todos construidos y operados por una sola persona sin inversi&oacute;n externa. El patr&oacute;n com&uacute;n: validar con usuarios reales primero, construir r&aacute;pido con AI coding tools, y monetizar desde el d&iacute;a uno.</p>
+      <p class="why">La prueba de que un dev senior con las herramientas correctas puede competir con equipos de 10 personas; la clave es elegir un nicho con demanda probada.</p>
+      <p class="source"><a href="https://sigmaschool.co/blog/7-ai-saas-startups-built-by-solo-founders-and-how-you-can-do-it-too">Sigma School</a> &bull; <a href="https://aistartupofone.com/">AI Startup of One</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 65% de developers usan Claude Code: la herramienta dominante seg&uacute;n Stack Overflow</h3>
+      <p class="what">La encuesta de Stack Overflow 2026 reporta que el 65.5% de desarrolladores usaron Claude Code en el &uacute;ltimo a&ntilde;o, seguido por GitHub Copilot con 58.7%. El ecosistema de AI coding se consolida con dos l&iacute;deres claros.</p>
+      <p class="why">Si est&aacute;s decidiendo qu&eacute; herramienta dominar para maximizar tu velocidad de shipping, el mercado ya vot&oacute;.</p>
+      <p class="source"><a href="https://dev.to/raju-mandal/six-ai-coding-agents-worth-your-time-in-2026-and-how-to-pick-one-1408">DEV Community</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Claude integra Design en conversaciones y cierra el sitio separado de dise&ntilde;o</h3>
+      <p class="what">Anthropic movi&oacute; la creaci&oacute;n de dise&ntilde;os directamente dentro de las conversaciones de Claude, eliminando la necesidad del sitio dedicado de dise&ntilde;o que cerr&oacute; el 14 de diciembre. Tambi&eacute;n lanz&oacute; una Home organizacional y Claude para Apple Watch en todos los planes.</p>
+      <p class="why">Un flujo unificado donde puedes dise&ntilde;ar mockups, generar c&oacute;digo y iterar en la misma conversaci&oacute;n acelera el ciclo idea-a-prototipo.</p>
+      <p class="source"><a href="https://www.claudaily.com/news/claude-ai-updates-december-2026">Claudaily</a> &bull; <a href="https://www.parikshitkhanna.com/post/claude-december-2026-duet-design-auto-router">Parikshit Khanna</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Code: nuevos controles enterprise y Terraform provider en beta</h3>
+      <p class="what">Claude Code agreg&oacute; en diciembre controles de admin para enforcement de effort levels por organizaci&oacute;n, gateway audit events, y un Terraform provider en beta para gestionar recursos de la plataforma y Managed Agents como infraestructura-as-code.</p>
+      <p class="why">Si est&aacute;s llevando Claude Code de tu laptop a un equipo, ahora tienes las herramientas de governance que necesitabas para justificarlo ante tu CTO.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic">Releasebot</a> &bull; <a href="https://releasebot.io/updates/anthropic/claude-developer-platform">Claude Developer Platform</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google Health Coach ya disponible como suscripci&oacute;n: $9.99/mes con Gemini</h3>
+      <p class="what">Google rebrand&oacute; Fitbit como Google Health y lanz&oacute; un AI health coach basado en Gemini como suscripci&oacute;n ($9.99/mes). Ofrece coaching conversacional personalizado para workouts, nutrici&oacute;n y recuperaci&oacute;n, integrando datos de wearables y registros m&eacute;dicos.</p>
+      <p class="why">Este es el template de negocio: datos de sensor + LLM + suscripci&oacute;n = coaching personalizado escalable; replicable en cualquier vertical de salud o deporte.</p>
+      <p class="source"><a href="https://blog.google/products/fitbit/personal-health-coach-public-preview/">Google Blog</a> &bull; <a href="https://techcrunch.com/2026/05/07/googles-9-99-per-month-ai-health-coach-launches-may-19/">TechCrunch</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 14/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
