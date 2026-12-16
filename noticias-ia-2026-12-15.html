@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 15 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>15 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 DeepSeek lanza V4.1-Flash-1214: upgrade para tareas de agentes de larga duraci&oacute;n</h3>
+      <p class="what">DeepSeek actualiz&oacute; su modelo Flash el 14 de diciembre con el snapshot V4.1-Flash-1214, optimizado para tareas agente de larga ejecuci&oacute;n y computer use. Mantiene 1M tokens de contexto, soporte de imagen, pesos abiertos bajo MIT, y precios sin cambios en la API.</p>
+      <p class="why">Si corres agentes aut&oacute;nomos en backend, este modelo te da mejor rendimiento en tareas largas a costo casi cero con la opci&oacute;n de self-hosting.</p>
+      <p class="source"><a href="https://cryptobriefing.com/deepseek-v4-1-flash-1214-agent-update/">CryptoBriefing</a> &bull; <a href="https://www.deeplearning.ai/the-batch/deepseek-pushes-the-frontier-again-deepseek-refreshed-its-v4-flash-model-with-an-impressive-fine-tune">DeepLearning.AI</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon Ergo: modelo open-weight de 1.1T par&aacute;metros para coding agents</h3>
+      <p class="what">Amazon lanz&oacute; Ergo, su primer modelo open-weight con 1.1 trillones de par&aacute;metros (55B activos por token), dise&ntilde;ado espec&iacute;ficamente para agentes de c&oacute;digo. Disponible en Bedrock o self-hosted v&iacute;a Hugging Face bajo licencia propia.</p>
+      <p class="why">Otra opci&oacute;n seria para self-hosting de coding agents sin depender de APIs propietarias; ideal si necesitas control total sobre tu pipeline de desarrollo.</p>
+      <p class="source"><a href="https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters">Neowin</a> &bull; <a href="https://aws.amazon.com/ergo">AWS</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Cloudflare firma contrato de AI computing por $8.6B a 7 a&ntilde;os</h3>
+      <p class="what">Bloomberg report&oacute; que Cloudflare cerr&oacute; un acuerdo de c&oacute;mputo AI de m&aacute;s de $8.6 mil millones a siete a&ntilde;os. La apuesta es convertir su red edge global en infraestructura de inferencia AI distribuida.</p>
+      <p class="why">Cloudflare como proveedor de inferencia edge podr&iacute;a cambiar d&oacute;nde y c&oacute;mo despliegas modelos para tu producto, con latencia baja por defecto.</p>
+      <p class="source"><a href="https://aiweekly.co/ai-news-today/edition/2026-12-15">AI Weekly</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor es ahora Grok Build: SpaceX completa el rebrand del IDE m&aacute;s popular de AI coding</h3>
+      <p class="what">SpaceX renombr&oacute; Cursor a Grok Build el 30 de noviembre, unificando el IDE de escritorio con el TUI terminal bajo una sola marca. Nuevos planes desde $8 (Plus) hasta $200 (Ultra), y desde el 7 de diciembre las integraciones en Slack/GitHub/Linear cambiaron de @Cursor a @Build.</p>
+      <p class="why">Si usas Cursor en tu workflow diario, revisa que tus scripts, CI y aliases sigan funcionando; el cambio de bundle en macOS ya rompi&oacute; el comando shell a algunos usuarios.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://cursor.com/grok-4-5">Cursor/Grok Build</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Google Jules cierra el 31 de diciembre: gu&iacute;a de salida apunta a Claude Code</h3>
+      <p class="what">Google anunci&oacute; el shutdown de Jules, su agente de coding, para fin de a&ntilde;o. La tecnolog&iacute;a se absorbe en Antigravity, su plataforma agent-first. Desde el 11 de noviembre Jules est&aacute; en modo read-only con proceso de export disponible.</p>
+      <p class="why">Si ten&iacute;as scripts o CI llamando a la API de Jules, necesitas migrar antes del 31; la propia gu&iacute;a de Google sugiere Claude Code como alternativa.</p>
+      <p class="source"><a href="https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to">TechRadar</a> &bull; <a href="https://fourweekmba.com/ai-google-shuts-jules-exit-guide-points-users-to-claude-code/">FourWeekMBA</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GPT-6.3 Astra llega a GitHub Copilot</h3>
+      <p class="what">Desde el 11 de diciembre, GitHub Copilot integra el modelo GPT-6.3 Astra de OpenAI. Adem&aacute;s, a partir del 30 de diciembre el code review de Copilot para miembros con licencia se facturar&aacute; a la organizaci&oacute;n por defecto.</p>
+      <p class="why">Si tu equipo usa Copilot, el upgrade de modelo es autom&aacute;tico, pero revisa el cambio de billing de code review antes de que te llegue la factura.</p>
+      <p class="source"><a href="https://blog.logrocket.com/ai-dev-tool-power-rankings/">LogRocket</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Meta Project Vellum: documentos revelan plan de escanear 20M de libros para entrenar IA</h3>
+      <p class="what">Documentos judiciales desellados el 14 de diciembre revelan que Meta plane&oacute; comprar y escanear hasta 20 millones de libros f&iacute;sicos para entrenamiento de AI, con un presupuesto de hasta $80M. Meta cita fair use bas&aacute;ndose en el fallo Bartz v. Anthropic de 2025.</p>
+      <p class="why">Si est&aacute;s construyendo productos con datos de entrenamiento, este caso define los l&iacute;mites legales de lo que puedes y no puedes usar: comprar+escanear podr&iacute;a ser fair use, piratear no.</p>
+      <p class="source"><a href="https://www.eweek.com/news/meta-project-vellum-ai-training-books/">eWeek</a> &bull; <a href="https://bookriot.com/meta-is-destroying-books-to-train-ai/">Book Riot</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Perplexity lidera los lanzamientos de producto AI del a&ntilde;o con 41 launches tracked</h3>
+      <p class="what">Seg&uacute;n Launch Archive, Perplexity fue la empresa con m&aacute;s lanzamientos de producto AI rastreados en 2026, con Perplexity Computer como su launch m&aacute;s destacado. Reportan crecimiento de 4.5x en ingresos anuales.</p>
+      <p class="why">El playbook de shipping r&aacute;pido y continuo funciona: 41 lanzamientos en un a&ntilde;o es el ritmo que separa a las startups que ganan de las que planean.</p>
+      <p class="source"><a href="https://launcharchive.ai/blog/top-ai-startups">Launch Archive</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude Duet sale del waitlist: disponible en 150+ pa&iacute;ses para Pro, Max, Ultra y Team</h3>
+      <p class="what">Claude Duet dej&oacute; el research preview y est&aacute; disponible sin waitlist en m&aacute;s de 150 pa&iacute;ses. Es un agente aut&oacute;nomo que trabaja con tu email y calendario, prepara briefings matutinos, redacta respuestas y da seguimiento a conversaciones.</p>
+      <p class="why">Un agente que realmente opera sobre tu inbox y calendario sin necesitar integraciones custom es el tipo de AI productiva que puedes usar hoy mientras construyes tu producto.</p>
+      <p class="source"><a href="https://aiweekly.co/ai-news-today/anthropic-news">AI Weekly - Anthropic</a> &bull; <a href="https://techenclave.com/news/items/anthropic-unveils-claude-duet-an-agent-that-keeps-working-after-you-close-the-app">TechEnclave</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Design se integra a Claude: cierra el sitio standalone</h3>
+      <p class="what">Anthropic cerr&oacute; claude.ai/design el 14 de diciembre, integrando Design directamente en chats, Claude Code y Artifacts. Disponible en todos los planes, ya no requiere ir a un producto separado.</p>
+      <p class="why">Prototipar UI y slides sin salir de tu chat de Claude reduce fricci&oacute;n cuando est&aacute;s iterando r&aacute;pido en el dise&ntilde;o de tu producto.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic">Releasebot - Anthropic</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Science se muda a la app principal de Claude</h3>
+      <p class="what">Anthropic est&aacute; migrando Claude Science (el workbench de AI para investigaci&oacute;n cient&iacute;fica lanzado en junio) directamente dentro de Claude web y desktop. La app standalone cerrar&aacute;.</p>
+      <p class="why">La tendencia de Anthropic es clara: consolidar todo en un solo Claude, lo que simplifica si ya est&aacute;s en el ecosistema.</p>
+      <p class="source"><a href="https://claude.com/changelog?stage=beta">Claude Changelog</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Keep lanza Keepace.ai: modelo propietario de sports health para su ecosistema fitness</h3>
+      <p class="what">Keep, la plataforma de fitness con 300M+ usuarios, se posiciona como empresa de AI con su modelo propietario Keepace.ai que combina contenido, productos de consumo y servicios de AI en un ecosistema de salud deportiva integrado.</p>
+      <p class="why">Es el caso de estudio de c&oacute;mo un marketplace de fitness evoluciona a plataforma AI-native: contenido + commerce + modelo propio.</p>
+      <p class="source"><a href="https://longbridge.com/en/topics/45756850">Longbridge</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 15/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
