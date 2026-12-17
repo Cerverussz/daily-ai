@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 16 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>16 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Anthropic lanza "Sign in with Claude" beta: login unificado para plugins y apps</h3>
+      <p class="what">Anthropic lanzó el 16 de diciembre un sistema de autenticación tipo OAuth (OpenID Connect + PKCE) que permite a usuarios loguearse en plugins y apps externas con su cuenta Claude. Arranca con 22 plugins incluyendo Airtable, Vercel y Zapier, disponible en planes Free, Pro, Max, Ultra y Team.</p>
+      <p class="why">Si construyes un SaaS o marketplace, integrar "Sign in with Claude" te conecta directamente con la base de usuarios de Claude que ya usan plugins en su flujo de trabajo.</p>
+      <p class="source"><a href="https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps">The Next Web</a> &bull; <a href="https://claude.com/resources/articles/connect-plugins-with-claude-account">Claude Docs</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Perplexity lanza Guardian 1 Decider: seguridad para agentes AI a $0.02/M tokens</h3>
+      <p class="what">Modelo especializado en detectar prompt injection, exfiltración de datos y phishing en logs y sesiones de agentes, usando probabilidades en vez de texto. Contexto de 262K tokens, disponible via Decisions API y OpenRouter.</p>
+      <p class="why">A ese precio, puedes agregar una capa de seguridad real a tus agentes autónomos sin que impacte el unit economics de tu producto.</p>
+      <p class="source"><a href="https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity">Perplexity Blog</a> &bull; <a href="https://www.unite.ai/perplexitys-guardian-checks-security-logs-against-plain-english-policies/">Unite.AI</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot retira 6 modelos: Claude Fable 5, Haiku 4.5, Gemini Argon y más</h3>
+      <p class="what">Desde el 14 de diciembre, GitHub deprecó Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 y Kimi K3 en todas las experiencias de Copilot. Las alternativas sugeridas son Fable 5.2, Haiku 5.5 y Gemini 4 Carbon respectivamente.</p>
+      <p class="why">Si tu equipo usa Copilot con modelos fijados en políticas de organización, revisa y actualiza antes de que las llamadas empiecen a fallar.</p>
+      <p class="source"><a href="https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december">GitHub Blog</a> &bull; <a href="https://www.eweek.com/news/github-copilot-model-retirements/">eWeek</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon Ergo: modelo open-weight de 1.1T params que domina benchmarks de coding</h3>
+      <p class="what">Amazon lanzó Ergo, un modelo MoE de 1.1 trillones de parámetros (55B activos) con 1M tokens de contexto, optimizado para coding agéntico. Licencia permisiva para uso comercial, disponible en Hugging Face y Bedrock a $1/M input tokens.</p>
+      <p class="why">Primer modelo open-weight serio para agentes de código a escala: si necesitas un coding agent en tu infra sin depender de APIs cerradas, Ergo es la opción más competitiva.</p>
+      <p class="source"><a href="https://interestingengineering.com/ai-robotics/amazon-ergo-1-1-trillion-parameter-open-model">Interesting Engineering</a> &bull; <a href="https://huggingface.co/Amazon-FMR/Ergo">Hugging Face</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor es ahora Grok Build: SpaceX completa rebrand tras adquisición de $60B</h3>
+      <p class="what">SpaceX renombró oficialmente Cursor como Grok Build desktop app, integrándolo con el Grok Build TUI existente. El IDE, sesiones de agentes y soporte multi-modelo se mantienen; se une a la familia Grok (Chat, Bot, API, Origin).</p>
+      <p class="why">El ecosistema de AI coding se consolida en mega-players: si dependes de Cursor, tu toolchain ahora está atado a SpaceX/xAI &mdash; evalúa tu vendor lock-in.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://cursor.com/en-US/blog/joining-spacex">Cursor Blog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Copilot Fusion GA en todos los planes + GPT-6.3 Astra como modelo default</h3>
+      <p class="what">GitHub hizo Copilot Fusion generalmente disponible en todos los planes el 7 de diciembre. OpenAI GPT-6.3 Astra se convirtió en el modelo default para Codex y Copilot desde el 11 de diciembre, con soporte para audio attachments.</p>
+      <p class="why">Si usas Copilot en tu workflow diario, Fusion unifica las experiencias de chat, edición inline y agentes en una sola interfaz más coherente.</p>
+      <p class="source"><a href="https://releasebot.io/updates/github">Releasebot - GitHub</a> &bull; <a href="https://opentools.ai/news/ai-tool-updates-december-16-am-cursor-live-apps">OpenTools</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Playlist/Mindbody lanza AI Concierge: front desk virtual 24/7 para fitness y wellness</h3>
+      <p class="what">Playlist (parent de Mindbody, ClassPass, EGYM) lanzó AI Concierge, un asistente virtual que maneja llamadas perdidas, consultas de clientes y bookings automáticos 24/7. Incluido en el plan Ultimate, con AI Insights para analytics predictivos en todos los planes.</p>
+      <p class="why">Este es el template para cualquier marketplace de servicios profesionales: automatizar el front desk con AI para convertir leads fuera de horario sin contratar personal adicional.</p>
+      <p class="source"><a href="https://www.playlist.com/press/playlist-launches-ai-concierge-247-front-desk-assistant-fitness-and-wellness-operators">Playlist Press</a> &bull; <a href="https://www.mindbodyonline.com/business/ai-concierge">Mindbody</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Estudio: 57% de consumidores confía en planes de entrenamiento generados por AI</h3>
+      <p class="what">Según Alchemer (publicado el 16 de diciembre), 57% de consumidores confía en workout plans generados por AI tanto o más que en los creados por entrenadores humanos, y 45% planea gastar más en fitness en 2027.</p>
+      <p class="why">Validación de mercado directa: si estás construyendo coaching automatizado o un marketplace de servicios fitness, la barrera de confianza del usuario ya no es el obstáculo principal.</p>
+      <p class="source"><a href="https://financialcontent.com/article/bizwire-2026-12-16-the-great-fitness-reset-alchemer-study-reveals-how-ai-glp-1s-and-gym-anxiety-are-reshaping-fitness-in-2027">Financial Content / Alchemer</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Claude Design y Slides llegan a GA en Desktop; voice conversations en Claude Code (beta)</h3>
+      <p class="what">Desde el 15 de diciembre, Claude Design y Slides están disponibles para todos los planes en la app de escritorio. Claude Code añade voice conversations en beta para planes de pago, y sesiones remotas vía SSH.</p>
+      <p class="why">Design + Slides en Desktop acelera prototipar UIs y presentaciones directamente desde Claude, sin saltar entre herramientas.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude">Releasebot - Claude</a> &bull; <a href="https://releasebot.io/updates/anthropic">Releasebot - Anthropic</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic reporta 43,000 agentes Claude internos: ratio 8:1 vs empleados</h3>
+      <p class="what">Un reporte interno de Anthropic publicado el 15 de diciembre revela que ~43,000 agentes Claude operan internamente, superando 8 a 1 a sus 5,300 empleados. Es la primera cifra pública de adopción interna a esta escala.</p>
+      <p class="why">Anthropic está dogfooding agentes a una escala que valida el modelo: si ellos corren 8 agentes por empleado, el ratio para startups más pequeñas debería ser aún mayor.</p>
+      <p class="source"><a href="https://aiweekly.co/ai-news-today/anthropic-news">AI Weekly</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic prohíbe usar Claude para investigar vulnerabilidades en criptografía</h3>
+      <p class="what">Desde el 8 de diciembre, Anthropic bloquea el uso de Claude para buscar vulnerabilidades en cifrado ampliamente usado, incluso para usuarios del Cyber Verification Program. Advierte que puede afectar trabajo legítimo en matemáticas.</p>
+      <p class="why">Si usas Claude para security research o auditorías, verifica que tus use cases de criptografía no estén siendo bloqueados por las nuevas restricciones.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 WHOOP adquiere Motra y anuncia MotionTrace: tracking automático de 200+ ejercicios con AI</h3>
+      <p class="what">WHOOP adquirió la startup canadiense Motra (antes Train Fitness) y anunció MotionTrace, que usa modelos AI sobre datos del acelerómetro para identificar ejercicios y contar reps automáticamente. Lanzamiento previsto para febrero 2027.</p>
+      <p class="why">El patrón acqui-hire + AI on-device para wearables es replicable: si construyes algo en sports tech, el tracking automático sin video es el estándar que viene.</p>
+      <p class="source"><a href="https://athletechnews.com/whoop-acquires-motra-startup-that-uses-ai-to-automatically-track-strength-training/">Athletech News</a> &bull; <a href="https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/">TechCrunch</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 16/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
