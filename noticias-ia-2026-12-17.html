@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 17 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>17 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <h2 class="section-title">Innovaciones Tecnicas</h2>
+
+    <div class="news-item hot">
+      <h3>Mistral lanza Mistral 5 Nano y Flash: modelos open-weight MoE con Nvidia</h3>
+      <div class="what">Mistral presenta los dos primeros modelos de la familia Mistral 5, ambos Mixture-of-Experts con contexto de 1M tokens. Nano tiene 95B parametros totales (6.7B activos) y Flash 422B (24.1B activos), disponibles en Hugging Face bajo licencia MIT modificada.</div>
+      <div class="why">Modelos open-weight de este calibre con solo 6-24B parametros activos son ideales para self-hosting en produccion sin pagar APIs, especialmente si construyes productos con inferencia intensiva.</div>
+      <div class="source"><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch</a> &bull; <a href="https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models">SiliconANGLE</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot retira 5 modelos y migra a AI credits</h3>
+      <div class="what">GitHub retiro Claude Fable 5, Claude Haiku 4.5, Gemini 4 Argon y otros modelos de Copilot el 14 de diciembre. La facturacion ahora usa AI credits en lugar de suscripciones fijas por modelo.</div>
+      <div class="why">Si usas Copilot en tu flujo, verifica que tu modelo preferido siga disponible y entiende el nuevo sistema de credits antes de que te sorprenda la factura.</div>
+      <div class="source"><a href="https://opentools.ai/news/ai-tool-updates-december-16-am-cursor-live-apps">OpenTools.ai</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Google Jules (agente de codigo) cierra el 31 de diciembre</h3>
+      <div class="what">Google confirma el shutdown de Jules, su agente autonomo de coding, para fin de mes. Los usuarios deben migrar sus flujos a otras herramientas antes del cierre.</div>
+      <div class="why">Si dependias de Jules para automatizar PRs o fixes, es hora de evaluar Claude Code, Copilot agents o Codex como reemplazo.</div>
+      <div class="source"><a href="https://beevr.ai/blog/ai-coding-agent-news-december-2026">BeevR</a></div>
+    </div>
+
+    <h2 class="section-title">Ecosistema Anthropic / Claude</h2>
+
+    <div class="news-item hot">
+      <h3>Claude Duet ya disponible en 150+ paises sin waitlist</h3>
+      <div class="what">Anthropic elimino la lista de espera de Claude Duet, su agente proactivo que monitorea email, calendario y apps conectadas. Funciona sobre Opus 5.5 con 6,000+ integraciones del Claude Marketplace.</div>
+      <div class="why">Un agente proactivo que trabaja en background es exactamente el tipo de infraestructura que un founder tecnico puede usar para automatizar ops sin contratar.</div>
+      <div class="source"><a href="https://betanews.com/article/proactive-ai-agent-claude-duet/">BetaNews</a> &bull; <a href="https://hackernoon.com/what-is-claude-duet-inside-anthropics-always-on-ai-assistant">HackerNoon</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Sheets, Whiteboards y Data llegan en beta para suscriptores pagos</h3>
+      <div class="what">Anthropic lanzo hojas de calculo colaborativas (Sheets), pizarras (Whiteboards) y conexion directa a datos (Data) como nuevas herramientas dentro de Claude. Disponibles en beta para planes de pago.</div>
+      <div class="why">Claude se posiciona como workspace completo; si ya usas Claude para coding, ahora puedes manejar planning y datos sin salir del ecosistema.</div>
+      <div class="source"><a href="https://sdtimes.com/ai/anthropic-launches-tools-for-team-collaboration-with-whiteboards-spreadsheets-and-data/">SD Times</a> &bull; <a href="https://unite.ai/anthropic-launches-claude-whiteboards-and-sheets-in-beta">Unite.AI</a></div>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Code 2.1.352: sandbox mejorado y compactacion automatica</h3>
+      <div class="what">La ultima version de Claude Code incluye sandbox mejorado en macOS que permite crear repos git dentro de proyectos, y la compactacion automatica ahora opera cerca de 400K tokens en modelos de 1M.</div>
+      <div class="why">Mejor manejo de contexto largo significa sesiones de desarrollo mas productivas sin perder hilo en proyectos grandes.</div>
+      <div class="source"><a href="https://code.claude.com/docs/en/changelog">Claude Code Changelog</a></div>
+    </div>
+
+    <h2 class="section-title">Aplicaciones Profesionales</h2>
+
+    <div class="news-item hot">
+      <h3>Gleap 2: de ticket de soporte a PR mergeado con AI</h3>
+      <div class="what">Gleap 2 usa su agente Kai Code para convertir bugs reportados por usuarios en pull requests automaticos. Funciona con Claude Code, Codex o modelos open-source, y notifica al usuario cuando el fix esta live.</div>
+      <div class="why">El loop completo de bug-report a fix deployed sin intervencion manual es el santo grial para equipos pequenos que manejan soporte y desarrollo simultaneamente.</div>
+      <div class="source"><a href="https://www.producthunt.com/products/gleap?launch=gleap-2">Product Hunt</a> &bull; <a href="https://gleap.io/">Gleap</a></div>
+    </div>
+
+    <div class="news-item hot">
+      <h3>Cursor Live Apps: deploy directo desde el IDE con un prompt</h3>
+      <div class="what">Cursor (ahora Grok Build tras la adquisicion por SpaceX) permite describir una app y un agente cloud la construye, provisiona Postgres, y la despliega con URL publica. Incluye checks de seguridad antes de publicar.</div>
+      <div class="why">Elimina la friccion de deploy para MVPs y prototipos: describes, builds, ships. Perfecto para validar ideas rapido como founder tecnico.</div>
+      <div class="source"><a href="https://cursor.com/changelog/build-live-apps">Cursor Changelog</a> &bull; <a href="https://thenewstack.io/cursor-ai-app-deployment/">The New Stack</a></div>
+    </div>
+
+    <h2 class="section-title">Startups y Productos con IA</h2>
+
+    <div class="news-item">
+      <h3>Willow Notetaker: notas de reuniones sin bot visible en la llamada</h3>
+      <div class="what">Willow toma notas de meetings sin agregar un participante bot a la llamada, resolviendo el problema de privacidad y la incomodidad de tener un recorder visible. Genera resumen, action items y transcripcion.</div>
+      <div class="why">Para founders que hacen discovery calls o demos, eliminar el bot visible reduce friccion con prospectos y mantiene la conversacion natural.</div>
+      <div class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-17">Startup Corners</a></div>
+    </div>
+
+    <div class="news-item hot">
+      <h3>Kea by Heard Labs: agentes AI que trabajan durante tus calls</h3>
+      <div class="what">Kea despliega agentes que se unen a reuniones y ejecutan tareas en tiempo real durante la llamada: buscar datos, actualizar CRM, crear tickets. Va mas alla de solo transcribir.</div>
+      <div class="why">La diferencia entre un notetaker y un agente que actua durante la reunion es enorme para productividad en ventas o soporte tecnico.</div>
+      <div class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-17">Startup Corners</a></div>
+    </div>
+
+    <h2 class="section-title">IA + Salud y Bienestar</h2>
+
+    <div class="news-item">
+      <h3>HaloScape + Tenovi: monitoreo remoto de pacientes con AI</h3>
+      <div class="what">HaloScape se asocia con Tenovi para combinar dispositivos de monitoreo remoto de pacientes con analisis de salud impulsado por AI. Permite seguimiento continuo con interpretacion inteligente de datos vitales.</div>
+      <div class="why">La interseccion de wearables + AI para salud es un mercado en expansion; este tipo de integraciones abre oportunidades para marketplaces de servicios de salud conectados.</div>
+      <div class="source"><a href="https://insider.fitt.co/">Fitt Insider</a></div>
+    </div>
+
+    <footer>
+      <p>Generado automaticamente con Claude Code &bull; Filtrado para devs construyendo producto</p>
+      <p>Fuentes: TechCrunch, SiliconANGLE, Product Hunt, Startup Corners, Fitt Insider, OpenTools.ai, BeevR, BetaNews, SD Times</p>
+    </footer>
+  </div>
+</body>
+</html>
