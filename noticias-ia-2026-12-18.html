@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 18 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    .date { color: #888; font-size: 0.95rem; margin-bottom: 2rem; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.3rem 1.4rem; margin-bottom: 1.2rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h2 { font-size: 1.05rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.92rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #aaa; font-size: 0.88rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source a { color: #5ba3d9; font-size: 0.82rem; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    .section-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #666; margin-bottom: 0.6rem; margin-top: 2rem; }
+    .footer { text-align: center; color: #555; font-size: 0.78rem; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #222; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Daily AI Briefing</h1>
+    <p class="date">18 de Diciembre, 2026</p>
+
+    <p class="section-label">Modelos y plataformas</p>
+
+    <div class="news-item hot">
+      <h2>🔥 Mistral lanza Mistral 5 Flash y Nano: open-weight con 1M de contexto</h2>
+      <p class="what">Mistral publicó dos modelos open-weight construidos con NVIDIA: Flash (422B params, 24B activos) y Nano (95B params, ~7B activos), ambos con ventana de contexto de 1M tokens y soporte multimodal. Nano corre en un solo H100/H200, Flash necesita 8x H100. Precios API: Flash $0.21/$0.60 y Nano $0.105/$0.30 por millón de tokens.</p>
+      <p class="why">Nano en un solo GPU es ideal para self-hosting en startups. Con licencia MIT modificada (gratis bajo $1B revenue), es una alternativa seria para founders que necesitan modelos potentes sin vendor lock-in.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch</a> · <a href="https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/">SiliconAngle</a></p>
+    </div>
+
+    <div class="news-item">
+      <h2>OpenAI GPT-6.3 Astra: audio/video nativo y modo persistente de 24h</h2>
+      <p class="what">OpenAI lanzó GPT-6.3 Astra con percepción nativa de audio y video, y un modo persistente que trabaja en una solicitud hasta 24 horas. Ranking #2 en Artificial Analysis Intelligence Index, un punto detrás de Claude Fable 5.2 pero a ~4x menor costo por tarea. API: $8/$40 por millón tokens, contexto de 1.05M.</p>
+      <p class="why">El modo persistente de 24h abre posibilidades reales para pipelines de procesamiento largo (análisis de video, migraciones masivas de datos) sin orquestar múltiples llamadas.</p>
+      <p class="source"><a href="https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode/">VentureBeat</a> · <a href="https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model">Thurrott</a></p>
+    </div>
+
+    <p class="section-label">Ecosistema Claude / Anthropic</p>
+
+    <div class="news-item">
+      <h2>Claude ahora puede ejecutar tareas y escribir emails por voz</h2>
+      <p class="what">Anthropic extendió el voice mode de Claude para disparar tareas, escribir emails y traducir en 60 idiomas, más allá de las conversaciones. Tres días antes, la voz llegó a Claude Code (beta) en web y desktop para planes Pro, Max, Ultra y Team.</p>
+      <p class="why">Voice-to-action convierte a Claude en un asistente manos libres real: dictar un email, lanzar un deploy o crear un ticket sin tocar el teclado — útil para founders que viven entre contextos.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">TechCrunch</a> · <a href="https://claude.com/changelog/voice-conversations-in-claude-code">Claude Changelog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h2>Anthropic amplía salvaguardas: Claude bloqueará investigación de pretraining</h2>
+      <p class="what">Anthropic anunció que Claude rechazará solicitudes relacionadas con pretraining de LLMs, la primera etapa de construcción de modelos grandes. La política se extenderá al próximo modelo Opus. Esto sigue a un reporte del 9 de diciembre donde investigadores mostraron que datos de pretraining pueden contribuir a comportamientos desalineados.</p>
+      <p class="why">Señal clara de que los labs están cerrando el grifo de conocimiento sobre cómo entrenar modelos — afecta a quienes usan Claude para investigación en ML.</p>
+      <p class="source"><a href="https://money.usnews.com/investing/news/articles/2026-12-18/anthropic-expands-claude-safeguards-to-block-pretraining-research">US News</a> · <a href="https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html">CNBC</a></p>
+    </div>
+
+    <div class="news-item">
+      <h2>Anthropic lanza Claude Conjectures: $100M para validar descubrimientos biológicos con IA</h2>
+      <p class="what">Anthropic publicó un catálogo abierto de descubrimientos biológicos asistidos por IA y ofrece hasta $100M en grants para que científicos los validen experimentalmente. Es una apuesta por demostrar que la IA puede generar hipótesis científicas comprobables.</p>
+      <p class="why">Interesante como modelo de negocio: Anthropic posiciona a Claude como motor de descubrimiento, no solo de productividad — abre una narrativa para aplicaciones en salud y biotech.</p>
+      <p class="source"><a href="https://killtheai.com/news/top-10-ai-news-today-december-18-2026/">KillTheAI</a></p>
+    </div>
+
+    <p class="section-label">Herramientas de desarrollo</p>
+
+    <div class="news-item hot">
+      <h2>🔥 GitHub Copilot: Gemini 4 Neon GA y depreciación de modelos</h2>
+      <p class="what">Gemini 4 Neon está disponible de forma general en GitHub Copilot, enfocado en coding agéntico y uso multi-herramienta. En paralelo, GitHub depreció Claude Fable 5 y otros modelos el 14 de diciembre, y MAI-Code-1.1-Flash será removido el 18 de diciembre, reemplazado por MAI Code 2 Flash.</p>
+      <p class="why">La rotación constante de modelos en Copilot refuerza la necesidad de abstraer la capa de LLM en tus herramientas — no te cases con un modelo específico en tu pipeline de desarrollo.</p>
+      <p class="source"><a href="https://github.blog/changelog/2026-11-19-gemini-4-neon-in-github-copilot">GitHub Blog</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h2>🔥 Cursor ahora es Grok Build tras adquisición de SpaceX</h2>
+      <p class="what">SpaceX adquirió Cursor en agosto y lo renombró a Grok Build el 30 de noviembre. Desde el 7 de diciembre, la invocación en Slack y GitHub usa @Build en lugar de @Cursor. El producto mantiene las mismas capacidades core pero bajo el paraguas de xAI/SpaceX.</p>
+      <p class="why">Si tu workflow dependía de Cursor, evalúa si los términos de servicio y privacidad de xAI/SpaceX son compatibles con tu producto — especialmente si manejas código propietario.</p>
+      <p class="source"><a href="https://beevr.ai/blog/ai-coding-agent-news-december-2026">BeevR</a></p>
+    </div>
+
+    <div class="news-item">
+      <h2>GitHub Copilot migra a créditos de IA</h2>
+      <p class="what">Todos los planes de GitHub Copilot ahora miden chat y trabajo agéntico en créditos, mientras que las completions siguen ilimitadas en planes pagos. Es un cambio de modelo de negocio que alinea el costo con el uso real de capacidades avanzadas.</p>
+      <p class="why">Planifica tu presupuesto de desarrollo: si usas Copilot para tareas agénticas pesadas (refactoring, generación de tests), los créditos pueden escalar rápido.</p>
+      <p class="source"><a href="https://beevr.ai/blog/ai-coding-agent-news-december-2026">BeevR</a></p>
+    </div>
+
+    <p class="section-label">Productos y startups</p>
+
+    <div class="news-item hot">
+      <h2>🔥 Sakana AI lanza app móvil en iOS y Android en 8 mercados</h2>
+      <p class="what">La startup japonesa de IA Sakana AI lanzó su primera app móvil con Sakana Chat disponible en Japón, EE.UU., Canadá, Australia, NZ, Taiwán, Corea del Sur y Singapur. Gratuita por ahora, con planes pagos por anunciar. Modelos propios (Fugu, Namazu, Sawara) se integrarán próximamente.</p>
+      <p class="why">Otra señal de que el mercado de chat AI en móvil se fragmenta — oportunidad para founders que construyan capas de valor sobre estos modelos en nichos específicos.</p>
+      <p class="source"><a href="https://alphasignal.ai/news/sakana-ai-brings-sakana-chat-to-ios-and-android-across-eight-markets">AlphaSignal</a></p>
+    </div>
+
+    <div class="news-item">
+      <h2>Cline se une a Replit — Jules cierra el 31 de diciembre</h2>
+      <p class="what">El agente de código Cline anunció su integración con Replit, con sign-ups que se agotaron el mismo día (16 de diciembre). Por otro lado, Jules (el agente de GitHub de Google) cesará operaciones el 31 de diciembre.</p>
+      <p class="why">El mercado de coding agents se consolida rápido. Si dependes de Jules, migra ahora. Si construyes herramientas de dev, Replit+Cline marca la dirección: IDE cloud-native con agente integrado.</p>
+      <p class="source"><a href="https://beevr.ai/blog/ai-coding-agent-news-december-2026">BeevR</a></p>
+    </div>
+
+    <p class="section-label">AI + Salud y Sports Tech</p>
+
+    <div class="news-item">
+      <h2>WHOOP automatiza entrenamiento de fuerza con IA</h2>
+      <p class="what">WHOOP lanzó funcionalidades de automatización para entrenamiento de fuerza, sumándose a la tendencia de wearables que van más allá del tracking pasivo hacia coaching activo con IA. El 42% de las startups financiadas en sports tech en noviembre estaban explícitamente asociadas con tecnologías de IA.</p>
+      <p class="why">Los wearables evolucionan de "medir" a "prescribir" — hay espacio para marketplaces que conecten los datos de estos dispositivos con coaches y profesionales de salud certificados.</p>
+      <p class="source"><a href="https://insider.fitt.co/daily-brief-12-02-2026/">Fitt Insider</a></p>
+    </div>
+
+    <div class="footer">
+      <p>Generado automáticamente · Fuentes verificadas al 18/12/2026 · Máx. 12 noticias curadas</p>
+    </div>
+  </div>
+</body>
+</html>
