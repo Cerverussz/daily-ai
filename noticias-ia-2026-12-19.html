@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 19 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>19 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Microsoft Work IQ MCP Server: conecta agentes AI a todo Microsoft 365</h3>
+      <p class="what">Microsoft public&oacute; su servidor MCP de Work IQ, que colapsa cientos de operaciones de Microsoft Graph (mail, calendario, Teams, archivos) en solo 10 herramientas gen&eacute;ricas accesibles por cualquier agente compatible con MCP. Se instala con <code>npx @microsoft/workiq mcp</code> y autentica v&iacute;a Entra ID.</p>
+      <p class="why">Si tu producto necesita integrarse con el ecosistema Office/M365, esto te ahorra semanas de wrappers manuales contra Graph API.</p>
+      <p class="source"><a href="https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/work-iq/mcp/overview">Microsoft Learn</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Replit adquiere Cline (~$110M): coding agents open-source llegan al enterprise</h3>
+      <p class="what">Replit compr&oacute; Cline (15M+ descargas, 100K+ DAUs) en un deal all-stock. Cline seguir&aacute; open-source bajo Apache 2.0, pero ahora a&ntilde;ade despliegue on-premises a la plataforma cloud de Replit, dando a empresas control sobre d&oacute;nde corren sus agentes de c&oacute;digo.</p>
+      <p class="why">La consolidaci&oacute;n del mercado de AI coding tools se acelera; si depend&iacute;as de Cline standalone, migra tu workflow antes del 15 de enero cuando expiran las suscripciones.</p>
+      <p class="source"><a href="https://www.replit.com/news/replit-acquires-cline">Replit Blog</a> &bull; <a href="https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation">AI Weekly</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones t&eacute;cnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Google lanza Gemini Helium: coding m&aacute;s barato y r&aacute;pido que Hydrogen</h3>
+      <p class="what">Gemini Helium reemplaza a Hydrogen como modelo mid-tier de Google para coding. Reduce costos de coding en 20-30%, los devs cancelan/revierten sus edits 40% menos, y cuesta $1.50/$7.50 por mill&oacute;n de tokens. Disponible en Gemini API, AI Studio, Antigravity y Vercel.</p>
+      <p class="why">A ese precio y con mejor tasa de aceptaci&oacute;n de edits, es candidato serio como modelo de subagentes en pipelines de coding donde antes usabas Flash.</p>
+      <p class="source"><a href="https://9to5google.com/2026/12/18/gemini-helium/">9to5Google</a> &bull; <a href="https://cryptobriefing.com/google-gemini-helium-coding-costs/">Crypto Briefing</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>OpenAI lanza GPT-Live-1.2: video y pantalla en tiempo real via API</h3>
+      <p class="what">GPT-Live-1.2 a&ntilde;ade video en vivo y compartir pantalla a ChatGPT Voice, disponible en iOS y Android para planes pagos. Tambi&eacute;n llega a la API con full-duplex video, permitiendo construir agentes que ven, escuchan y hablan simult&aacute;neamente.</p>
+      <p class="why">La API de video en tiempo real abre un nuevo tipo de producto: asistentes visuales que gu&iacute;an tareas f&iacute;sicas, soporte t&eacute;cnico con c&aacute;mara, o coaching remoto con feedback instant&aacute;neo.</p>
+      <p class="source"><a href="https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing">The Next Web</a> &bull; <a href="https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html">Android Headlines</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; Grok Build (ex-Cursor) lanza Live Apps: deploy instant&aacute;neo desde el editor</h3>
+      <p class="what">Desde que SpaceX rebautiz&oacute; Cursor como Grok Build (nov 30), la herramienta ahora puede provisionar Postgres, hosting y dominio personalizado directamente desde el agente. El resultado: una app live con URL compartible sin salir del editor.</p>
+      <p class="why">Esto compite directo con Replit y Vercel para prototipos r&aacute;pidos; si est&aacute;s evaluando herramientas para MVPs, el flujo editor-to-deploy sin fricci&oacute;n es un game changer.</p>
+      <p class="source"><a href="https://thenewstack.io/spacex-cursor-grok-build/">The New Stack</a> &bull; <a href="https://x.ai/news/grok-build-for-everyone">xAI Blog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Google AI Edge: decisiones estructuradas on-device en AI Edge Gallery</h3>
+      <p class="what">Google public&oacute; una nueva capacidad en AI Edge Gallery para ejecutar decisiones estructuradas directamente en dispositivo, sin round-trip al cloud. La arquitectura recomendada en 2026: tareas privadas e instant&aacute;neas en device (via LiteRT/Gemini Nano), razonamiento pesado en la nube.</p>
+      <p class="why">Para apps Android que necesitan respuestas instant&aacute;neas con datos sensibles del usuario (salud, finanzas), on-device AI ya no es experimental sino el path oficial de Google.</p>
+      <p class="source"><a href="https://developers.google.com/edge">Google AI Edge</a></p>
+    </div>
+
+    <!-- EJE 3: Creaci&oacute;n de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; GitHub Copilot Fusion GA: todo basado en cr&eacute;ditos, descuento termina dic 31</h3>
+      <p class="what">Copilot Fusion ya est&aacute; disponible en todos los planes. El modelo cobra por uso real (1 cr&eacute;dito = $0.01 USD) seg&uacute;n el modelo que Fusion elija por tarea, con completions ilimitadas en planes pagos. El descuento del 30% sobre costos de modelo expira el 31 de diciembre.</p>
+      <p class="why">Si usas Copilot en tu equipo, revisa tu consumo de cr&eacute;ditos antes de que suba ~43% en enero; eval&uacute;a si los modelos que Fusion rutea justifican el costo vs alternativas directas.</p>
+      <p class="source"><a href="https://github.blog/news-insights/enterprise-news/github-copilot-is-moving-to-usage-based-billing/">GitHub Blog</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Vibe-coding startup Anything cierra tras $100M de valuaci&oacute;n</h3>
+      <p class="what">Anything, que permit&iacute;a construir apps con lenguaje natural, cierra operaciones un a&ntilde;o despu&eacute;s de alcanzar $100M de valuaci&oacute;n. Es la primera baja notable en el espacio de vibe-coding, donde la competencia de players con distribuci&oacute;n (Replit, Grok Build, Vercel) se intensifica.</p>
+      <p class="why">Lecci&oacute;n para founders: en AI tooling, la herramienta sola no es moat; necesitas distribuci&oacute;n (IDE, plataforma cloud) o lock-in real para sobrevivir la commoditizaci&oacute;n.</p>
+      <p class="source"><a href="https://founderbureau.com/news">Founder Bureau</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item">
+      <h3>Claude Duet disponible globalmente en 150+ pa&iacute;ses</h3>
+      <p class="what">Claude Duet sali&oacute; del waitlist y ahora est&aacute; disponible en Pro, Max, Ultra y Team en m&aacute;s de 150 pa&iacute;ses. Duet permite colaboraci&oacute;n en tiempo real entre usuario y Claude en documentos y proyectos.</p>
+      <p class="why">Si trabajas solo o en equipo peque&ntilde;o, Duet convierte a Claude en un co-worker persistente en lugar de un chatbot stateless &mdash; ideal para iterar specs, PRDs o c&oacute;digo.</p>
+      <p class="source"><a href="https://www.parikshitkhanna.com/post/claude-december-2026-duet-design-auto-router">Parikshit Khanna</a> &bull; <a href="https://www.contextstudios.ai/blog/anthropic-updates-december-2026-claude">Context Studios</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Design se integra directo en el chat principal de Claude</h3>
+      <p class="what">Claude Design dej&oacute; de ser un sitio separado y ahora vive dentro del chat principal de Claude (desde dic 14). La URL independiente redirige al chat. Esto unifica dise&ntilde;o visual, prototipado y conversaci&oacute;n en un solo flujo.</p>
+      <p class="why">Para founders t&eacute;cnicos sin dise&ntilde;ador, tener prototipado visual integrado en el mismo chat donde iteras l&oacute;gica de negocio elimina un paso m&aacute;s del workflow.</p>
+      <p class="source"><a href="https://www.parikshitkhanna.com/post/claude-december-2026-duet-design-auto-router">Parikshit Khanna</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>&#x1F525; OpenAI GPT-Live-1.2 abre video API para coaching y salud remota</h3>
+      <p class="what">La API full-duplex de video de GPT-Live-1.2 permite construir agentes que ven al usuario en tiempo real mientras conversan. Casos de uso inmediatos: coaching deportivo con correcci&oacute;n de forma en vivo, teleconsultas de fisioterapia con an&aacute;lisis visual, y gu&iacute;as de ejercicio interactivas.</p>
+      <p class="why">Si est&aacute;s en sports tech o wellness marketplaces, la barrera para ofrecer coaching visual AI-powered baj&oacute; dr&aacute;sticamente &mdash; ya no necesitas construir tu propio pipeline de visi&oacute;n.</p>
+      <p class="source"><a href="https://unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/">Unite.AI</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 19/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
