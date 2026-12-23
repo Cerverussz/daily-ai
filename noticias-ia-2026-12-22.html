@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 22 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>22 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con artefactos 3D</h3>
+      <p class="what">Anthropic lanzó el 21 de diciembre Claude Opus 5.6 y Sonnet 5.6, con mejoras sustanciales en coding, visión espacial y un nuevo tipo de artefacto 3D que permite generar, editar y exportar modelos tridimensionales directamente desde Claude. Unity probó una versión pre-release para modelar su oficina de Montreal en tiempo real.</p>
+      <p class="why">Los artefactos 3D abren un canal nuevo para prototipar UI espaciales o assets de producto sin salir de tu flujo de desarrollo con Claude.</p>
+      <p class="source"><a href="https://www.anthropic.com/news/claude-opus-5-6">Anthropic</a> &bull; <a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch</a> &bull; <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Simon Willison</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic entra al Nasdaq-100 y duplica l&iacute;mites de uso navide&ntilde;os</h3>
+      <p class="what">Anthropic (ticker ANT) se incorporó al Nasdaq-100 el 21 de diciembre bajo las reglas de entrada rápida, apenas semanas después de su IPO. Simultáneamente, los planes de pago reciben el doble de límites de uso del 21 de diciembre al 3 de enero.</p>
+      <p class="why">Los límites duplicados son una ventana ideal para probar flujos intensivos con Claude Code en tu producto antes de que vuelvan a la normalidad.</p>
+      <p class="source"><a href="https://www.neowin.net/news/anthropic-launches-claude-opus-56-and-sonnet-56-raises-holiday-usage-limits/">Neowin</a> &bull; <a href="https://techbuzz.ai/articles/anthropic-joins-nasdaq-100-lands-in-millions-of-portfolios">TechBuzz</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 OpenAI Skydive llega a Windows: agente de computer-use por voz en tiempo real</h3>
+      <p class="what">OpenAI expandió Skydive a Windows el 18 de diciembre, cuatro días después de su debut en Mac. El agente controla aplicaciones de escritorio por voz o texto usando video continuo en vez de capturas, con velocidades de hasta 10-26x más rápido que la generación anterior de computer-use.</p>
+      <p class="why">Computer-use a esta velocidad convierte la automatización de desktop en algo viable para pipelines de QA, scraping de datos y testing de flujos complejos de tu producto.</p>
+      <p class="source"><a href="https://openai.com/blog/meet-skydive">OpenAI</a> &bull; <a href="https://www.ibtimes.com.au/openai-skydive-ai-computer-control-1881127">IBTimes</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Sakana AI lanza Fugu Max v2 y open-sourcea Sakana Code</h3>
+      <p class="what">Sakana AI liberó Fugu Max v2 a $1/M input tokens (mitad del precio anterior) con 72.2% en Terminal-Bench 4.0, y publicó Sakana Code como agente de coding open-source bajo Apache 2.0. Ofrecen $10 en créditos gratis hasta enero 2027.</p>
+      <p class="why">Un modelo de routing multi-agente a $1/M input es una opción real para tareas de alto volumen donde necesitas calidad sin el costo de modelos frontier.</p>
+      <p class="source"><a href="https://unite.ai/sakana-ai-releases-open-source-coding-agent-and-fugu-max-v2">Unite.ai</a> &bull; <a href="https://fourweekmba.com/ai-sakana-open-sources-a-coding-agent-halves-fugu-input-price/">FourWeekMBA</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Copilot Fusion disponible en todos los planes de GitHub Copilot</h3>
+      <p class="what">GitHub Copilot Fusion, el sistema de routing multi-modelo que selecciona automáticamente el mejor LLM por tarea, llegó a GA en VS Code, JetBrains, CLI y la app de Copilot. No tiene fee adicional de orquestación; cobra por modelo subyacente con 30% de descuento temporal para suscriptores.</p>
+      <p class="why">Si usas Copilot en tu flujo diario, Fusion elimina la necesidad de cambiar manualmente entre modelos según la tarea.</p>
+      <p class="source"><a href="https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion">GitHub Blog</a> &bull; <a href="https://thenewstack.io/github-copilot-fusion/">The New Stack</a></p>
+    </div>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item">
+      <h3>Google cierra Jules el 31 de diciembre; Antigravity hereda el coding agente</h3>
+      <p class="what">Google confirmó el shutdown de Jules, su agente de coding asíncrono, para el 31 de diciembre. Los usuarios ya están en modo read-only desde noviembre. Las capacidades se consolidan en Antigravity, aunque cloud execution aún no está disponible ahí.</p>
+      <p class="why">Si dependías de Jules para PRs autónomos, exporta tus datos ahora y evalúa Antigravity Remote Agents o Claude Code como reemplazo antes de fin de año.</p>
+      <p class="source"><a href="https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to">TechRadar</a> &bull; <a href="https://magica.com/news/google-jules-coding-agent-shutdown-december-2026">Magica</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Raycast Agents: Claude Code y Codex en una sola app de Mac</h3>
+      <p class="what">Raycast lanzó Agents, una interfaz unificada que permite correr Claude Code y OpenAI Codex desde la misma app de productividad en Mac. Integra el flujo de agentes de coding directamente en el launcher que muchos devs ya usan a diario.</p>
+      <p class="why">Si ya usas Raycast, esto elimina el context-switching entre terminal y herramientas de AI coding, todo accesible con un atajo de teclado.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-22">StartupCorners</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Backstop: control de presupuesto en tiempo real para agentes AI</h3>
+      <p class="what">Backstop es una herramienta que añade límites de gasto in-process a agentes AI, deteniendo ejecuciones antes de que el costo se dispare. Resuelve uno de los mayores riesgos operativos de correr agentes autónomos en producción: el gasto descontrolado por loops o errores.</p>
+      <p class="why">Si estás integrando agentes en tu backend o marketplace, esto es infraestructura esencial para no tener una sorpresa de $500 en tu factura de API.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-18">StartupCorners</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Wring 2.0: redacción offline de secretos antes de pegar en AI</h3>
+      <p class="what">Wring 2.0 detecta y redacta claves API, tokens y secretos en tu portapapeles antes de que los pegues en cualquier herramienta de AI. Todo el procesamiento es local en Mac, sin enviar datos a ningún servidor.</p>
+      <p class="why">Resuelve un problema real de seguridad operativa: evitar que se filtren secretos de producción cada vez que pegas logs o config en Claude o ChatGPT.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-18">StartupCorners</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Agentrail: analytics y evals open-source para agentes AI</h3>
+      <p class="what">Agentrail ofrece observabilidad para agentes AI con analytics de rendimiento y evaluaciones automatizadas. Es open-source y permite entender qué hace un agente, dónde falla y cómo mejorar sus resultados en producción.</p>
+      <p class="why">Si estás corriendo agentes AI como parte de tu producto, necesitas visibilidad sobre su comportamiento real antes de escalar.</p>
+      <p class="source"><a href="https://startupcorners.com/digest/product-digest-2026-12-20">StartupCorners</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item">
+      <h3>Mercado de wearables AI alcanza $74.5B con coaching predictivo como tendencia dominante</h3>
+      <p class="what">Un informe de ResearchAndMarkets valora el mercado de wearables AI en $74.52B para 2026, proyectando $132B para 2030. Los drivers principales: wellness preventivo con AI, sensores biométricos continuos, coaching personalizado y telemedicina integrada directamente en dispositivos.</p>
+      <p class="why">Si estás en sports tech o health, la oportunidad está en el software de coaching AI sobre hardware existente, no en competir con Apple o Samsung en dispositivos.</p>
+      <p class="source"><a href="https://finance.yahoo.com/technology/ai/articles/ai-powered-consumer-wellness-wearable-141700280.html">Yahoo Finance</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 22/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
