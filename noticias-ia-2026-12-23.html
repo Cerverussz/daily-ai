@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 23 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>23 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Amazon abre su marketplace a agentes AI externos por primera vez v&iacute;a Shopping MCP</h3>
+      <p class="what">Amazon firm&oacute; un acuerdo con Instinct, un asistente personal AI, para que su agente acceda al cat&aacute;logo de Amazon v&iacute;a Shopping MCP y haga recomendaciones de productos a sus usuarios. Es la primera vez que Amazon permite a un agente AI externo integrar su tienda, despu&eacute;s de haber bloqueado a docenas incluyendo ChatGPT y Muse de Meta.</p>
+      <p class="why">Si construyes un agente de compras o marketplace, Shopping MCP es el protocolo que debes estudiar &mdash; Amazon est&aacute; se&ntilde;alando c&oacute;mo ser&aacute; la interfaz del e-commerce con agentes AI.</p>
+      <p class="source"><a href="https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations">Fortune</a> &bull; <a href="https://www.techrepublic.com/article/news-amazon-instinct-ai-shopping-checkout/">TechRepublic</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Cognition lanza Devin para iPhone y iPad; app Android en beta construida por el propio Devin</h3>
+      <p class="what">El agente de coding Devin ya tiene app nativa en iOS con sesiones, push notifications, Devin Voice para planning y merge de PRs desde el tel&eacute;fono. La app Android est&aacute; en beta abierta en Google Play &mdash; y seg&uacute;n Cognition, fue construida por el propio Devin en 44 d&iacute;as.</p>
+      <p class="why">Gestionar tu coding agent desde el m&oacute;vil cambia el flujo de trabajo: puedes aprobar PRs y responder pings sin abrir el laptop, y el dato de la app auto-construida es un caso real de agente AI como equipo de desarrollo.</p>
+      <p class="source"><a href="https://www.techrepublic.com/article/news-devin-ai-coding-app-iphone-ipad/">TechRepublic</a> &bull; <a href="https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/">Digital Trends</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Meta lanza Muse Network: agentes AI personales que coordinan entre s&iacute;</h3>
+      <p class="what">Muse Network permite que tu agente AI de Meta se comunique con los agentes de tus contactos para coordinar planes, comparar calendarios y manejar seguimientos autom&aacute;ticamente. Ambas partes deben aprobar cada conexi&oacute;n y pueden ver las conversaciones entre agentes en tiempo real.</p>
+      <p class="why">Es el primer protocolo de coordinaci&oacute;n inter-agentes a escala consumidor &mdash; si tu producto tiene usuarios con agentes personales, necesitas pensar c&oacute;mo integrarte con esta capa.</p>
+      <p class="source"><a href="https://about.fb.com/news/2026/12/muse-network/">Meta Blog</a> &bull; <a href="https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/">SiliconAngle</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Kimi K3.2 Flash de Moonshot: 1M tokens de contexto a costos m&iacute;nimos</h3>
+      <p class="what">Moonshot lanz&oacute; su primer modelo Flash con 1M tokens de contexto nativo y soporte de imagen/video, dise&ntilde;ado para tareas de alto volumen como procesamiento de documentos y agentes en tiempo real. API planeada a $0.30/M input y $1.20/M output, con cach&eacute; a $0.006/M &mdash; pesos open-source pr&oacute;ximamente.</p>
+      <p class="why">A esos precios con 1M de contexto, es una alternativa seria para pipelines de procesamiento masivo donde necesitas eficiencia por encima de inteligencia m&aacute;xima.</p>
+      <p class="source"><a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">TechNode</a> &bull; <a href="https://kimi.com/en/blog/kimi-k3-2-flash">Kimi Blog</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Google cierra Jules el 31 de diciembre; Antigravity llega a m&oacute;viles con Gemini Helium</h3>
+      <p class="what">El agente de coding Jules entra en modo read-only y cierra definitivamente el 31 de diciembre; Google migra usuarios a Antigravity, su plataforma de coding en la nube que ahora tiene app m&oacute;vil en Android e iOS. Gemini Helium, lanzado el 18 de diciembre, es el nuevo modelo default en las apps de Google incluyendo Antigravity.</p>
+      <p class="why">Si usabas Jules, migra y exporta antes de fin de a&ntilde;o; si construyes sobre Gemini, Helium es ahora el modelo que ven tus usuarios por defecto.</p>
+      <p class="source"><a href="https://thebeat.dev/deep-dives/google-shuts-down-jules/">TheBeat.dev</a> &bull; <a href="https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe">The Next Web</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Amazon Ergo: primer modelo open-weight de Amazon, 1.1T par&aacute;metros para coding agents</h3>
+      <p class="what">Amazon lanz&oacute; Ergo en re:Invent, un modelo MoE de 1.1 trillones de par&aacute;metros (55B activos) optimizado para agentes de coding y tareas multi-paso. Pesos en Hugging Face con licencia comercial, disponible en Bedrock a $1/M input y $3/M output, corriendo a +400 tokens/segundo.</p>
+      <p class="why">Un modelo open-weight de esta escala compatible con Claude Code, Codex y Kiro te da una alternativa auto-hospedable para pipelines de coding donde quieres control total sin vendor lock-in.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> &bull; <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">AWS Bedrock Docs</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Claude Opus 5.6 y Sonnet 5.6: salto en coding, visi&oacute;n y simulaci&oacute;n al mismo precio</h3>
+      <p class="what">Anthropic lanz&oacute; Opus 5.6 con mejoras significativas en visi&oacute;n, razonamiento espacial, auto-correcci&oacute;n y generaci&oacute;n 3D. Sonnet 5.6 detecta 34% m&aacute;s bugs que su predecesor y ahora es el modelo default para usuarios gratuitos &mdash; precios de API sin cambios: Opus $4/$20 y Sonnet $2/$10 por mill&oacute;n de tokens.</p>
+      <p class="why">Sonnet 5.6 gratis eleva el piso de lo que puedes ofrecer a usuarios free en tu producto; Opus 5.6 en la API mantiene precio con capacidades visiblemente superiores en tareas visuales y de c&oacute;digo.</p>
+      <p class="source"><a href="https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/">Android Authority</a> &bull; <a href="https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution">VentureBeat</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude 3D Builds: de texto a objetos 3D imprimibles en chat</h3>
+      <p class="what">Nueva funcionalidad en beta que permite describir un objeto y Claude genera un modelo 3D con simulaci&oacute;n f&iacute;sica, refinamiento iterativo y exportaci&oacute;n a STL, 3MF o STEP para impresi&oacute;n 3D. Acepta texto, fotos, sketches o archivos CAD como input &mdash; disponible en planes Pro, Max y Ultra.</p>
+      <p class="why">Si tu producto toca hardware o manufactura, esto reduce el ciclo de prototipado a una conversaci&oacute;n: dise&ntilde;o, simulaci&oacute;n y archivo listo para imprimir en un solo flujo.</p>
+      <p class="source"><a href="https://all3dp.com/4/anthropics-new-claude-3d-builds-lets-you-design-simulate-3d-print-via-chat/">All3DP</a> &bull; <a href="https://thenewstack.io/claude-3d-builds-cad/">The New Stack</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic propone &ldquo;speed limit&rdquo; de 60-90 d&iacute;as a la auto-mejora de modelos AI</h3>
+      <p class="what">En su publicaci&oacute;n &ldquo;When AI Builds Itself&rdquo;, Anthropic propone un per&iacute;odo de espera de 60-90 d&iacute;as antes de que un modelo AI nuevo pueda participar en entrenar al siguiente, y estima que AI capaz de auto-mejorarse podr&iacute;a llegar el pr&oacute;ximo verano. Google DeepMind confirm&oacute; que ya usa auto-mejora en Gemini.</p>
+      <p class="why">Si dependes del ritmo de mejora de modelos para tu roadmap, este tipo de regulaci&oacute;n podr&iacute;a espaciar los saltos de capacidad &mdash; planifica en consecuencia.</p>
+      <p class="source"><a href="https://www.anthropic.com/institute/recursive-self-improvement">Anthropic</a> &bull; <a href="https://www.scientificamerican.com/article/anthropic-warns-ai-may-soon-begin-recursive-self-improvement/">Scientific American</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>&#128293; Whoop adquiere Motra: tracking autom&aacute;tico de ejercicios con AI on-device</h3>
+      <p class="what">Whoop adquiri&oacute; la startup canadiense Motra y lanzar&aacute; MotionTrace en febrero 2027, una funcionalidad que detecta autom&aacute;ticamente m&aacute;s de 200 ejercicios de fuerza y registra sets y reps sin intervenci&oacute;n manual usando AI on-device. El equipo de Motra se integra a Whoop, que alcanz&oacute; $10B de valuaci&oacute;n este a&ntilde;o.</p>
+      <p class="why">AI on-device para reconocimiento de movimiento en wearables es el tipo de feature diferenciador que convierte una banda de fitness en plataforma de coaching &mdash; modelo replicable en cualquier vertical de sports tech.</p>
+      <p class="source"><a href="https://athletechnews.com/whoop-acquires-motra-startup-that-uses-ai-to-automatically-track-strength-training/">Athletech News</a> &bull; <a href="https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/">TechCrunch</a></p>
+    </div>
+
+    <footer>
+      <p>Curado por AI &mdash; Filtrado para devs que construyen producto &mdash; 23/12/2026</p>
+    </footer>
+  </div>
+</body>
+</html>
