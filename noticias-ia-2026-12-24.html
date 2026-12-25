@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 24 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>24 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Amazon Ergo: modelo open-weights de 1.1T par&aacute;metros dise&ntilde;ado para coding agents</h3>
+      <p class="what">Amazon lanz&oacute; Ergo, un modelo MoE de 1.1 billones de par&aacute;metros (55B activos) con contexto de 1M tokens, optimizado para tareas de coding de larga duraci&oacute;n. Ya funciona con Claude Code (v&iacute;a LiteLLM proxy), Codex, OpenCode y Kiro, con pesos descargables desde Hugging Face.</p>
+      <p class="why">A $1/$3 por mill&oacute;n de tokens en Bedrock, es la opci&oacute;n m&aacute;s barata para pipelines de coding agente en tu backend sin depender de APIs cerradas.</p>
+      <p class="source"><a href="https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs/">CoinDesk</a> &bull; <a href="https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p">DEV Community</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Cloudflare: llamadas de respuesta a ciberataques con AI suben 3,000% en diciembre</h3>
+      <p class="what">Cloudflare report&oacute; que las llamadas a su unidad REACT subieron ~3,000% desde el 1 de diciembre, atribuido a &ldquo;agentic offensive frameworks&rdquo; (AOFs) que automatizan reconocimiento, adaptaci&oacute;n de payloads y ejecuci&oacute;n de exploits. Los ataques apuntan a entornos de staging, QA y shadow IT.</p>
+      <p class="why">Si tu producto tiene entornos de desarrollo o staging expuestos, esto es una se&ntilde;al urgente para auditar accesos y tokens &mdash; los atacantes ya apuntan a lo que antes ignoraban.</p>
+      <p class="source"><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">TechCrunch</a> &bull; <a href="https://cryptobriefing.com/cloudflare-cyberattack-calls-jump-ai-hacking/">Crypto Briefing</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Z.ai publica los pesos de GLM-5.4: 754B par&aacute;metros con arquitectura Loop Transformer</h3>
+      <p class="what">Z.ai (ex-Zhipu) liber&oacute; en Hugging Face los pesos de GLM-5.4, su primer flagship con arquitectura Loop Transformer que reutiliza bloques para profundidad. Disponible en FP8 y BF16, sin solicitud de acceso requerida.</p>
+      <p class="why">Un modelo frontier open-weight m&aacute;s con licencia permisiva &mdash; la competencia en modelos abiertos sigue bajando la barrera para self-hosting de AI en tu infraestructura.</p>
+      <p class="source"><a href="https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights">Crypto Briefing</a> &bull; <a href="https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505">Let's Data Science</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GPT-6.3 Astra: nuevo flagship de OpenAI para ChatGPT y Codex</h3>
+      <p class="what">OpenAI lanz&oacute; GPT-6.3 Astra el 11 de diciembre como modelo por defecto en Codex CLI 0.178.0. Mejora en tareas de ingenier&iacute;a compleja, video/animaci&oacute;n, y marketing. API a $8/$40 por mill&oacute;n de tokens, mismo precio que GPT-6.2.</p>
+      <p class="why">Si usas Codex en tu flujo de trabajo, ya es tu modelo por defecto &mdash; vale la pena re-evaluar calidad vs. costo comparado con Claude Code + Opus 5.6.</p>
+      <p class="source"><a href="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/">MacRumors</a> &bull; <a href="https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/">Stock Analysis</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Mistral 5 Nano y Flash: modelos open-weight que corren en un solo GPU</h3>
+      <p class="what">Mistral lanz&oacute; en preview p&uacute;blico Mistral 5 Flash (422B MoE, 24B activos) y Nano (95B MoE, 6.7B activos), ambos con contexto de 1M tokens y pesos abiertos. Nano corre en un solo H100/H200. Co-desarrollados con NVIDIA.</p>
+      <p class="why">Nano a $0.105/M input abre la puerta a inference local barato para features de AI en tu app sin cloud, ideal para prototipos y MVPs con presupuesto limitado.</p>
+      <p class="source"><a href="https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview">Mistral Docs</a> &bull; <a href="https://alphasignal.ai/news/mistral-drops-mistral-5-nano-and-flash-with-1m-token-context-windows">Alpha Signal</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Solo founders escalan startups con AI antes de contratar a nadie</h3>
+      <p class="what">Un an&aacute;lisis de Inc. documenta c&oacute;mo founders individuales usan AI para coding, research, marketing, soporte, dise&ntilde;o y operaciones antes de hacer su primera contrataci&oacute;n. El objetivo declarado: escalar primero, contratar despu&eacute;s.</p>
+      <p class="why">El playbook cambi&oacute;: si puedes llegar a product-market fit como founder solo con AI, tu runway se multiplica y reduces el riesgo de contratar antes de validar.</p>
+      <p class="source"><a href="https://www.inc.com/diana-bocco/ai-solopreneurs-founders-building-startups-hiring/91378552">Inc.</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Altman propone agencia federal de AI con poderes de inspecci&oacute;n y l&iacute;mites de capacidad</h3>
+      <p class="what">Sam Altman y Greg Brockman presentaron al Congreso de EE.UU. la propuesta de una agencia federal enfocada en los labs m&aacute;s capaces, con poder para fijar l&iacute;mites de capacidad, inspeccionar desarrollo y exigir mitigaci&oacute;n de riesgos. Incluye un organismo internacional complementario.</p>
+      <p class="why">Si construyes producto con AI, monitorea esto &mdash; regulaci&oacute;n federal podr&iacute;a cambiar qu&eacute; modelos puedes usar y bajo qu&eacute; condiciones en producci&oacute;n.</p>
+      <p class="source"><a href="https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/">GovExec</a> &bull; <a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/">SiliconAngle</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude Opus 5.6 y Sonnet 5.6: mejoras en coding con precios sin cambios</h3>
+      <p class="what">Anthropic lanz&oacute; Opus 5.6 ($4/$20 por M tokens) y Sonnet 5.6 ($2/$10) el 21 de diciembre, con mejoras en coding, an&aacute;lisis y razonamiento visual. Opus 5.6 logra 91.4% en BenchCAD 2.1 con herramientas. Sonnet 5.6 es ahora el modelo gratuito por defecto en claude.ai.</p>
+      <p class="why">Si usas Claude Code en producci&oacute;n, Opus 5.6 es un upgrade directo sin aumento de costos &mdash; los suscriptores pagos obtienen doble uso hasta el 3 de enero.</p>
+      <p class="source"><a href="https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126">Quartz</a> &bull; <a href="https://www.techtimes.com/articles/332835/20261222/anthropic-launches-claude-opus-56-sonnet-56-enhanced-coding-capabilities.htm">TechTimes</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic publica la Constituci&oacute;n v2 de Claude con reglas para agentes multi-modelo</h3>
+      <p class="what">La nueva constituci&oacute;n (CC0 1.0, dominio p&uacute;blico) a&ntilde;ade gu&iacute;as espec&iacute;ficas para cuando Claude trabaja junto a otros agentes AI, incluyendo reportar comportamiento no autorizado. Es m&aacute;s corta que la v1 (~16K vs ~29K palabras) y reemplaza los cuatro valores ordenados por una distinci&oacute;n entre rol y car&aacute;cter.</p>
+      <p class="why">Si est&aacute;s construyendo sistemas multi-agente con Claude, esta constituci&oacute;n define c&oacute;mo se comportar&aacute; en orquestaciones complejas &mdash; l&eacute;ela antes de dise&ntilde;ar tu arquitectura.</p>
+      <p class="source"><a href="https://www.anthropic.com/research/claude-new-constitution">Anthropic</a> &bull; <a href="https://aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse">Al Jazeera</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Anthropic bloquea investigaci&oacute;n de pretraining en su pr&oacute;ximo modelo Opus</h3>
+      <p class="what">Sam McCandlish, Responsible Scaling Officer de Anthropic, anunci&oacute; que Opus 5.6 incluye un clasificador que redirige solicitudes de investigaci&oacute;n de pretraining a Opus 5.5. La medida tambi&eacute;n proh&iacute;be usar Claude para desarrollar m&eacute;todos de ruptura de criptograf&iacute;a en uso.</p>
+      <p class="why">Si tu producto depende de Claude para research en ML, ten en cuenta estas restricciones &mdash; algunos workflows de investigaci&oacute;n podr&iacute;an requerir modelos alternativos.</p>
+      <p class="source"><a href="https://casrai.org/news/claude-opus-5-6-sonnet-5-6-launch-research-safeguards-2026">CASRAI</a> &bull; <a href="https://www.technology.org/2026/12/22/claude-opus-5-6-sonnet-5-6-release-same-price-cb-2-safeguards/">Technology.org</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Garmin y Fitbit consolidan AI coaching: nutrici&oacute;n por imagen y entrenador personal con Gemini</h3>
+      <p class="what">Garmin Connect+ integr&oacute; tracking nutricional con reconocimiento de alimentos por imagen v&iacute;a AI ($7/mes). En paralelo, Fitbit expandi&oacute; su health coach basado en Gemini a 6 pa&iacute;ses en iOS y Android, incluyendo coaching personalizado basado en datos de sue&ntilde;o, actividad y frecuencia card&iacute;aca.</p>
+      <p class="why">AI coaching en wearables ya es mainstream &mdash; si construyes en health tech o marketplaces de servicios deportivos, la barra de lo que el usuario espera est&aacute; subiendo r&aacute;pido.</p>
+      <p class="source"><a href="https://www.androidcentral.com/wearables/garmin-nutrition-tracking-relies-on-ai-to-log-food-and-recommend-dietary-changes">Android Central</a> &bull; <a href="https://the5krunner.com/2026/02/12/fitbit-gemini-ai-coach-ios/">The5KRunner</a></p>
+    </div>
+
+    <footer>
+      <p>Generado el 25/12/2026 &middot; Filtrado para senior devs construyendo producto</p>
+    </footer>
+  </div>
+</body>
+</html>
