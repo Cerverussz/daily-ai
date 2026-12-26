@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 25 de Diciembre 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #ffffff; margin-bottom: 0.3rem; }
+    header p { color: #888; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #7c8aff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .news-item .what { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .news-item .why { color: #7c8aff; font-size: 0.85rem; font-style: italic; margin-bottom: 0.5rem; }
+    .news-item .source { font-size: 0.8rem; }
+    .news-item .source a { color: #5a6abf; text-decoration: none; }
+    .news-item .source a:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #555; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p>25 de diciembre de 2026 &mdash; Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <!-- EJE 1: Aplicaciones profesionales -->
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot">
+      <h3>🔥 OpenAI lanza 3 agentes prebuilt en su Agents API: code review, CI y seguridad</h3>
+      <p class="what">OpenAI a&ntilde;adi&oacute; tres agentes listos para usar en la beta de su Agents API: code review, diagn&oacute;stico de CI, y revisi&oacute;n de seguridad. Son read-only contra GitHub, devuelven reportes en Markdown con citas al c&oacute;digo, y permiten personalizar modelo, instrucciones y herramientas.</p>
+      <p class="why">Si ya tienes pipelines de CI/CD, puedes enchufar estos agentes como un reviewer autom&aacute;tico de PRs sin construir nada desde cero.</p>
+      <p class="source"><a href="https://dev.to/dikzma/openai-agents-api-prebuilt-agents-ci-diagnosis-code-review-and-security-review-30e8">DEV Community</a> &bull; <a href="https://alphasignal.ai/news/openai-releases-its-internal-code-and-security-review-agents-to-developers">Alpha Signal</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub AI Scan detecta criptograf&iacute;a vulnerable y pre-quantum por defecto</h3>
+      <p class="what">GitHub AI Scan ahora marca autom&aacute;ticamente uso de criptograf&iacute;a d&eacute;bil y algoritmos cl&aacute;sicos que necesitar&aacute;n migraci&oacute;n post-quantum. Est&aacute; en public preview, activado por defecto en repos que ya usan AI Scan, y no requiere licencia de Copilot.</p>
+      <p class="why">Migrar crypto es un proyecto que nadie quiere empezar; esto te da el inventario autom&aacute;tico para saber el tama&ntilde;o real del problema en tu codebase.</p>
+      <p class="source"><a href="https://helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default">Help Net Security</a> &bull; <a href="https://github.blog/security/vulnerability-research/addressing-post-quantum-cryptography-with-codeql/">GitHub Blog</a></p>
+    </div>
+
+    <!-- EJE 2: Innovaciones técnicas -->
+    <div class="section-title">Innovaciones t&eacute;cnicas con potencial pr&aacute;ctico</div>
+
+    <div class="news-item">
+      <h3>Google lanza Gemini Helium: modelo r&aacute;pido y econ&oacute;mico para coding y agentes</h3>
+      <p class="what">Gemini Helium reemplaza a Hydrogen como modelo est&aacute;ndar de Google, con 1M tokens de contexto, 65K de output, y mejoras en coding agente (1,755 en Code Arena WebDev vs 1,699 de Hydrogen). Disponible en Gemini API, AI Studio y Vertex AI con ~37% ahorro en tokens vs Hydrogen.</p>
+      <p class="why">Un modelo m&aacute;s barato y r&aacute;pido de Google para tareas agente abre opciones reales si quieres diversificar proveedores en tu backend.</p>
+      <p class="source"><a href="https://deepmind.google/models/model-cards/gemini-helium/">DeepMind</a> &bull; <a href="https://www.techtimes.com/articles/332814/20261220/gemini-helium-debuts-gemini-hydrogens-token-price-37-savings-come-lower-thinking-level.htm">TechTimes</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 OpenAI Skydive: computer-use 17x m&aacute;s r&aacute;pido que la versi&oacute;n anterior</h3>
+      <p class="what">OpenAI lanz&oacute; Skydive, un agente de computer-use dentro de la app de ChatGPT para escritorio que controla otras aplicaciones por voz o texto. Reportan velocidad de 17x (modo est&aacute;ndar) a 26x (modo r&aacute;pido) comparado con la versi&oacute;n anterior.</p>
+      <p class="why">Computer-use a esta velocidad lo convierte en una opci&oacute;n viable para automatizar tareas de QA, scraping visual o testing E2E de tu producto.</p>
+      <p class="source"><a href="https://digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human">Digital Trends</a> &bull; <a href="https://www.datacamp.com/blog/openai-skydive">DataCamp</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>GitHub Copilot agrega Gemini Helium y depreca 4 modelos antiguos</h3>
+      <p class="what">GitHub Copilot incorpor&oacute; Gemini Helium para coding agente el 18 de diciembre, y deprec&oacute; Gemini 3.8 Flash, Gemini 4 Argon, Kimi K3 y MAI-Code-1.1-Flash el 14-18 de diciembre. Los modelos sugeridos de reemplazo se activan autom&aacute;ticamente en planes Business y Enterprise.</p>
+      <p class="why">Si tu equipo usa Copilot en producci&oacute;n, verifica que tus configuraciones no apunten a modelos deprecados antes de que dejen de responder.</p>
+      <p class="source"><a href="https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/">GitHub Changelog</a></p>
+    </div>
+
+    <!-- EJE 3: Creación de negocios -->
+    <div class="section-title">Creaci&oacute;n de negocios y productos con IA</div>
+
+    <div class="news-item">
+      <h3>OpenAI Voyager: acceso anticipado a modelos unreleased, arrancando con GPT-Ada</h3>
+      <p class="what">OpenAI lanz&oacute; Voyager, un programa de acceso anticipado por invitaci&oacute;n para empresas y organizaciones de investigaci&oacute;n. El primer modelo es GPT-Ada, enfocado en chip design, GPU kernels y rob&oacute;tica. Participantes incluyen Shopify, Epic Games, Datadog y AMD.</p>
+      <p class="why">Se&ntilde;al clara de que el acceso preferencial a modelos se convierte en ventaja competitiva para empresas que integran AI en su core product.</p>
+      <p class="source"><a href="https://finance.yahoo.com/technology/ai/articles/openai-select-clients-access-unreleased-144728735.html">Yahoo Finance</a> &bull; <a href="https://www.bbntimes.com/technology/openai-voyager-launches-select-firms-get-early-access-to-gpt-ada-and-unreleased-models">BBN Times</a></p>
+    </div>
+
+    <div class="news-item hot">
+      <h3>🔥 Cursor se convierte en Grok Build tras adquisici&oacute;n por SpaceXSI</h3>
+      <p class="what">SpaceXSI absorbi&oacute; Cursor, renombr&aacute;ndolo Grok Build el 30 de noviembre tras la adquisici&oacute;n cerrada en agosto. El IDE mantiene sus features y suma una interfaz redise&ntilde;ada para gestionar agentes de coding, integrando el ecosistema Grok.</p>
+      <p class="why">Si depend&iacute;as de Cursor, tu herramienta ahora vive en el ecosistema de Musk; buen momento para evaluar si tu workflow depende de un solo vendor de AI coding.</p>
+      <p class="source"><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/">The Decoder</a> &bull; <a href="https://believemy.com/en/r/cursor-becomes-grok-build">Believemy</a></p>
+    </div>
+
+    <!-- EJE 4: Claude y Anthropic -->
+    <div class="section-title">Claude y ecosistema Anthropic</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Claude Code v2.1.354: Opus 5.6 y Sonnet 5.6 como modelos por defecto</h3>
+      <p class="what">Claude Code ahora usa Opus 5.6 ($4/$20 por Mtok) y Sonnet 5.6 ($2/$10 por Mtok) como defaults, ambos con contexto de 1M tokens. El effort arranca en medium; configuraciones previas de 5.5 no migran. Enterprise arranca con 5.6 desactivado hasta que un admin lo habilite.</p>
+      <p class="why">Contexto de 1M tokens como default significa que puedes cargar codebases completas sin chunking, cambiando c&oacute;mo estructuras tus sesiones de coding.</p>
+      <p class="source"><a href="https://code.claude.com/docs/en/changelog">Claude Code Changelog</a> &bull; <a href="https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/">Classmethod</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>Claude Code: MCP Events en beta &mdash; agentes que reaccionan a builds y deploys</h3>
+      <p class="what">Nueva beta (Pro, Max, Ultra) que permite a Claude Code suscribirse a eventos de servidores MCP. Cuando llega un evento &mdash;como un build terminado o un deploy&mdash; Claude puede actuar autom&aacute;ticamente. Requiere v2.1.345+ y una variable de entorno opt-in.</p>
+      <p class="why">Esto transforma Claude Code de asistente pasivo a agente reactivo: imagina que arregla tests rotos autom&aacute;ticamente cuando tu CI falla.</p>
+      <p class="source"><a href="https://claude.com/changelog/mcp-event-subscriptions-in-claude-code">Anthropic Changelog</a> &bull; <a href="https://mcp.so/blog/claude-code-mcp-events-guide">MCP.so</a></p>
+    </div>
+
+    <div class="news-item">
+      <h3>API Anthropic: im&aacute;genes desde MCP tools, async tools y tracing expandido</h3>
+      <p class="what">En diciembre, la API de Anthropic recibi&oacute; soporte beta para im&aacute;genes reales devueltas por MCP servers (antes solo texto), herramientas as&iacute;ncronas en Messages API y Managed Agents, y tracing que ahora cubre requests a MCP servers y proveedores compatibles con OpenAI.</p>
+      <p class="why">Si construyes agentes que interactúan con servicios visuales (screenshots, diagramas, OCR), el soporte nativo de im&aacute;genes desde MCP elimina el workaround de base64.</p>
+      <p class="source"><a href="https://releasebot.io/updates/anthropic/claude-developer-platform">Releasebot</a> &bull; <a href="https://releases.fru.dev/companies/anthropic/2026-12">Fru.dev</a></p>
+    </div>
+
+    <!-- EJE 5: Sports tech, salud -->
+    <div class="section-title">IA en sports tech, salud y bienestar</div>
+
+    <div class="news-item hot">
+      <h3>🔥 Whoop adquiere Motra y lanza MotionTrace: tracking autom&aacute;tico de fuerza con AI</h3>
+      <p class="what">Whoop compr&oacute; Motra (ex-Train Fitness), startup de Toronto especializada en AI para reconocimiento de ejercicios de fuerza. El resultado es MotionTrace, que detecta autom&aacute;ticamente +200 ejercicios, sets y reps sin logging manual. Llega a miembros en febrero 2027.</p>
+      <p class="why">El patr&oacute;n acqui-hire de wearable + startup de computer vision es replicable: si est&aacute;s en sports tech, la capa de AI sobre sensores es donde est&aacute; el moat.</p>
+      <p class="source"><a href="https://athletechnews.com/whoop-acquires-motra-startup-that-uses-ai-to-automatically-track-strength-training/">Athletech News</a> &bull; <a href="https://www.whoop.com/us/en/press-center/whoop-unveils-the-future-of-strength-training-with-whoop-motiontrace-automatic-exercise-detection/">Whoop Press</a></p>
+    </div>
+
+    <footer>
+      <p>Generado el 25/12/2026 &middot; Filtrado para senior devs construyendo producto</p>
+    </footer>
+  </div>
+</body>
+</html>
