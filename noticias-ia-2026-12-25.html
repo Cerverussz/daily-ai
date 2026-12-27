@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 25 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; overflow-wrap: anywhere; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    h1 { font-size: 1.6rem; color: #fff; }
+    header p { color: #a0a0a0; font-size: 0.9rem; }
+    .play { background: #2a1a12; border: 1px solid #ff6b35; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; }
+    .play h2 { font-size: 1.1rem; color: #ff9a70; margin-bottom: 0.4rem; }
+    .note { color: #a8a8a8; font-size: 0.85rem; margin-bottom: 1rem; }
+    .section-title, .block-title { font-size: 1.1rem; color: #8f9bff; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #2a2a4a; }
+    .news-item, .card { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #444; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.3rem; }
+    .when { color: #a0a0a0; font-size: 0.8rem; margin-bottom: 0.4rem; }
+    .what, .card li { color: #d0d0d0; font-size: 0.92rem; margin-bottom: 0.5rem; }
+    .why { color: #aab3ff; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .source { font-size: 0.85rem; }
+    a { color: #8fa2ff; }
+    .card ul { padding-left: 1.1rem; }
+    .verdict { color: #ff9a70; font-weight: 600; font-size: 0.92rem; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #a0a0a0; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">25 de diciembre de 2026</p>
+    </header>
+
+    <div class="play">
+      <h2>La jugada del día</h2>
+      <p>Pide el acceso Starter de Garmin para startLine y, mientras llega, no le pases datos de la API de Strava a tu coach con IA. Garmin volvió a recibir solicitudes y admite hasta 1.000 usuarios conectados, mientras que la política de Strava prohíbe usar sus datos para operar aplicaciones de IA (noticia 9).</p>
+    </div>
+    <p class="note">Navidad dejó pocas novedades: del 25 solo encontré una actualización (noticia 4). El resto es del 21 al 24 de diciembre, y al final hay tres temas más antiguos que siguen abiertos. Cada noticia lleva su fecha.</p>
+
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item" id="n1">
+      <h2>1. OpenAI publica tres agentes listos para revisar código, CI y seguridad</h2>
+      <p class="when">23 de diciembre · beta pública</p>
+      <p class="what">Se suman a la Agents API y cubren revisión de pull requests, diagnóstico de fallas de CI y revisión de seguridad. Solo leen el repositorio: no pueden modificar código ni relanzar trabajos.</p>
+      <p class="why"><strong>Por qué importa:</strong> Es una segunda revisión para quien trabaja solo, sin darle permisos de escritura a otro agente; las fuentes no coinciden sobre el precio, así que confírmalo antes de conectarlo.</p>
+      <p class="source"><a href="https://dev.to/shakeelahmed/openais-prebuilt-agents-api-agents-are-read-only-on-purpose-code-review-ci-and-security-without-26ag">DEV Community</a> &bull; <a href="https://news.sulat.com/2026/12/24/openai-prebuilt-agents/">Sulat</a></p>
+    </div>
+
+    <div class="news-item hot" id="n2">
+      <h2>2. 🔥 OpenAI Agents SDK 0.30.0 permite corregir a un agente mientras trabaja</h2>
+      <p class="when">24 de diciembre · Python</p>
+      <p class="what">Una app puede enviar mensajes adicionales o correcciones a una ejecución en curso, sin cancelarla. El formato de estado guardado cambia, y la versión 0.29.0 no puede reanudar ejecuciones creadas con la 0.30.0.</p>
+      <p class="why"><strong>Por qué importa:</strong> Resuelve un problema típico de los chats con agentes, que el usuario se corrija a mitad de la respuesta, pero exige actualizar primero los procesos que leen el estado.</p>
+      <p class="source"><a href="https://github.com/openai/openai-agents-python/releases/tag/v0.30.0">Notas de la versión</a> &bull; <a href="https://aiagentnews.io/stories/openai-agents-sdk-for-python-0-30-0-adds-live-input-and-resumable-reasoning">AI Agent News</a></p>
+    </div>
+
+    <div class="section-title">Innovaciones técnicas</div>
+
+    <div class="news-item" id="n3">
+      <h2>3. Mistral mejora su agente de código sin cambiar los modelos</h2>
+      <p class="when">24 de diciembre</p>
+      <p class="what">Con una nueva versión de Vibe, Mistral 5 Nano pasó de 31 a 42 puntos y Flash de 43 a 47 en el índice de agentes de código de Artificial Analysis. El costo por tarea de Nano subió de 0,35 a 0,42 dólares.</p>
+      <p class="why"><strong>Por qué importa:</strong> Muestra que las herramientas y el contexto que rodean al modelo pueden rendir tanto como cambiar de modelo, aunque Flash sigue por debajo de la mediana de los agentes evaluados (52).</p>
+      <p class="source"><a href="https://alphasignal.ai/news/mistral-s-vibe-jumps-11-benchmark-points-without-touching-the-model">Alpha Signal</a> &bull; <a href="https://www.kucoin.com/news/flash/mistral-5-nano-coding-agent-index-rises-11-points-after-vibe-harness-update">KuCoin News</a></p>
+    </div>
+
+    <div class="news-item" id="n4">
+      <h2>4. Ant Group abre Agent-Venus, modelos para agentes que usan el computador</h2>
+      <p class="when">Pesos publicados el 22 y 23 de diciembre · actualización del 25</p>
+      <p class="what">Son dos modelos multimodales, de 125B y 35B parámetros, para usar herramientas, navegador y terminal; el 25 se añadió una skill de uso del computador. El de 35B tiene licencia Apache 2.0 y sus resultados los reporta el propio fabricante.</p>
+      <p class="why"><strong>Por qué importa:</strong> La licencia sirve para un producto comercial, pero los pesos del modelo de 35B ocupan unos 114 GB, así que no es algo para correr en casa.</p>
+      <p class="source"><a href="https://github.com/inclusionAI/Agent-Venus">GitHub del proyecto</a> &bull; <a href="https://emergent.fm/news/832">Emergent</a> &bull; <a href="https://www.orcarouter.ai/blog/agent-venus-35b-a3b-quiet-release">OrcaRouter</a></p>
+    </div>
+
+    <div class="news-item hot" id="n5">
+      <h2>5. 🔥 Google Antigravity llega a Android y iOS</h2>
+      <p class="when">21 de diciembre</p>
+      <p class="what">La app permite iniciar tareas, seguir agentes y aprobar cambios desde el teléfono, en la nube de Google o en un computador vinculado. En Android pide la versión 14 o superior y no está disponible en el Espacio Económico Europeo, Reino Unido ni Suiza.</p>
+      <p class="why"><strong>Por qué importa:</strong> Sirve para avanzar un proyecto en ratos muertos, y Colombia no aparece entre las exclusiones, aunque no encontré una lista oficial que la confirme.</p>
+      <p class="source"><a href="https://www.androidauthority.com/google-antigravity-mobile-app-3748845/">Android Authority</a> &bull; <a href="https://discuss.ai.google.dev/t/introducing-google-antigravity-on-android-and-ios/216782">Foro de Google</a></p>
+    </div>
+
+    <div class="section-title">Claude y Anthropic</div>
+
+    <div class="news-item hot" id="n6">
+      <h2>6. 🔥 Claude cuenta el uso a la mitad hasta el 3 de enero</h2>
+      <p class="when">Vigente del 21 de diciembre al 3 de enero, 7:00 p. m. de Colombia</p>
+      <p class="what">En Pro, Max, Ultra y Team, el consumo descuenta la mitad de los límites de cinco horas y semanales, también en Claude Code y sin activarlo. No aplica al plan gratuito, a la API ni a los créditos de uso.</p>
+      <p class="why"><strong>Por qué importa:</strong> Queda cerca de una semana para adelantar las tareas largas que normalmente agotan tu límite.</p>
+      <p class="source"><a href="https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html">Notebookcheck</a> &bull; <a href="https://cellcog.ai/blog/claude-holiday-2x-usage/">CellCog</a></p>
+    </div>
+
+    <div class="section-title">Comercio y fabricación</div>
+
+    <div class="news-item hot" id="n7">
+      <h2>7. 🔥 AssetFurnace ya exporta de imagen a archivo para impresión 3D</h2>
+      <p class="when">23 de diciembre · versión 0.8.0</p>
+      <p class="what">Esta herramienta abierta convierte una foto o un texto en un modelo 3D en tu propio equipo, y ahora exporta en .3MF y .STL. Requiere un Mac con Apple Silicon (8 GB de RAM como mínimo, 16 a 32 recomendados) o un PC con GPU NVIDIA.</p>
+      <p class="why"><strong>Por qué importa:</strong> Elimina el costo por generación y un paso de conversión, pero cada motor 3D trae su propia licencia y debes revisarla antes de vender lo que produzca.</p>
+      <p class="source"><a href="https://github.com/Bingeljell/image-to-3dlab">GitHub del proyecto</a> &bull; <a href="https://assetfurnace.com/">Sitio oficial</a></p>
+    </div>
+
+    <div class="section-title">Más antiguas, pero siguen abiertas</div>
+
+    <div class="news-item hot" id="n8">
+      <h2>8. 🔥 WhatsApp subiría sus tarifas de API en Colombia el 1 de enero</h2>
+      <p class="when">Entra en vigor en 6 días · sin confirmar en la fuente de Meta</p>
+      <p class="what">Varios proveedores reportan que los mensajes de utilidad, autenticación y servicio pasan de 0,0008 a 0,0020 dólares; marketing sigue en 0,0125. Desde octubre, Meta cobra las respuestas de servicio que pasen de 1.000 al mes por número, y la app gratuita WhatsApp Business no se ve afectada.</p>
+      <p class="why"><strong>Por qué importa:</strong> El alza es de 2,5 veces, pero sobre una base tan baja que solo pesa si automatizas miles de conversaciones.</p>
+      <p class="source"><a href="https://www.swarmhit.com/blog/whatsapp-business-api-pricing">SwarmHit</a> &bull; <a href="https://www.flowcall.co/blog/whatsapp-business-api-pricing">Flowcall</a> &bull; <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing">Precios de Meta</a></p>
+    </div>
+
+    <div class="news-item hot" id="n9">
+      <h2>9. 🔥 Garmin reabrió su API; Strava no permite usar la suya con IA</h2>
+      <p class="when">Garmin: 21 de octubre · Strava: política vigente desde el 1 de junio</p>
+      <p class="what">El nivel Starter de Garmin admite hasta 1.000 usuarios conectados, solo envía datos nuevos y no incluye historial; se reporta que es gratis, pero Garmin no publica el precio. La sección 5.3 de la política de Strava prohíbe usar datos de su API para operar aplicaciones de IA, salvo mediante su propio MCP.</p>
+      <p class="why"><strong>Por qué importa:</strong> Si tu coach con IA depende de Strava, arriesgas el acceso a la API, y ahora existe una alternativa oficial al alcance de un proyecto pequeño.</p>
+      <p class="source"><a href="https://developerportal.garmin.com/developer-programs/connect-developer-api">Portal de Garmin</a> &bull; <a href="https://www.dcrainmaker.com/2026/10/garmin-connect-api-revamps-connect-developer.html">DC Rainmaker</a> &bull; <a href="https://www.strava.com/legal/api_policy">Política de Strava</a></p>
+    </div>
+
+    <div class="news-item hot" id="n10">
+      <h2>10. 🔥 Brawler, un coach de boxeo con IA, ronda los 33.500 dólares al mes</h2>
+      <p class="when">Fundada en mayo · datos de diciembre</p>
+      <p class="what">TrustMRR le registra unos 33.500 dólares de ingreso mensual recurrente y 6.756 suscripciones activas. Su fundador dice que la construyó por completo con Rork, un generador de apps, con Supabase y RevenueCat.</p>
+      <p class="why"><strong>Por qué importa:</strong> La lección es la elección de un nicho deportivo muy concreto con suscripción barata, más que la herramienta con la que se hizo.</p>
+      <p class="source"><a href="https://trustmrr.com/startup/brawler">TrustMRR</a> &bull; <a href="https://theaireceipts.com/case-studies/brawler/">The AI Receipts</a></p>
+    </div>
+
+    <div class="block-title">Para mis proyectos</div>
+
+    <div class="card">
+      <h3>1. startLine · noticia 9</h3>
+      <ul><li><strong>Qué cambia:</strong> puedes pedir una fuente oficial de entrenamientos que no dependa de Strava. La misma restricción de Strava aplicaría a ADA / Fat to Fit si envías esos datos a un modelo.</li><li><strong>Primer paso:</strong> llena el <a href="https://www.garmin.com/en-US/forms/StarterGarminConnectDeveloperAccess/">formulario de Starter</a>; pide sitio público, política de privacidad y la lista de proveedores que procesan los datos, incluidos los de IA.</li><li><strong>Límite:</strong> sin historial, el coach arrancará sin contexto previo del atleta. Para usar Strava con IA necesitarías autorización escrita.</li><li><strong>Esfuerzo e impacto:</strong> medio día para la solicitud y varios días para integrar (estimación mía) · alto</li></ul>
+      <p class="verdict">Veredicto: hacer ya</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Pauliland · noticia 7</h3>
+      <ul><li><strong>Qué cambia:</strong> puedes pasar de una foto a un archivo imprimible sin pagar por cada generación.</li><li><strong>Primer paso:</strong> genera tres piezas del catálogo y mide cuántos minutos de limpieza necesita cada una antes de imprimir.</li><li><strong>Esfuerzo e impacto:</strong> un día, si tu equipo cumple los requisitos (estimación mía) · medio</li></ul>
+      <p class="verdict">Veredicto: probar</p>
+    </div>
+
+    <div class="card">
+      <h3>3. startLine · noticia 6</h3>
+      <ul><li><strong>Qué cambia:</strong> las sesiones largas de Claude Code gastan la mitad de tu límite hasta el 3 de enero, si tienes un plan de pago.</li><li><strong>Primer paso:</strong> usa esa semana para separar la fuente de datos del coach, de modo que acepte Garmin o registros manuales.</li><li><strong>Esfuerzo e impacto:</strong> 2 a 3 días (estimación mía) · medio</li></ul>
+      <p class="verdict">Veredicto: hacer ya</p>
+    </div>
+
+    <div class="card">
+      <h3>4. Pauliland · noticia 8</h3>
+      <ul><li><strong>Qué cambia:</strong> si atiendes desde la app gratuita, nada. Con la API, 3.000 respuestas de servicio al mes costarían unos 4 dólares, frente a 1,60 con la tarifa actual (cálculo mío, con 1.000 gratis).</li><li><strong>Primer paso:</strong> confirma la tarifa de Colombia en la página de Meta antes de automatizar pedidos.</li><li><strong>Esfuerzo e impacto:</strong> media hora · bajo</li></ul>
+      <p class="verdict">Veredicto: vigilar</p>
+    </div>
+
+    <div class="block-title">Oportunidades de emprendimiento</div>
+
+    <div class="card">
+      <h3>Figuras de mascotas con vista previa rápida, dentro de Pauliland</h3>
+      <ul><li><strong>Problema y quién paga:</strong> dueños de mascotas que quieren un regalo personalizado y hoy envían una foto y esperan una cotización.</li><li><strong>Por qué ahora:</strong> la noticia 7 permite generar el modelo base en tu equipo, sin pagar por cada intento.</li><li><strong>Competencia:</strong> <a href="https://artesya.com/impresion-3d-mascotas-personalizadas-colombia/">Artesya</a>, <a href="https://www.kojakgraphic.com.co/impresiones-3d-personalizadas">Kojak Graphic</a> y <a href="https://alejotoys.com/">Alejotoys</a> ya venden figuras a partir de fotos. Alejotoys muestra el modelo antes de imprimir; lo que no vi en ninguna es una vista previa inmediata, aunque no pude abrir sus sitios para confirmarlo.</li><li><strong>Ingresos:</strong> pago por pieza. Referencia: Artesya publica 90.000 COP por una figura de 7 cm y 110.000 por una de 9 cm con base.</li><li><strong>Validación en una semana:</strong> pide fotos a 10 dueños, envía la vista previa por WhatsApp en menos de 24 horas y cobra un anticipo. Si menos de 3 pagan, descártala (umbral mío).</li><li><strong>Riesgo principal:</strong> que el modelo no se parezca a la mascota y la corrección manual se coma el margen, en un mercado que ya tiene oferta.</li><li><strong>Por qué no roba foco:</strong> usa el catálogo, las impresoras y el canal que ya tienes.</li></ul>
+      <p class="verdict">Veredicto: explorar, con confianza baja: hay precios publicados, pero no datos de demanda ni pruebas de calidad</p>
+    </div>
+
+    <footer>
+      <p>Generado el 26/12/2026. El entorno bloqueó casi todos los sitios, incluidos los de Meta, Garmin y Strava, así que fechas y precios salen de extractos de búsqueda y no de las páginas completas. Verifícalos en el enlace antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
