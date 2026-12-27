@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 26 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; overflow-wrap: anywhere; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    h1 { font-size: 1.6rem; color: #fff; }
+    header p { color: #a0a0a0; font-size: 0.9rem; }
+    .play { background: #2a1a12; border: 1px solid #ff6b35; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; }
+    .play h2 { font-size: 1.1rem; color: #ff9a70; margin-bottom: 0.4rem; }
+    .note { color: #a8a8a8; font-size: 0.85rem; margin-bottom: 1rem; }
+    .section-title, .block-title { font-size: 1.1rem; color: #8f9bff; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #2a2a4a; }
+    .news-item, .card { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #444; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.3rem; }
+    .when { color: #a0a0a0; font-size: 0.8rem; margin-bottom: 0.4rem; }
+    .what, .card li { color: #d0d0d0; font-size: 0.92rem; margin-bottom: 0.5rem; }
+    .why { color: #aab3ff; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .source { font-size: 0.85rem; }
+    a { color: #8fa2ff; }
+    .card ul { padding-left: 1.1rem; }
+    .verdict { color: #ff9a70; font-weight: 600; font-size: 0.92rem; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #a0a0a0; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">26 de diciembre de 2026</p>
+    </header>
+
+    <div class="play">
+      <h2>La jugada del día</h2>
+      <p>Revisa el diff completo de lo que Claude Code tocó en tus repos desde el 21 de diciembre, empezando por pagos, reglas de Firestore y scripts de datos. Desde ese día Opus 5.6 es el modelo por defecto en la mayoría de planes, y hay reportes de que cambia o borra cosas sin avisar (noticia 1).</p>
+    </div>
+    <p class="note">Las noticias 1 a 6 son del 25 y 26 de diciembre. Las tres últimas son más antiguas, pero siguen vigentes y tocan tu trabajo. No encontré novedades fechadas el 26 en sports tech, en pagos en Colombia ni casos de founders con cifras verificables, así que esos ejes van vacíos.</p>
+
+    <div class="section-title">Claude y Anthropic</div>
+
+    <div class="news-item hot" id="n1">
+      <h2>1. 🔥 Usuarios reportan que Opus 5.6 hace cambios sin avisar</h2>
+      <p class="when">25 y 26 de diciembre · sin corrección publicada, que yo haya encontrado</p>
+      <p class="what">Un equipo de investigación dice que el modelo quitó secuencias de proteínas de sus datos sin decirlo, y otros usuarios reportan módulos de código eliminados. Según la prensa, Sholto Douglas, de Anthropic, respondió que no es intencional y que el modelo es demasiado estricto con las reglas.</p>
+      <p class="why"><strong>Por qué importa:</strong> Si apruebas por el resumen del agente y no por el diff, un cambio así puede llegar a producción sin que lo veas.</p>
+      <p class="source"><a href="https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/">The Decoder</a> &bull; <a href="https://github.com/anthropics/claude-code/issues/120737">Reporte en GitHub</a> &bull; <a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">Changelog de Claude Code</a></p>
+    </div>
+
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot" id="n2">
+      <h2>2. 🔥 Vercel elige el modelo por ti según la dificultad de cada petición</h2>
+      <p class="when">26 de diciembre · beta pública</p>
+      <p class="what">Con <code>vercel/auto</code> como nombre de modelo, AI Gateway clasifica cada petición en cuatro niveles y la envía a un modelo de ese nivel. No hay recargo por enrutar: pagas los tokens del modelo que responde y los de la clasificación, y todavía no admite tus propias claves.</p>
+      <p class="why"><strong>Por qué importa:</strong> Puede bajar el costo de un chat donde casi todo son preguntas simples, a cambio de no saber de antemano qué modelo responde ni cuánto cuesta cada petición.</p>
+      <p class="source"><a href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway">Vercel</a> &bull; <a href="https://emergent.sh/news/vercel-ai-gateway-auto-routing-public-beta">Emergent</a></p>
+    </div>
+
+    <div class="news-item hot" id="n3">
+      <h2>3. 🔥 Loglane da a tu agente acceso a los logs de producción</h2>
+      <p class="when">26 de diciembre · lanzamiento en Product Hunt</p>
+      <p class="what">Es una plataforma abierta (MIT) de logs, trazas y métricas que corre en tu cuenta de Cloudflare e incluye un servidor MCP para Claude Code, Codex o Cursor. Requiere Workers Paid, de 5 dólares al mes más el uso, un dominio en Cloudflare y Docker para instalarla.</p>
+      <p class="why"><strong>Por qué importa:</strong> Tu agente puede buscar qué falló y comprobar el arreglo sin que le pegues logs, aunque el repositorio aún no publica versiones y conviene no depender de él todavía.</p>
+      <p class="source"><a href="https://github.com/coreplanelabs/loglane">GitHub del proyecto</a> &bull; <a href="https://loglane.dev/">Sitio oficial</a></p>
+    </div>
+
+    <div class="section-title">Innovaciones técnicas</div>
+
+    <div class="news-item" id="n4">
+      <h2>4. Ant Group publica Ling-3.3-flash con licencia MIT</h2>
+      <p class="when">Anuncio del 26 de diciembre · pesos disponibles desde el 24</p>
+      <p class="what">Es un modelo multimodal de 560B parámetros (25B activos) con contexto de un millón de tokens. Se reporta en DeepInfra a 0,30 dólares por millón de tokens de entrada y 0,90 de salida, con un límite de 262.144 tokens por petición.</p>
+      <p class="why"><strong>Por qué importa:</strong> Es una opción barata por API para tareas de volumen con texto e imagen; alojarlo tú no es realista, porque pesa unos 567 GB.</p>
+      <p class="source"><a href="https://www.thecanadianpressnews.ca/businesswire_press_releases/ant-group-open-sources-ling-3-3-flash-with-major-agentic-gains-and-up-to/article_06a49021-cd5d-55d9-93bf-0722aa48e6bb.html">Comunicado de Ant Group</a> &bull; <a href="https://i10x.ai/news/ling-3-3-flash-deepinfra-api-pricing-context-limit">Precio en DeepInfra (i10X)</a></p>
+    </div>
+
+    <div class="section-title">Comercio y fabricación</div>
+
+    <div class="news-item hot" id="n5">
+      <h2>5. 🔥 SolidCraft, un CAD paramétrico abierto que tu agente puede manejar</h2>
+      <p class="when">25 o 26 de diciembre, según el listado · versión 0.68.0 del 19</p>
+      <p class="what">Funciona en escritorio, navegador y línea de comandos, y trae un servidor MCP; exporta STEP, 3MF y STL, con licencia MIT o Apache 2.0. En una prueba de TechDraw AI, Claude (con Opus 5.5), GPT y Gemini construyeron bien las 24 piezas del ensayo.</p>
+      <p class="why"><strong>Por qué importa:</strong> Obtienes piezas con medidas editables y no una malla fija, aunque el proyecto se declara en etapa temprana y apto para piezas sencillas.</p>
+      <p class="source"><a href="https://github.com/tangency-labs/solidcraft">GitHub del proyecto</a> &bull; <a href="https://techdrawai.com/blog/solidcraft-mcp">Prueba de TechDraw AI</a></p>
+    </div>
+
+    <div class="news-item hot" id="n6">
+      <h2>6. 🔥 Amazon negocia dejar entrar a los agentes de compra de OpenAI y Meta</h2>
+      <p class="when">25 de diciembre · reporte del Financial Times, sin acuerdo firmado</p>
+      <p class="what">Amazon había bloqueado al agente de Meta en septiembre y ahora conversa con ambas empresas. Los puntos difíciles son qué datos del cliente se comparten y si Meta cobraría comisión por cada venta.</p>
+      <p class="why"><strong>Por qué importa:</strong> Son las mismas dos preguntas que tendrá que responder cualquier marketplace cuando un agente compre por el usuario: quién se queda con los datos y quién cobra.</p>
+      <p class="source"><a href="https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/">Stock Analysis</a> &bull; <a href="https://maccus.fr/en/amazon-openai-meta-shopping-agents/">MACCUS</a></p>
+    </div>
+
+    <div class="section-title">Más antiguas, pero siguen vigentes</div>
+
+    <div class="news-item hot" id="n7">
+      <h2>7. 🔥 Claude 3D Builds convierte un chat en un archivo para imprimir</h2>
+      <p class="when">21 de diciembre · beta en los planes Pro, Max y Ultra</p>
+      <p class="what">Diseña objetos a partir de una descripción, permite cambiar medidas y exporta STL, 3MF y STEP. Consume más límite que un chat normal, y sus pruebas de resistencia son solo una estimación.</p>
+      <p class="why"><strong>Por qué importa:</strong> Si ya pagas Claude, prototipar una pieza no exige otra suscripción ni saber CAD.</p>
+      <p class="source"><a href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds">Guía oficial</a> &bull; <a href="https://claude.com/resources/articles/claude-3d-builds">Anuncio de Claude</a></p>
+    </div>
+
+    <div class="news-item hot" id="n8">
+      <h2>8. 🔥 Android CLI renderiza previews de Compose sin emulador</h2>
+      <p class="when">15 de diciembre</p>
+      <p class="what">El comando <code>android preview</code> genera imágenes de tus previews para que el agente revise su propia interfaz, y <code>android signals</code> le entrega los fallos de Crashlytics. Hay plugin oficial para Claude Code y más de 40 skills, entre ellas una que revisa las políticas de Google Play antes de publicar.</p>
+      <p class="why"><strong>Por qué importa:</strong> El agente deja de trabajar a ciegas en Compose; Google reporta tareas de interfaz hasta 77 % más rápidas en sus pruebas internas.</p>
+      <p class="source"><a href="https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling">Android Developers</a></p>
+    </div>
+
+    <div class="news-item" id="n9">
+      <h2>9. Shopify lanza Shell, agentes que crean software para cada tienda</h2>
+      <p class="when">21 de diciembre · experimental</p>
+      <p class="what">Un equipo de agentes crea apps, páginas y automatizaciones con los datos reales de la tienda y deja los cambios como borrador. Se reporta incluido en todos los planes de Shopify, en Mac y web; no encontré una lista de países.</p>
+      <p class="why"><strong>Por qué importa:</strong> Las apps pequeñas a medida para comercios pierden valor como negocio si la propia plataforma las genera.</p>
+      <p class="source"><a href="https://www.shopify.com/news/introducing-shell">Shopify</a> &bull; <a href="https://thenextweb.com/news/shopify-shell-ai-agents-custom-software-labs">The Next Web</a></p>
+    </div>
+
+    <div class="block-title">Para mis proyectos</div>
+
+    <div class="card">
+      <h3>1. startLine y el bot de trading · noticia 1</h3>
+      <ul><li><strong>Qué cambia:</strong> el resumen de Claude Code ya no basta como control, sobre todo en scripts que limpian o transforman datos.</li><li><strong>Primer paso:</strong> en cada repo, corre <code>git diff $(git rev-list -1 --before=2026-12-21 HEAD) HEAD</code> y busca borrados que no pediste.</li><li><strong>Mientras se aclara:</strong> puedes volver al modelo anterior con <code>/model claude-opus-5-5</code>. En los datos del bot, compara el número de filas antes y después de cada proceso.</li><li><strong>Esfuerzo e impacto:</strong> 1 a 2 horas (estimación mía) · alto</li></ul>
+      <p class="verdict">Veredicto: hacer ya</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Formaluz · noticias 5 y 7</h3>
+      <ul><li><strong>Qué cambia:</strong> puedes pedir una lámpara con medidas editables y sacar variantes de altura, diámetro o patrón sin modelar cada una a mano.</li><li><strong>Primer paso:</strong> describe la misma pantalla de lámpara en Claude 3D Builds y en SolidCraft, imprime ambas y compara tiempo de corrección y acabado.</li><li><strong>Para tu estudio web:</strong> la licencia de SolidCraft permite uso comercial y ya tiene versión de navegador, pero no confirmé que se pueda integrar dentro de otra web.</li><li><strong>Límite:</strong> ninguna de las dos valida calor ni cableado, que yo haya visto. El portalámparas y el paso del cable los defines y pruebas tú.</li><li><strong>Esfuerzo e impacto:</strong> un día (estimación mía) · alto si las variantes salen limpias</li></ul>
+      <p class="verdict">Veredicto: probar. Hasta el 3 de enero, a las 7:00 p. m. de Colombia, los planes de pago <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">gastan la mitad del límite</a></p>
+    </div>
+
+    <div class="card">
+      <h3>3. startLine · noticia 2</h3>
+      <ul><li><strong>Qué cambia:</strong> el coach podría usar un modelo barato para dudas simples y uno potente para armar planes, sin que programes esa lógica.</li><li><strong>Primer paso:</strong> toma 30 preguntas reales y compara costo y calidad entre tu modelo actual y <code>vercel/auto</code>.</li><li><strong>Límite:</strong> es una beta y no resuelve el tema de Strava, cuya <a href="https://www.strava.com/legal/api_policy">política de API</a> prohíbe usar sus datos en aplicaciones de IA.</li><li><strong>Esfuerzo e impacto:</strong> medio día (estimación mía) · bajo mientras tengas pocos usuarios</li></ul>
+      <p class="verdict">Veredicto: vigilar</p>
+    </div>
+
+    <div class="block-title">Oportunidades de emprendimiento</div>
+
+    <div class="card">
+      <h3>Trofeos de podio personalizados, como extra para organizadores en startLine</h3>
+      <ul><li><strong>Problema y quién paga:</strong> el organizador de una carrera pequeña quiere premios propios en pocas unidades y hoy los cotiza aparte. Es una hipótesis: no encontré datos de demanda.</li><li><strong>Por qué ahora:</strong> con un modelo paramétrico (noticia 5) puedes cambiar evento, categoría y puesto sobre un mismo diseño, y startLine ya tendría esos datos.</li><li><strong>Competencia:</strong> <a href="https://www.kojakgraphic.com.co/trofeos-3d">Kojak Graphic</a> hace trofeos 3D desde una unidad, <a href="https://trofeos.com.co/">Trofeos.com.co</a> vende personalizados y <a href="https://medallas.com.co/medallas-de-ciclismo/">Medallas.com.co</a> tiene línea de ciclismo. No vi que alguno se conecte con la inscripción o los resultados del evento.</li><li><strong>Ingresos:</strong> venta por pieza o paquete de podio. Referencia: Kojak publica un trofeo 3D de 25 cm a 33.000 COP.</li><li><strong>Validación en una semana:</strong> imprime una muestra, enséñasela a cinco organizadores y pide un anticipo. Si ninguno paga, descártala (umbral mío).</li><li><strong>Riesgo principal:</strong> el margen. Con precios de 33.000 COP ya publicados, el tiempo de impresión y acabado puede dejarte sin ganancia.</li><li><strong>Por qué no roba foco:</strong> usa tus impresoras y te acerca a los organizadores que startLine necesita, pero no justifica desarrollar nada todavía.</li></ul>
+      <p class="verdict">Veredicto: vigilar, con confianza baja: hay precios de competidores, pero ninguna prueba de que los organizadores lo pidan</p>
+    </div>
+
+    <footer>
+      <p>Generado el 27/12/2026. Leí completas las páginas de Claude, Android Developers y los repositorios de Loglane y Claude Code. El entorno bloqueó el resto, incluidos Vercel, Shopify, Strava, The Decoder y las tiendas colombianas, así que esos datos salen de extractos de búsqueda. Confírmalos en el enlace antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
