@@ -1,11 +1,8 @@
 name: Send daily briefing to Telegram
 
+# The routine sends the briefing itself, so a push trigger would send it twice.
+# As a manual fallback, run it from the branch that has the briefing, not main.
 on:
-  push:
-    branches:
-      - "claude/**"
-    paths:
-      - "noticias-ia-*.html"
   workflow_dispatch:
     inputs:
       news_file:

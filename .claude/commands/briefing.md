@@ -60,7 +60,7 @@ Cubre estos 5 ejes con peso similar:
    ```
    Está enviado solo si el script muestra `sendMessage: ok` y `sendDocument: ok`. Ejecútalo una sola vez: si falla, no lo repitas y copia el error en el reporte. Nunca muestres el token ni el chat ID.
 
-   Si las variables no están definidas, no lo envíes: `telegram-notify.yml` lo intenta al detectar el push.
+   Si las variables no están definidas, no lo envíes y dilo en el reporte. El usuario puede lanzar `telegram-notify.yml` a mano, eligiendo la rama del briefing.
 7. **Reportar al usuario** la URL de la rama y el resultado del envío.
 
 ## Notas
