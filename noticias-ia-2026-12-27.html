@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 27 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; overflow-wrap: anywhere; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    h1 { font-size: 1.6rem; color: #fff; }
+    header p { color: #a0a0a0; font-size: 0.9rem; }
+    .play { background: #2a1a12; border: 1px solid #ff6b35; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; }
+    .play h2 { font-size: 1.1rem; color: #ff9a70; margin-bottom: 0.4rem; }
+    .note { color: #a8a8a8; font-size: 0.85rem; margin-bottom: 1rem; }
+    .section-title, .block-title { font-size: 1.1rem; color: #8f9bff; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #2a2a4a; }
+    .news-item, .card { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #444; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.3rem; }
+    .when { color: #a0a0a0; font-size: 0.8rem; margin-bottom: 0.4rem; }
+    .what, .card li { color: #d0d0d0; font-size: 0.92rem; margin-bottom: 0.5rem; }
+    .why { color: #aab3ff; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .source { font-size: 0.85rem; }
+    a { color: #8fa2ff; }
+    .card ul { padding-left: 1.1rem; }
+    .verdict { color: #ff9a70; font-weight: 600; font-size: 0.92rem; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #a0a0a0; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">27 de diciembre de 2026</p>
+    </header>
+
+    <div class="play">
+      <h2>La jugada del día</h2>
+      <p>Busca <code>api-v3.strava.com</code> en startLine y ADA, y deja la dirección de la API de Strava en una variable de configuración que siga apuntando a <code>www.strava.com/api/v3</code>. El cambio anunciado para el 4 de enero se habría aplazado y con otro dominio, así que un cambio programado para ese día rompería la sincronización (noticia 6).</p>
+    </div>
+    <p class="note">El 27 fue domingo entre festivos y trajo poco. Las noticias 1 y 2 son del 26 y 27 de diciembre; las demás son del 14 al 23 y no habían salido en los briefings del 25 y 26. No encontré novedades verificables del día en Android, en pagos o WhatsApp en Colombia, ni casos de founders. Sobre los cambios sin avisar de Opus 5.6 (briefing del 26), tampoco encontré una corrección publicada.</p>
+
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+
+    <div class="news-item hot" id="n1">
+      <h2>1. 🔥 Un exchange pierde 13,58 millones de dólares por una sesión de GitHub robada</h2>
+      <p class="when">Informe preliminar del 26 de diciembre · ataque del 22</p>
+      <p class="what">Paribu, de Turquía, dice que el atacante explotó una inyección SQL en una herramienta de seguridad externa y halló en sus registros la cookie de GitHub de un empleado. Con ella hizo cambios desde la web de GitHub, que pasaron la regla de commits firmados porque GitHub los firma solo; el uso de IA en el ataque es una sospecha de la empresa, no un hecho confirmado.</p>
+      <p class="why"><strong>Por qué importa:</strong> Exigir commits firmados no te protege si alguien roba tu sesión, y las claves de despliegue quedan a un paso.</p>
+      <p class="source"><a href="https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie">ShiftDelete</a> &bull; <a href="https://en.coinotag.com/paribu-12-minute-hack-traced-to-github-cookie">COINOTAG</a></p>
+    </div>
+
+    <div class="news-item" id="n2">
+      <h2>2. Pushary deja que tus usuarios aprueben desde el teléfono lo que hará tu agente</h2>
+      <p class="when">27 de diciembre · lanzamiento en Product Hunt</p>
+      <p class="what">Pushary for Partners envía una notificación al usuario final y devuelve su decisión a tu código; si rechaza, no responde o vence el plazo, la acción no se aprueba. El plan se reporta desde 99 dólares al mes, y el usuario necesita instalar la app de Pushary.</p>
+      <p class="why"><strong>Por qué importa:</strong> El patrón de tratar el silencio como un «no» vale la pena copiarlo en pagos o reservas, aunque para un producto pequeño puedes hacerlo con tus propias notificaciones push.</p>
+      <p class="source"><a href="https://pushary.com/partners">Pushary</a> &bull; <a href="https://pushary.com/pricing">Precios</a> &bull; <a href="https://github.com/HuggerHustle/ai-radar/issues/589">Resumen de Product Hunt</a></p>
+    </div>
+
+    <div class="news-item hot" id="n3">
+      <h2>3. 🔥 Diffkind avisa en el pull request cuando una API externa va a fallar</h2>
+      <p class="when">21 de diciembre · acceso anticipado</p>
+      <p class="what">Es una app de GitHub que compara tus llamadas a servicios como Stripe, OpenAI o Anthropic con su documentación y marca la línea que va a fallar. Lee JavaScript, TypeScript y Python, y se reporta gratis durante el acceso anticipado, con 100 créditos iniciales para repositorios privados.</p>
+      <p class="why"><strong>Por qué importa:</strong> Cubre justo lo que un agente de código suele errar, usar una versión vieja de una API, pero no vi a Strava ni a Garmin entre los proveedores listados.</p>
+      <p class="source"><a href="https://diffkind.com/">Diffkind</a> &bull; <a href="https://www.everydev.ai/tools/diffkind">EveryDev</a></p>
+    </div>
+
+    <div class="news-item" id="n4">
+      <h2>4. Microsoft cuenta qué falló al rehacer Fotos de Windows con agentes</h2>
+      <p class="when">Publicado el 22 de diciembre</p>
+      <p class="what">Los agentes escribieron la mayor parte de la interfaz de la nueva Galería, con 1.021 commits en cinco semanas de prototipo y revisión humana de cada cambio. Revivieron errores ya corregidos, y el equipo respondió con unas 30 skills para abrir la app, tomar capturas y compararlas con una biblioteca de pruebas.</p>
+      <p class="why"><strong>Por qué importa:</strong> Es una receta que puedes copiar en pequeño: cada error corregido deja una prueba, y el agente verifica con capturas; Microsoft no publicó cuánto tiempo o dinero ahorró.</p>
+      <p class="source"><a href="https://betanews.com/article/ai-agents-windows-photos-gallery-ui/">BetaNews</a> &bull; <a href="https://gigazine.net/gsc_news/en/20261224-microsoft-photos-ai/">GIGAZINE</a></p>
+    </div>
+
+    <div class="section-title">Claude y Anthropic</div>
+
+    <div class="news-item hot" id="n5">
+      <h2>5. 🔥 Con Opus 5.6 y Sonnet 5.6, la API ya no garantiza que el JSON cumpla tu esquema</h2>
+      <p class="when">21 de diciembre · confirmado en la documentación oficial</p>
+      <p class="what">En casos raros la respuesta llega con código 200, pero con <code>stop_reason: "schema_enforcement_failed"</code> y un JSON vacío o cortado, y se cobra igual. Anthropic indica leer el JSON solo si el motivo es <code>end_turn</code>, descartar la respuesta fallida y repetir la petición.</p>
+      <p class="why"><strong>Por qué importa:</strong> Si migras de la versión 5.5 cambiando solo el nombre del modelo, un código que solo mira el estado HTTP fallará de forma esporádica y difícil de rastrear.</p>
+      <p class="source"><a href="https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting">Documentación de Claude</a> &bull; <a href="https://platform.claude.com/docs/en/release-notes/overview">Notas de la API</a></p>
+    </div>
+
+    <div class="section-title">Sports tech, salud y bienestar</div>
+
+    <div class="news-item hot" id="n6">
+      <h2>6. 🔥 Strava habría aplazado su nueva dirección de API y cambiado el dominio</h2>
+      <p class="when">Correo a desarrolladores del 21 de diciembre · una sola fuente, no oficial</p>
+      <p class="what">Según Apps for Strava, la API pasará a <code>v3.api.strava.com</code> a comienzos de 2027, sin fecha, y <code>api-v3.strava.com</code> no funcionará el 4 de enero como se había anunciado. El registro de cambios de Strava aún mostraba el plan anterior en los resultados de búsqueda, y sigue en pie el 1 de junio de 2027 para enviar los tokens solo en encabezados y reemplazar <code>oauth/deauthorize</code> por <code>oauth/revoke</code>.</p>
+      <p class="why"><strong>Por qué importa:</strong> Si tú o tu agente ya programaron el cambio para enero, la sincronización fallaría ese día.</p>
+      <p class="source"><a href="https://appsforstrava.com/developers">Apps for Strava</a> &bull; <a href="https://developers.strava.com/docs/changelog/">Registro de cambios de Strava</a> &bull; <a href="https://communityhub.strava.com/insider-journal-9/an-update-to-our-developer-program-13428">Anuncio original de Strava</a></p>
+    </div>
+
+    <div class="news-item hot" id="n7">
+      <h2>7. 🔥 Strava prueba su propio coach conversacional, por ahora solo en inglés</h2>
+      <p class="when">Beta desde el 16 de diciembre · suscriptores mayores de 18 años</p>
+      <p class="what">Ask Strava responde sobre tu entrenamiento con tus objetivos, tu historial y, por primera vez, datos de sueño y recuperación de otros dispositivos. No está en todos los países, y no encontré la lista ni una fecha para el español.</p>
+      <p class="why"><strong>Por qué importa:</strong> Un chat que solo comenta tus actividades deja de ser un diferencial, y el espacio que queda es lo local: idioma, eventos, rutas y entrenadores.</p>
+      <p class="source"><a href="https://technewsreel.com/artificial-intelligence/strava-launches-ask-strava-ai-chatbot-to-turn-fitness-data-into-personalized">TechNewsReel</a> &bull; <a href="https://www.newsbreak.com/lifehacker-360522348/5085956171322-i-tried-strava-s-new-chatbot-and-i-m-pleasantly-surprised">Lifehacker en NewsBreak</a></p>
+    </div>
+
+    <div class="section-title">Innovaciones técnicas</div>
+
+    <div class="news-item" id="n8">
+      <h2>8. Neutrino-2 mete un modelo de razonamiento de 26B en 4,8 GB</h2>
+      <p class="when">23 de diciembre · pesos descargables</p>
+      <p class="what">Fermion Research dice que conserva el 98,8 % de la precisión del original y genera unos 102 tokens por segundo en un MacBook Air de 16 GB. El uso comercial es gratis, con registro, para empresas con menos de un millón de dólares en ingresos y en inversión recibida.</p>
+      <p class="why"><strong>Por qué importa:</strong> Permite procesar textos en tu propio equipo sin pagar por token, pero las cifras son del fabricante y un usuario reportó que se queda en bucles como agente de código.</p>
+      <p class="source"><a href="https://www.fermionresearch.com/research/neutrino-2/">Fermion Research</a> &bull; <a href="https://thenewstack.io/fermion-neutrino-2-local/">The New Stack</a></p>
+    </div>
+
+    <div class="section-title">Comercio y fabricación</div>
+
+    <div class="news-item hot" id="n9">
+      <h2>9. 🔥 Seed3D 3.0 convierte fotos en modelos 3D desde 0,17 dólares</h2>
+      <p class="when">14 de diciembre · disponible en plataformas de terceros</p>
+      <p class="what">El modelo de ByteDance tiene cinco niveles de detalle, uno de ellos pensado para impresión 3D. En fal.ai cuesta entre 0,168 y 2,184 dólares según el nivel, y una prueba de Segmind obtuvo archivos STL y 3MF cerrados que no necesitaron reparación.</p>
+      <p class="why"><strong>Por qué importa:</strong> Pagas por pieza y sin GPU propia, aunque ByteDance admite que falla en rostros y texto pequeño, y no encontré los términos de licencia para vender lo que genera.</p>
+      <p class="source"><a href="https://fal.ai/models/bytedance/seed3d/v3">fal.ai</a> &bull; <a href="https://blog.segmind.com/seed3d-3-0-review-every-geometry-tier-tested-with-costs/">Prueba de Segmind</a> &bull; <a href="https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/">The Decoder</a></p>
+    </div>
+
+    <div class="block-title">Para mis proyectos</div>
+
+    <div class="card">
+      <h3>1. startLine y ADA · noticia 6</h3>
+      <ul><li><strong>Qué cambia:</strong> no hay que migrar a <code>api-v3.strava.com</code> el 4 de enero, y conviene que cambiar de dirección sea editar una variable y no el código.</li><li><strong>Primer paso:</strong> corre <code>git grep -nE "strava\.com|deauthorize|access_token="</code> en ambos repos y lista cada dirección fija, cada token en la URL y cada uso del endpoint que se retira.</li><li><strong>Si ya lo tenías así:</strong> no cambies nada más hasta que Strava confirme la fecha en su registro de cambios.</li><li><strong>Esfuerzo e impacto:</strong> 1 a 2 horas (estimación mía) · alto si ya habías programado el cambio, medio si no</li></ul>
+      <p class="verdict">Veredicto: hacer ya</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Bot de trading · noticia 1</h3>
+      <ul><li><strong>Qué cambia:</strong> el caso muestra que quien entra a tu GitHub puede llegar a las claves de tu servidor, aunque firmes los commits.</li><li><strong>Primer paso:</strong> confirma que la clave del exchange no permita retiros y, si el exchange lo ofrece, limítala a la IP de tu servidor.</li><li><strong>Después:</strong> cierra las sesiones de GitHub que no reconozcas y revisa que tus logs no guarden cookies ni encabezados de autorización.</li><li><strong>Esfuerzo e impacto:</strong> 1 hora (estimación mía) · alto si el bot opera con dinero real, bajo si solo simula</li></ul>
+      <p class="verdict">Veredicto: hacer ya</p>
+    </div>
+
+    <div class="card">
+      <h3>3. startLine · noticia 5</h3>
+      <ul><li><strong>Qué cambia:</strong> aplica solo si tu coach usa Claude y pide planes en JSON: al pasar a la versión 5.6 necesitas manejar un resultado nuevo.</li><li><strong>Primer paso:</strong> antes de leer el JSON, exige <code>stop_reason === "end_turn"</code>; si no, repite una vez y luego muestra un mensaje claro al atleta.</li><li><strong>Cómo probarlo:</strong> la documentación trae un esquema imposible que provoca el fallo a propósito.</li><li><strong>Esfuerzo e impacto:</strong> 2 horas (estimación mía) · medio</li></ul>
+      <p class="verdict">Veredicto: hacer antes de migrar; si sigues en 5.5, vigilar</p>
+    </div>
+
+    <div class="card">
+      <h3>4. Pauliland · noticia 9</h3>
+      <ul><li><strong>Qué cambia:</strong> puedes evaluar un diseño nuevo por centavos de dólar y sin equipo potente, como alternativa a AssetFurnace (briefing del 25).</li><li><strong>Primer paso:</strong> genera las mismas tres piezas del catálogo con ambas herramientas y mide los minutos de limpieza de cada una.</li><li><strong>Límite:</strong> no publiques a la venta nada de Seed3D hasta leer los términos de la plataforma que uses. Para Formaluz sirve menos: entrega una malla, no medidas editables.</li><li><strong>Esfuerzo e impacto:</strong> medio día y menos de 10 dólares (estimación mía) · medio</li></ul>
+      <p class="verdict">Veredicto: probar</p>
+    </div>
+
+    <div class="card">
+      <h3>5. startLine · noticia 7</h3>
+      <ul><li><strong>Qué cambia:</strong> la prioridad del coach: responder preguntas sobre actividades pasadas ya lo hará Strava, y preparar al atleta para un evento concreto en Colombia no.</li><li><strong>Primer paso:</strong> elige un evento real de tu calendario y define qué preguntaría un inscrito que un chat genérico no sabría responder, como altimetría, clima o cortes de tiempo.</li><li><strong>Esfuerzo e impacto:</strong> 2 horas de definición, sin código (estimación mía) · medio</li></ul>
+      <p class="verdict">Veredicto: vigilar la llegada al español y ajustar el enfoque desde ya</p>
+    </div>
+
+    <div class="block-title">Oportunidades de emprendimiento</div>
+
+    <div class="card">
+      <p class="what">Hoy ninguna. Lo del día mejora o protege lo que ya tienes, pero no habilita un negocio nuevo que justifique quitarle tiempo a startLine, Formaluz o Pauliland.</p>
+    </div>
+
+    <footer>
+      <p>Generado el 28/12/2026. Leí completas las páginas de Claude y el resumen de Product Hunt en GitHub. El entorno bloqueó los demás sitios que intenté abrir, incluidos los de Strava y Garmin, así que el resto de fechas y precios sale de extractos de búsqueda. Confírmalos en el enlace antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
