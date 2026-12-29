@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 28 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #fff; margin-bottom: 0.3rem; }
+    header p { color: #9a9a9a; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #8f9bff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item, .card, .play { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; overflow-wrap: anywhere; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .play { background: #16211b; border-left-color: #3fbf7f; }
+    .play .label { color: #5fd69a; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.4rem; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .what, .card p { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .why { color: #9ba6ff; font-size: 0.88rem; margin-bottom: 0.5rem; }
+    .news-item .source, .card .source { font-size: 0.82rem; margin-bottom: 0.3rem; }
+    a { color: #8f9bff; }
+    .check, .note { color: #9a9a9a; font-size: 0.8rem; }
+    .note { margin-bottom: 1rem; font-size: 0.88rem; }
+    code { background: #2a2a2a; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+    .tag { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #0f0f0f; }
+    .tag.now { background: #5fd69a; } .tag.try { background: #ffc266; } .tag.watch { background: #b5b5b5; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #9a9a9a; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">28 de diciembre de 2026</p>
+      <p>Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <div class="play">
+      <p class="label">La jugada del día</p>
+      <p>Lleva startLine y ADA a Next.js 15.5.31 si aún no lo están: la versión corrige fallos que incluyen fuga de credenciales en Server Actions (C1). Estimo 1 a 2 horas para ambas, sin cambiar de versión mayor.</p>
+    </div>
+
+    <div class="section-title">Aplicaciones profesionales e innovación técnica</div>
+    <div class="news-item hot">
+      <h2>1. 🔥 Reverse API Engineer 0.20.0: convierte una web sin API en un cliente tipado</h2>
+      <p class="what">CLI con licencia MIT que registra el tráfico de una web mientras la navegas (tú o un agente), escribe un cliente en tu lenguaje y comprueba que funcione. Corre en tu máquina con Claude Code, Codex, Cursor y otros, y por defecto oculta al modelo las credenciales que reconoce.</p>
+      <p class="why"><strong>Por qué importa:</strong> te ahorra ingeniería inversa manual cuando un tercero no ofrece API, pero no te da permiso para usar sus datos: revisa los términos de cada sitio.</p>
+      <p class="source"><a href="https://pypi.org/project/reverse-api-engineer/">PyPI</a> &bull; <a href="https://reverseapi.dev">reverseapi.dev</a></p>
+      <p class="check">Publicado el 28 dic. Versión, fecha y descripción confirmadas en PyPI.</p>
+    </div>
+    <div class="news-item">
+      <h2>2. FastAPI ya incluye servidor MCP con app.mcp()</h2>
+      <p class="what">Desde la 0.169.0, instalar fastapi[mcp] y llamar a app.mcp() monta un servidor FastMCP en /mcp dentro de la misma aplicación. El 28 salieron la 0.170.0 y la 0.170.1, y la 0.170.2 salió hoy, así que conviene fijar la versión.</p>
+      <p class="why"><strong>Por qué importa:</strong> exponer un backend Python a agentes deja de exigir un proceso aparte, pero las dependencias de FastAPI (incluidas las globales) no protegen las peticiones MCP: tienes que pasar auth de forma explícita.</p>
+      <p class="source"><a href="https://pypi.org/project/fastapi/">PyPI</a> &bull; <a href="https://fastapi.tiangolo.com/release-notes/">Release notes</a></p>
+      <p class="check">La 0.169.0 es del 27 dic. Fechas confirmadas en PyPI y la advertencia de auth, en el código del paquete 0.170.1.</p>
+    </div>
+    <div class="news-item hot">
+      <h2>3. 🔥 RedClaw 0.1.0: red team de código abierto para tu propio agente</h2>
+      <p class="what">Primera versión pública (beta, AGPL-3.0) de un motor que prueba inyección de prompts, mal uso de herramientas y fuga de secretos. Solo registra un hallazgo si recupera un dato señuelo u observa una acción prohibida, y luego repite el ataque para confirmarlo.</p>
+      <p class="why"><strong>Por qué importa:</strong> si tu producto pone un LLM frente a usuarios, te da una prueba repetible antes de publicar en lugar de probar prompts a mano.</p>
+      <p class="source"><a href="https://github.com/1clawAI/redclaw/releases/tag/v0.1.0">GitHub release</a></p>
+      <p class="check">Fecha (28 dic) y detalles según resultados de búsqueda; no pude abrir el repositorio.</p>
+    </div>
+    <div class="news-item">
+      <h2>4. Claymation 1.5.0: animaciones de plastilina en three.js hechas por tu agente</h2>
+      <p class="what">Kit MIT con una skill para Claude Code, Codex o Cursor: describes una escena y el agente la modela en código, la ilumina, la anima y exporta video o GLB. Los autores dicen que en sus pruebas cada escena tomó entre 3 y 21 minutos.</p>
+      <p class="why"><strong>Por qué importa:</strong> es una forma barata de producir loops para portadas y lanzamientos sin modelos descargados ni IA de video.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/claymation">npm</a> &bull; <a href="https://github.com/fournarin/claymation">GitHub</a></p>
+      <p class="check">Publicado el 28 dic. Fecha, licencia y README confirmados en npm; hoy ya va por la 1.7.0.</p>
+    </div>
+    <div class="news-item">
+      <h2>5. Ataque asistido por IA a más de 50 firmas de pago en China</h2>
+      <p class="what">Caixin reportó que atacantes con herramientas de IA entraron el 24 de diciembre a cuentas de liquidación a través de la conexión directa entre los ERP y los bancos, y que al menos una empresa perdió varios millones de yuanes. Los bancos pidieron a sus clientes empresariales añadir pasos de aprobación a las transferencias.</p>
+      <p class="why"><strong>Por qué importa:</strong> en integraciones de pago, el eslabón débil fue el conector con el banco: separa quién crea y quién aprueba un giro, y pon límites y alertas.</p>
+      <p class="source"><a href="https://dailypioneer.com/business/over-50-chinese-payment-firms-hit-with-ai-powered-cyberattack-caixin-reports">Daily Pioneer</a> &bull; <a href="https://mlq.ai/news/hackers-reportedly-used-ai-to-break-into-50-plus-chinese-payment-firms/">MLQ</a></p>
+      <p class="check">Reporte del 27 dic. Todo parte de una sola fuente (Caixin), sin confirmación independiente.</p>
+    </div>
+
+    <div class="section-title">Negocios y productos con IA</div>
+    <div class="news-item">
+      <h2>6. Conjuro: de la llamada con el cliente a la factura, hecho por un padre y su hijo</h2>
+      <p class="what">Convierte lo prometido en una llamada en tareas con responsable, registra el tiempo y lleva a la factura las horas que una persona aprobó. Dennis Lewis, que también desarrolla software para clientes, lo lanzó con su hijo Tony y llegó al segundo puesto de Product Hunt el 28.</p>
+      <p class="why"><strong>Por qué importa:</strong> dos lecciones copiables: resolvieron un problema de su propio oficio y cobran por proyecto activo, no por usuario.</p>
+      <p class="source"><a href="https://conjuro.app/">Conjuro</a> &bull; <a href="https://www.producthunt.com/products/conjuro">Product Hunt</a> &bull; <a href="https://huntmonitor.co/day/2026-12-28/">HuntMonitor</a></p>
+      <p class="check">Según resultados de búsqueda. No encontré cifras de ingresos ni reseñas de clientes.</p>
+    </div>
+
+    <div class="section-title">Claude y el ecosistema Anthropic</div>
+    <div class="news-item hot">
+      <h2>7. 🔥 Anthropic retira de Claude Desktop un módulo que inspeccionaba el equipo</h2>
+      <p class="what">La versión 20.3155.2 elimina "Umber Finch", una prueba antifraude que corrió del 15 al 27 de diciembre en menos del 10 % de las cuentas personales y recogía identificadores del equipo, hardware y configuración de seguridad. Anthropic dice que no leyó chats, que está borrando los datos y que el código era más amplio de lo necesario; las apps de iOS y Android tenían una prueba similar, ya apagada.</p>
+      <p class="why"><strong>Por qué importa:</strong> si usas Claude Desktop, actualiza hoy; según los reportes, Claude Code en terminal y la API quedaron fuera de la prueba.</p>
+      <p class="source"><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">BleepingComputer</a> &bull; <a href="https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/">Android Authority</a> &bull; <a href="https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/">Cybernews</a></p>
+      <p class="check">Versión corregida del 28 dic. Contrastado entre varios medios; no pude abrir el aviso oficial.</p>
+    </div>
+
+    <div class="section-title">Comercio y marketplaces</div>
+    <div class="news-item hot">
+      <h2>8. 🔥 Gordon simula agentes de IA comprando en tu tienda</h2>
+      <p class="what">Reproduce compras de agentes contra una tienda o API para detectar sobregastos, desvíos de lo pedido y manipulación del checkout antes de mover dinero. Dice cubrir los protocolos x402, ACP, AP2, UCP y A2A, y su documentación describe pagos de prueba en testnet.</p>
+      <p class="why"><strong>Por qué importa:</strong> muestra qué casos de prueba tendrá que pasar un checkout cuando el comprador sea un agente, aunque hoy es más laboratorio que necesidad.</p>
+      <p class="source"><a href="https://www.producthunt.com/products/gordon-world-model">Product Hunt</a> &bull; <a href="https://withgordon.ai/docs">Documentación</a></p>
+      <p class="check">Lanzado el 28 dic, según resultados de búsqueda. No encontré precio ni soporte para medios de pago de Colombia.</p>
+    </div>
+    <p class="note">Sin noticias del día que pasaran el filtro en sports tech, salud y bienestar, impresión 3D, Android ni pagos en Colombia.</p>
+
+    <div class="section-title">Contexto con fecha límite (no es de ayer)</div>
+    <p class="note">Hechos anteriores que sí cambian decisiones tuyas esta semana. Van aparte para no mezclarlos con las noticias del día.</p>
+    <div class="card">
+      <h3>C1. Next.js: parches de seguridad 15.5.31 y 16.5.2 (15 dic)</h3>
+      <p>Corrigen ocho fallos, entre ellos fuga de credenciales por redirecciones en Server Actions y un salto de autorización en middleware con parámetros duplicados. Según los avisos citados por Netlify, el primero afecta de la 13.0.0 a la 15.5.29. Además, el 16 de diciembre CISA marcó como explotado otro fallo de middleware, CVE-2025-29927, corregido en la rama 15 desde la 15.2.3. Versiones y fechas de publicación confirmadas en npm.</p>
+      <p class="source"><a href="https://nextjs.org/blog/december-2026-security-release">Next.js</a> &bull; <a href="https://www.netlify.com/changelog/2026-12-15-nextjs-security-vulnerabilities/">Netlify</a> &bull; <a href="https://smartscope.blog/en/blog/next-js-cve-2025-29927-added-cisa-kev-2026/">CVE-2025-29927</a></p>
+    </div>
+    <div class="card">
+      <h3>C2. Strava prohíbe usar datos de su API en IA; Garmin reabrió su programa</h3>
+      <p>Varias fuentes citan la sección 5.3 de la política de Strava, vigente desde el 1 de junio: veta usar sus datos para desarrollar, entrenar, evaluar u operar una aplicación de IA. Garmin reabrió su programa el 21 de octubre con un nivel Starter que la prensa describe como gratuito, con tope cercano a 1.000 usuarios y sin historial. Los términos de Garmin sobre IA no son públicos, y no pude abrir ninguna de las dos políticas.</p>
+      <p class="source"><a href="https://communityhub.strava.com/developers-api-7/ai-inference-with-strava-data-is-it-prohibited-under-the-new-api-agreement-13256">Foro de Strava</a> &bull; <a href="https://sahha.ai/blog/strava-api-changes-2026/">Sahha: Strava</a> &bull; <a href="https://sahha.ai/blog/garmin-connect-api-reopened-fees/">Sahha: Garmin</a></p>
+    </div>
+    <div class="card">
+      <h3>C3. WhatsApp API sube en Colombia el 1 de enero</h3>
+      <p>Los mensajes de utilidad, autenticación y servicio pasan de USD 0,0008 a USD 0,002 cada uno; marketing sigue en USD 0,0125. Hay 1.000 mensajes de servicio gratis al mes por número. La app WhatsApp Business y los enlaces wa.me siguen sin cobro por mensaje. Cifras de terceros que citan la tarifa de Meta.</p>
+      <p class="source"><a href="https://wha.tools/blog/whatsapp-api-pricing-january-2027">wha.tools</a> &bull; <a href="https://www.chattigo.com/en/blog/whatsapp-business-api-rates-2027/">Chattigo</a> &bull; <a href="https://chatarmin.com/en/blog/whatsapp-business-costs">App y API</a></p>
+    </div>
+    <div class="card">
+      <h3>C4. Claude rinde el doble hasta el 3 de enero, 7:00 p. m. de Colombia</h3>
+      <p>La promoción aplica sola en Pro, Max, Ultra y Team, e incluye Claude Code. No cubre la API ni los créditos de uso.</p>
+      <p class="source"><a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">Soporte de Claude</a></p>
+    </div>
+
+    <div class="section-title">Para mis proyectos</div>
+    <div class="card">
+      <h3>1. startLine y ADA / Fat to Fit · C1</h3>
+      <p><strong>Qué cambia:</strong> ambas usan Next.js 15; si están por debajo de la 15.5.31 siguen expuestas a fallos ya publicados. El parche no obliga a pasar a la 16.</p>
+      <p><strong>Primer paso:</strong> ejecuta <code>npm ls next</code> en cada repo y, si hace falta, <code>npm i next@15.5.31</code>, build y despliegue.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 1 a 2 horas &bull; <strong>Impacto:</strong> alto</p>
+      <p><span class="tag now">Hacer ya</span></p>
+    </div>
+    <div class="card">
+      <h3>2. startLine · C2</h3>
+      <p><strong>Qué cambia:</strong> si el coach con IA lee actividades que llegan por la API de Strava, el acceso podría estar en riesgo. Garmin Starter abre una vía que estuvo cerrada casi todo el año, con la duda de sus términos sobre IA.</p>
+      <p><strong>Primer paso:</strong> sigue el dato de Strava hasta el prompt del coach y, si llega, córtalo; luego pide Garmin Starter y pregunta por escrito si permiten usar los datos en inferencia.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 a 4 horas la revisión; la aprobación de Garmin depende de ellos &bull; <strong>Impacto:</strong> alto</p>
+      <p><span class="tag now">Hacer ya</span></p>
+    </div>
+    <div class="card">
+      <h3>3. startLine · Noticia 3</h3>
+      <p><strong>Qué cambia:</strong> puedes probar de forma repetible si el coach obedece instrucciones escondidas en el nombre de una actividad o en la descripción de un evento.</p>
+      <p><strong>Primer paso:</strong> corre la demo local de RedClaw y después apúntalo a un entorno de pruebas sin datos reales.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 1 día, por ser una beta &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>4. startLine · Noticia 1</h3>
+      <p><strong>Qué cambia:</strong> cargar carreras de organizadores sin API puede pasar de copia manual a un cliente generado.</p>
+      <p><strong>Primer paso:</strong> elige un solo organizador, pídele permiso y genera el cliente para su calendario.</p>
+      <p><strong>Esfuerzo (estimado):</strong> medio día &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>5. Pauliland · C3</h3>
+      <p><strong>Qué cambia:</strong> automatizar pedidos por API costará más desde el 1 de enero, pero poco: 2.000 mensajes de servicio al mes serían unos USD 2, frente a USD 0,80 hoy (cálculo mío, sin el costo de la plataforma). Si recibes pedidos por la app o wa.me, no cambia nada.</p>
+      <p><strong>Primer paso:</strong> no hagas nada ahora; usa la tarifa nueva si más adelante cotizas un bot.</p>
+      <p><strong>Esfuerzo (estimado):</strong> ninguno &bull; <strong>Impacto:</strong> bajo</p>
+      <p><span class="tag watch">Vigilar</span></p>
+    </div>
+
+    <div class="section-title">Oportunidades de emprendimiento</div>
+    <div class="card">
+      <p><strong>Hoy, ninguna.</strong> Las noticias del día son herramientas para desarrolladores y no revelan un comprador nuevo en Colombia o LATAM. La más cercana, probar tiendas para compras hechas por agentes (noticia 8), no muestra todavía demanda local que justifique quitarle tiempo a startLine.</p>
+    </div>
+
+    <footer>
+      <p>Generado el 29/12/2026. La red de este entorno no permitió abrir las páginas citadas: PyPI y npm sí se consultaron directamente; el resto se contrastó con resultados de búsqueda. Confirma en la fuente antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
