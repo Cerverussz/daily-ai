@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 29 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #fff; margin-bottom: 0.3rem; }
+    header p { color: #9a9a9a; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #8f9bff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item, .card, .play { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; overflow-wrap: anywhere; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .play { background: #16211b; border-left-color: #3fbf7f; }
+    .play .label { color: #5fd69a; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.4rem; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .what, .card p { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .why { color: #9ba6ff; font-size: 0.88rem; margin-bottom: 0.5rem; }
+    .news-item .source, .card .source { font-size: 0.82rem; margin-bottom: 0.3rem; }
+    a { color: #8f9bff; }
+    .check, .note { color: #9a9a9a; font-size: 0.8rem; }
+    .note { margin-bottom: 1rem; font-size: 0.88rem; }
+    code { background: #2a2a2a; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+    .tag { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #0f0f0f; }
+    .tag.now { background: #5fd69a; } .tag.try { background: #ffc266; } .tag.watch { background: #b5b5b5; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #9a9a9a; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">29 de diciembre de 2026</p>
+      <p>Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <div class="play">
+      <p class="label">La jugada del día</p>
+      <p>Diseña un cuerpo de lámpara de Formaluz con Claude 3D Builds antes del 3 de enero, mientras el uso de tu plan cuenta a la mitad, y compáralo con uno hecho en tu estudio web (C1). Estimo 2 a 3 horas sin contar la impresión, y te dirá si vale la pena seguir construyendo esa parte del estudio.</p>
+    </div>
+
+    <div class="section-title">Aplicaciones profesionales e innovación técnica</div>
+    <div class="news-item hot">
+      <h2>1. 🔥 Dinghy Chat: chat de soporte abierto donde el agente de IA lo pones tú</h2>
+      <p class="what">Es una alternativa abierta a Crisp e Intercom: gratis en tu servidor o desde USD 9 al mes por equipo, con cinco puestos. No trae IA propia; conectas Claude, ChatGPT o tu bot por MCP o API, y por defecto sus respuestas esperan tu aprobación.</p>
+      <p class="why"><strong>Por qué importa:</strong> puedes dar soporte asistido sin pagar por agente ni por respuesta de IA, y el borrador con aprobación es un buen patrón para copiar en tu producto.</p>
+      <p class="source"><a href="https://dinghy.chat/">Dinghy</a> &bull; <a href="https://www.producthunt.com/products/dinghy-2">Product Hunt</a> &bull; <a href="https://huntmonitor.co/day/2026-12-29/">HuntMonitor</a></p>
+      <p class="check">En Product Hunt el 29 dic. Precios y funciones según resultados de búsqueda. El servidor es AGPL-3.0 y el widget, MIT.</p>
+    </div>
+    <div class="news-item">
+      <h2>2. Flywheel: equipos de agentes que persiguen una métrica durante meses</h2>
+      <p class="what">Hindsight AI abrió, con licencia MIT, una plataforma donde defines un indicador de negocio y un equipo de agentes trabaja para moverlo, con memoria entre ejecuciones y pausas para pedirte decisiones. Corre en tu máquina sobre Claude Code o Codex e incluye 16 equipos listos para marketing, ventas, soporte y otras áreas.</p>
+      <p class="why"><strong>Por qué importa:</strong> es una forma de probar marketing o soporte autónomo con la suscripción que ya pagas, pero consume tus límites y sigue muy verde: empieza con topes y una sola tarea.</p>
+      <p class="source"><a href="https://globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html">GlobeNewswire</a> &bull; <a href="https://www.npmjs.com/package/@hindsightai/flywheel">npm</a> &bull; <a href="https://github.com/hindsightai/flywheel">GitHub</a></p>
+      <p class="check">Versión 0.1.1 del 29 dic; fecha, licencia y requisito de Node 22.19 confirmados en npm. Sus notas piden respaldar antes de actualizar porque cambia la base de datos.</p>
+    </div>
+
+    <div class="section-title">Comercio y WhatsApp</div>
+    <div class="news-item hot">
+      <h2>3. 🔥 ZapClaw 2.1.1: tu agente responde desde el mismo número de WhatsApp Business</h2>
+      <p class="what">Este servidor MCP conecta Claude, ChatGPT, Cursor o n8n a la API oficial de WhatsApp sin que dejes de usar la app en ese número. El dueño puede limitar los envíos o retenerlos hasta aprobarlos; la versión del 29 suma guías por asistente y describe una prueba única de 2.000 mensajes sin tarjeta.</p>
+      <p class="why"><strong>Por qué importa:</strong> te ahorra programar la integración con Meta para probar un asistente de ventas, a cambio de que un tercero procese tus conversaciones.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/@zapclaw/whatsapp-mcp">npm</a> &bull; <a href="https://zapclaw.app/">ZapClaw</a> &bull; <a href="https://zapclaw.app/whatsapp-api-pricing-compared.html">Precios</a></p>
+      <p class="check">Fecha y contenido confirmados en el paquete de npm. El plan pago figura desde USD 29 al mes en resultados de búsqueda, que aún muestran un plan gratis de 500 mensajes: confirma cuál sigue vigente. No encontré confirmación de servicio en Colombia.</p>
+    </div>
+
+    <div class="section-title">Sports tech, salud y bienestar</div>
+    <div class="news-item">
+      <h2>4. Velocity AI pone precio a su sensor de fuerza con coach de IA</h2>
+      <p class="what">El sensor sin pantalla va en la muñeca o pegado con imán a la barra, y mide velocidad y rango de cada repetición para que la app Ve Coach ajuste el entrenamiento. Cuesta USD 249,99 en preventa, más USD 9,99 al mes o USD 95,90 al año, con envíos generales previstos para enero.</p>
+      <p class="why"><strong>Por qué importa:</strong> te da un precio de referencia real para el coaching con IA, cerca de USD 10 al mes, incluso cuando el hardware se cobra aparte.</p>
+      <p class="source"><a href="https://www.prnewswire.com/news-releases/navy-seal-veteran-launches-velocity-ai-at-ces-the-first-dedicated-strength-training-wearable-and-ai-coaching-platform-302975449.html">PR Newswire</a> &bull; <a href="https://the5krunner.com/2026/11/05/quick-read-velocity-ai-sensor/">the5krunner</a></p>
+      <p class="check">Comunicado del 29 dic, leído en resultados de búsqueda. Lanza primero en iPhone y el soporte de Health Connect está en desarrollo. No encontré envíos a Colombia.</p>
+    </div>
+
+    <div class="section-title">Negocios y productos con IA</div>
+    <div class="news-item">
+      <h2>5. Mito convierte tus exámenes viejos en un plan de control más barato</h2>
+      <p class="what">Subes un informe de laboratorio y, según la empresa, en unos 30 segundos marca los valores alterados y propone qué repetir y por qué. No exige cuenta para probar; gana con una membresía desde USD 9 al mes y con los exámenes, que se cobran aparte.</p>
+      <p class="why"><strong>Por qué importa:</strong> la lección es el embudo: la IA entrega valor con un archivo que el usuario ya tiene, antes de pedirle registro, y el ingreso viene del servicio que sigue.</p>
+      <p class="source"><a href="https://www.producthunt.com/products/mito-health">Product Hunt</a> &bull; <a href="https://prori.ai/products/mito-upload-your-existing-labs--9e390e01-e869-447c-b87e-e3b33ba46642">Prori</a></p>
+      <p class="check">Lanzado el 29 dic, según resultados de búsqueda. Está pensado para laboratorios de EE. UU.; no encontré validación clínica ni servicio en Colombia.</p>
+    </div>
+    <p class="note">Cinco noticias pasaron el filtro. No encontré anuncios del día 29 sobre Claude, Android, impresión 3D ni pagos en Colombia. La última versión de Claude Code en npm sigue siendo la 2.1.358.</p>
+
+    <div class="section-title">Contexto útil para tus proyectos (no son noticias de IA de ayer)</div>
+    <div class="card">
+      <h3>C1. Claude 3D Builds con lámparas: lo que muestran las primeras pruebas</h3>
+      <p>La función salió en beta el 21 de diciembre para Pro, Max y Ultra, y exporta STL, 3MF y STEP. Una tienda india diseñó una lámpara calada de una pieza y sin soportes en 1 hora 20 minutos: estima 113 g y 5 h 45 min de impresión. Otra prueba dejó sin resolver puntos de seguridad, como un portalámparas que podía girar y torcer el cable, y solo estimó el calor para un LED de 6 W.</p>
+      <p>La promoción de uso a la mitad va hasta el 3 de enero, 7:00 p. m. de Colombia; una guía dice que solo cubre cuentas creadas antes del 21 de diciembre. No encontré una lista de países para 3D Builds. Sobre vender lo impreso, un tercero indica que los términos no lo prohíben, pero tampoco garantizan que el diseño esté libre de derechos ajenos.</p>
+      <p class="source"><a href="https://claude.com/changelog/design-3d-parts-in-claude">Claude</a> &bull; <a href="https://3ding.in/blog/claude-3d-builds-3d-printing/">3ding</a> &bull; <a href="https://www.jahanzaib.ai/blog/claude-3d-builds">Jahanzaib</a> &bull; <a href="https://enjoy.dev/blog/claude-3d-builds/">Enjoy</a> &bull; <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">Promoción</a></p>
+    </div>
+    <div class="card">
+      <h3>C2. Corrección: Garmin sí tiene reglas publicadas sobre IA</h3>
+      <p>El briefing del 28 decía que esos términos no eran públicos. Hay un acuerdo en PDF en el sitio de Garmin que, según los extractos, prohíbe usar datos de sus dispositivos para entrenar, evaluar o mejorar modelos sin permiso escrito, y exige un aviso de transparencia si una IA procesa datos del usuario. Responderle a una persona sobre sus propios datos parecería permitido, pero esa es la lectura de terceros, y una fuente dice que el PDF es la versión de la entidad china.</p>
+      <p class="source"><a href="https://www8.garmin.com/zh-CN/GARMINCONNECTDEVELOPERPROGRAMAGREEMENT/GARMINCONNECTDEVELOPERPROGRAMAGREEMENT_EN.pdf">Acuerdo de Garmin (PDF)</a> &bull; <a href="https://sahha.ai/blog/health-api-ai-restrictions/">Sahha</a> &bull; <a href="https://www.themomentum.ai/blog/garmin-connect-developer-program-reopens">Momentum</a></p>
+    </div>
+    <div class="card">
+      <h3>C3. ccxt 4.6.0 pasa las cuentas unificadas de KuCoin a la API v2 (29 dic)</h3>
+      <p>El código nuevo corrige el orden de las velas y advierte que, en esas cuentas, el volumen sale al doble que en las clásicas porque cuenta ambos lados de cada operación. Reportes en el repositorio de ccxt dicen que KuCoin espera apagar la v1 el 31 de diciembre, aunque el anuncio de KuCoin deja la fecha abierta.</p>
+      <p class="source"><a href="https://pypi.org/project/ccxt/4.6.0/">PyPI</a> &bull; <a href="https://github.com/ccxt/ccxt/pull/31762">Cambio en ccxt</a> &bull; <a href="https://www.kucoin.com/announcement/en-announcement-of-kucoin-uta-api-v1-to-v2-upgrade">KuCoin</a></p>
+      <p class="check">Versión, fecha y cambios confirmados comparando los paquetes 4.5.99 y 4.6.0.</p>
+    </div>
+    <div class="card">
+      <h3>C4. Mistral pide rotar credenciales usadas en Vibe (reportado el 28 dic)</h3>
+      <p>Un tercero accedió a algunos entornos en la nube creados el 3 y 4 de noviembre; pudo ver código, archivos y sesiones. Solo te afecta si usaste Vibe en esas fechas, pero sirve de regla general: da a los agentes en la nube credenciales de corta vida y permisos mínimos.</p>
+      <p class="source"><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">BleepingComputer</a></p>
+    </div>
+
+    <div class="section-title">Para mis proyectos</div>
+    <div class="card">
+      <h3>1. Formaluz · C1</h3>
+      <p><strong>Qué cambia:</strong> puedes pasar de una descripción a un archivo imprimible sin modelar, y eso compite con parte de tu estudio web. La seguridad eléctrica y el calor siguen siendo tarea tuya.</p>
+      <p><strong>Primer paso:</strong> pide una pantalla de una pieza, sin soportes y con las medidas exactas de tu portalámparas LED, expórtala en 3MF y pásala por tu calculadora de costos.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 a 3 horas, más la impresión &bull; <strong>Impacto:</strong> alto</p>
+      <p><span class="tag now">Hacer ya</span></p>
+    </div>
+    <div class="card">
+      <h3>2. startLine · C2</h3>
+      <p><strong>Qué cambia:</strong> la propuesta de Garmin ya puede partir de reglas concretas: nada de entrenar ni evaluar modelos con esos datos, y un aviso visible de que una IA los procesa.</p>
+      <p><strong>Primer paso:</strong> pregunta a Garmin, al solicitar acceso, si el coach puede analizar los datos de un usuario para responderle a él mismo, y guarda la respuesta por escrito.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 1 a 2 horas; la respuesta depende de Garmin &bull; <strong>Impacto:</strong> alto</p>
+      <p><span class="tag now">Hacer ya</span></p>
+    </div>
+    <div class="card">
+      <h3>3. Bot de trading · C3</h3>
+      <p><strong>Qué cambia:</strong> solo si usas ccxt con una cuenta unificada de KuCoin: las órdenes por la v1 podrían dejar de funcionar mañana, y el volumen no es comparable con el histórico de cuentas clásicas.</p>
+      <p><strong>Primer paso:</strong> revisa si tu bot usa ese caso; si es así, prueba la 4.6.0 sin órdenes reales y compara velas y volumen antes de actualizar.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 10 minutos para revisar, 2 a 4 horas si te afecta &bull; <strong>Impacto:</strong> alto si usas KuCoin; ninguno si no</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>4. Pauliland · Noticia 3</h3>
+      <p><strong>Qué cambia:</strong> puedes ensayar un asistente que redacte respuestas a pedidos sin cambiar de número ni programar la integración. El plan de USD 29 al mes solo se justifica si hoy pierdes ventas por responder tarde.</p>
+      <p><strong>Primer paso:</strong> cuenta cuántos mensajes de la última semana tardaste más de una hora en contestar; si son pocos, no sigas. Si son muchos, usa la prueba con un número secundario y aprobación manual.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 20 minutos para contar, medio día para la prueba &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag watch">Vigilar</span></p>
+    </div>
+
+    <div class="section-title">Oportunidades de emprendimiento</div>
+    <div class="card">
+      <p><strong>Hoy, ninguna.</strong> La más cercana era adaptar a Colombia el modelo de Mito (noticia 5), pero exige acuerdos con laboratorios, criterio médico y manejo de datos de salud. Sería otro frente, y nada de lo publicado ayer justifica quitarle tiempo a startLine o Formaluz.</p>
+    </div>
+
+    <footer>
+      <p>Generado el 30/12/2026. La red de este entorno no permitió abrir las páginas citadas: npm y PyPI sí se consultaron directamente; el resto se contrastó con resultados de búsqueda. Confirma en la fuente antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
