@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 30 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #fff; margin-bottom: 0.3rem; }
+    header p { color: #9a9a9a; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #8f9bff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item, .card, .play { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; overflow-wrap: anywhere; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .play { background: #16211b; border-left-color: #3fbf7f; }
+    .play .label { color: #5fd69a; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.4rem; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .what, .card p { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .why { color: #9ba6ff; font-size: 0.88rem; margin-bottom: 0.5rem; }
+    .news-item .source, .card .source { font-size: 0.82rem; margin-bottom: 0.3rem; }
+    a { color: #8f9bff; }
+    .check, .note { color: #9a9a9a; font-size: 0.8rem; }
+    .note { margin-bottom: 1rem; font-size: 0.88rem; }
+    code { background: #2a2a2a; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+    .tag { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #0f0f0f; }
+    .tag.now { background: #5fd69a; } .tag.try { background: #ffc266; } .tag.watch { background: #b5b5b5; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #9a9a9a; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">30 de diciembre de 2026</p>
+      <p>Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <div class="play">
+      <p class="label">La jugada del día</p>
+      <p>Instala Normativa Colombia MCP en Claude y úsalo para escribir la política de retracto de Formaluz y Pauliland, separando los productos de catálogo de los personalizados, porque la ley los trata distinto (noticia 2 y C1). Estimo 1 a 2 horas, y evita que discutas una devolución con un cliente sin tener la regla publicada.</p>
+    </div>
+
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+    <div class="news-item hot">
+      <h2>1. 🔥 storebound 0.9.2: tu agente prepara la publicación en Google Play y App Store</h2>
+      <p class="what">Es una herramienta MIT para Claude Code, Codex, Cursor y otros que compila, sube, llena fichas, capturas, precios y formularios, y te deja a ti el botón de enviar a revisión. Su comando <code>scan</code> busca motivos de rechazo en Gradle, manifiestos y ficha, con archivo y línea; esta versión suma una regla de Google Play para apps que muestran información del gobierno sin citar la fuente.</p>
+      <p class="why"><strong>Por qué importa:</strong> te quita la parte más tediosa de lanzar una app Android, y el <code>scan</code> ya sirve por sí solo antes de darle acceso a tu cuenta.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/storebound">npm</a> &bull; <a href="https://storebound.dev/">storebound</a></p>
+      <p class="check">Publicada el 30 dic a las 8:16 p. m. de Colombia; fecha, licencia y cambios confirmados en el paquete. Es un proyecto joven (octubre) y necesita credenciales de tus tiendas: dale permisos mínimos. No la probé.</p>
+    </div>
+    <div class="news-item hot">
+      <h2>2. 🔥 Normativa Colombia MCP 2.3: leyes, SIC y DIAN consultables desde Claude</h2>
+      <p class="what">Este servidor Apache-2.0 consulta en vivo fuentes oficiales: leyes y decretos, altas cortes, decisiones de la SIC, DIAN y Diario Oficial. La 2.3 agrega proyectos de ley y de decreto, descarga de documentos y una consulta de aranceles y requisitos para exportar a EE. UU., la UE, China, México o Brasil, o importar a Colombia.</p>
+      <p class="why"><strong>Por qué importa:</strong> tus agentes pueden citar la norma colombiana con enlace al redactar términos, políticas o reglas de negocio, en lugar de responder de memoria.</p>
+      <p class="source"><a href="https://github.com/Angelthebestone/Normativa-colombiana-MCP">GitHub</a> &bull; <a href="https://www.npmjs.com/package/normativa-colombia-mcp">npm</a></p>
+      <p class="check">Versiones 2.3.0 y 2.3.1 del 30 dic, confirmadas en npm y en su registro de cambios. El proyecto aclara que no es asesoría jurídica, que no deduce si una norma está vigente y que algunos portales fallan a ratos.</p>
+    </div>
+    <div class="news-item">
+      <h2>3. workflou dibuja cómo funciona de verdad una app escrita con IA</h2>
+      <p class="what">Lee el código y convierte procesos como registro o pago en diagramas en lenguaje sencillo; cada paso enlaza a las líneas que lo ejecutan. Cuesta USD 15 al mes en línea o USD 99 una sola vez como app de Mac con tu propio modelo, y solo ofrece una demo gratis.</p>
+      <p class="why"><strong>Por qué importa:</strong> muestra un nicho que ya cobra: entender y revisar lo que escribió el agente, no generar más código.</p>
+      <p class="source"><a href="https://www.producthunt.com/products/workflou">Product Hunt</a> &bull; <a href="https://huntmonitor.co/day/2026-12-30/">HuntMonitor</a></p>
+      <p class="check">En la lista de Product Hunt del 30 dic. Precios y funciones según resultados de búsqueda; no encontré opiniones independientes de usuarios.</p>
+    </div>
+
+    <div class="section-title">Innovación técnica con uso a corto plazo</div>
+    <div class="news-item hot">
+      <h2>4. 🔥 Fallow 4.2.0 avisa cuándo dudar antes de borrar código muerto</h2>
+      <p class="what">Este analizador MIT para TypeScript y JavaScript encuentra código muerto, duplicación y ciclos, y entrega los hallazgos en JSON para tu agente. Ahora marca los de baja confianza, guarda una copia antes de aplicar <code>fallow fix</code> y permite restaurarla; las reglas nuevas de base de datos son para Prisma y Drizzle.</p>
+      <p class="why"><strong>Por qué importa:</strong> es una forma gratuita y local de limpiar un proyecto escrito con agentes sin que la limpieza rompa algo que no puedas deshacer.</p>
+      <p class="source"><a href="https://github.com/fallow-rs/fallow/blob/main/CHANGELOG.md">Registro de cambios</a> &bull; <a href="https://www.npmjs.com/package/fallow">npm</a></p>
+      <p class="check">Publicada el 30 dic; cambios confirmados en su repositorio. Algunas reglas nuevas pueden hacer fallar tu CI al actualizar.</p>
+    </div>
+    <div class="news-item">
+      <h2>5. CPM-o Desktop: háblale a tu agente mientras trabaja, con el modelo de voz en tu Mac</h2>
+      <p class="what">OpenBMB ya permite instalar con un clic MiniCPM-o 5.5, un modelo abierto que escucha y habla a la vez, mientras Claude Code o Codex hacen la tarea larga en segundo plano. Pide un Mac con Apple Silicon, recomienda 32 GB de memoria y necesita unos 50 GB libres para la primera instalación.</p>
+      <p class="why"><strong>Por qué importa:</strong> separar una voz que siempre responde de un agente que trabaja aparte es un patrón útil para un coach o asistente móvil, aunque este modelo todavía no cabe en un teléfono común.</p>
+      <p class="source"><a href="https://github.com/OpenBMB/CPM-o-Desktop">GitHub</a> &bull; <a href="https://github.com/OpenBMB/CPM-o-Desktop/blob/main/docs/local-o55.md">Guía local</a></p>
+      <p class="check">Fecha y requisitos confirmados en su repositorio. Solo la voz corre en local: la tarea de fondo usa otro modelo. Una reseña lo describe como alfa temprana.</p>
+    </div>
+
+    <div class="section-title">Negocios y productos con IA</div>
+    <div class="news-item">
+      <h2>6. Bloodmotion: videos de producto a partir de HTML, sin navegador ni GPU</h2>
+      <p class="what">Convierte una página animada en MP4, WebM o GIF, e incluye una guía para que Claude Code escriba el video, revise imágenes fijas y lo renderice. Es Apache-2.0 y puede generar muchos videos desde una sola plantilla con textos distintos.</p>
+      <p class="why"><strong>Por qué importa:</strong> con una plantilla puedes sacar un video corto por producto o evento sin pagar por cada uno, siempre que te sirva animar fotos y texto.</p>
+      <p class="source"><a href="https://github.com/bikinmotion/bloodmotion">GitHub</a> &bull; <a href="https://www.producthunt.com/products/bloodmotion">Product Hunt</a> &bull; <a href="https://huntmonitor.co/day/2026-12-30/">HuntMonitor</a></p>
+      <p class="check">En la lista de Product Hunt del 30 dic; el código es de unos días antes. Dice ser casi 7 veces más rápido que HyperFrames, pero es su propia medición. WebGL no funciona en macOS, así que no sirve allí para escenas 3D.</p>
+    </div>
+    <div class="news-item">
+      <h2>7. Left on README calcula cuánto te habría costado tu agente a precio de API</h2>
+      <p class="what">Lee en tu equipo los historiales de Claude Code, Codex y otros cuatro agentes, y muestra tokens y costo por proyecto, modelo y mes, además de los servidores MCP que nunca usas. También señala las instrucciones que repites, para que las pases a tu <code>CLAUDE.md</code>.</p>
+      <p class="why"><strong>Por qué importa:</strong> con <code>npx left-on-readme bill</code> ves en qué proyecto se va tu uso y qué MCP puedes quitar.</p>
+      <p class="source"><a href="https://github.com/rajsb/left-on-readme">GitHub</a> &bull; <a href="https://www.npmjs.com/package/left-on-readme">npm</a></p>
+      <p class="check">Versión 1.0.2 del 30 dic, licencia MIT, para macOS y Linux. No sube datos, según su documentación. Si pagas suscripción, el costo es solo una referencia. Claude Code borra por defecto los chats con 30 días sin uso.</p>
+    </div>
+
+    <div class="section-title">Comercio y fabricación</div>
+    <div class="news-item">
+      <h2>8. El MCP para impresoras 3D corrige sus revisiones de voladizos, soportes y peso</h2>
+      <p class="what">mcp-3d-printer-server conecta Claude con impresoras Bambu Lab, Creality, Klipper, Prusa y otras, y trae un motor propio para diseñar y revisar piezas. La 1.2.117 detecta mejor voladizos suaves y tramos sin apoyo, revisa paredes en modo vaso que se abren demasiado y calcula si una pieza liviana se cae.</p>
+      <p class="why"><strong>Por qué importa:</strong> te da una segunda revisión automática antes de gastar filamento, sobre todo en piezas que generó una IA.</p>
+      <p class="source"><a href="https://github.com/DMontgomery40/mcp-3D-printer-server">GitHub</a> &bull; <a href="https://www.npmjs.com/package/mcp-3d-printer-server">npm</a></p>
+      <p class="check">Versiones 1.2.117 y 1.2.118 del 30 dic, licencia GPL-2.0, cambios confirmados en el paquete. El motor de diseño corre en macOS y Linux, no en Windows. Ocupa entre 500 y 850 MB.</p>
+    </div>
+    <p class="note">Ocho noticias pasaron el filtro. No encontré anuncios del día 30 sobre Claude, sports tech o salud, ni pagos en Colombia. La última versión de Claude Code en npm sigue siendo la 2.1.358.</p>
+
+    <div class="section-title">Contexto útil (no son noticias de IA de ayer)</div>
+    <div class="card">
+      <h3>C1. Retracto en ventas en línea: el catálogo sí, lo personalizado no</h3>
+      <p>El artículo 47 de la Ley 1480 da al comprador a distancia cinco días hábiles desde la entrega para retractarse. Exceptúa los bienes hechos según sus especificaciones o claramente personalizados. La Ley 2439 de 2024 fija un máximo de 15 días calendario para devolver el dinero. No encontré un criterio de la SIC que precise dónde empieza lo «claramente personalizado»; elegir un color del catálogo, por ejemplo, podría no bastar (es mi lectura, no la de la fuente).</p>
+      <p class="source"><a href="https://leyes.co/el_estatuto_del_consumidor/47.htm">Artículo 47</a> &bull; <a href="https://www.corteconstitucional.gov.co/relatoria/2026/c-192-26.htm">Sentencia C-192 de 2026</a> &bull; <a href="https://blog.alegra.com/colombia/derecho-de-retracto-en-colombia/">Alegra</a></p>
+      <p class="check">Leído en resultados de búsqueda; confirma el texto vigente antes de publicar tu política.</p>
+    </div>
+    <div class="card">
+      <h3>C2. Roban código de dos modelos Gemini 4 (reporte a la SEC, 29 dic)</h3>
+      <p>Un atacante usó la credencial de un empleado para copiar código desde un entorno de pruebas en la nube. Alphabet dice que no hay señales de acceso a datos de clientes ni de cambios en los modelos, y no aclara si se llevaron los pesos. No encontré ninguna acción recomendada para quienes usan la API de Gemini.</p>
+      <p class="source"><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">BleepingComputer</a> &bull; <a href="https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/">CyberScoop</a></p>
+    </div>
+    <div class="card">
+      <h3>C3. Recordatorio: la API de WhatsApp sube en Colombia el 1 de enero</h3>
+      <p>Los mensajes de utilidad, autenticación y servicio pasan de USD 0,0008 a USD 0,0020 cada uno; marketing sigue en USD 0,0125. Son tarifas de la API: la app de WhatsApp Business no cobra por mensaje, así que no te afecta si atiendes pedidos desde ella.</p>
+      <p class="source"><a href="https://wha.tools/blog/whatsapp-api-pricing-january-2027">wha.tools</a> &bull; <a href="https://monochat.ai/blog/whatsapp-rates-january-2027">Monochat</a></p>
+      <p class="check">Cifras de terceros que coinciden; no pude abrir la tabla oficial de Meta.</p>
+    </div>
+
+    <div class="section-title">Para mis proyectos</div>
+    <div class="card">
+      <h3>1. Formaluz y Pauliland · Noticia 2 y C1</h3>
+      <p><strong>Qué cambia:</strong> puedes redactar la política de devoluciones con el texto de la norma y decisiones de la SIC a la vista. Lo que salga del estudio de lámparas a medida probablemente entra en la excepción; el catálogo, no.</p>
+      <p><strong>Primer paso:</strong> ejecuta <code>claude mcp add normativa-colombia -- npx -y normativa-colombia-mcp@latest</code> y pide el artículo 47 de la Ley 1480 y casos de la SIC sobre productos personalizados, con enlaces.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 1 a 2 horas &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag now">Hacer ya</span></p>
+    </div>
+    <div class="card">
+      <h3>2. startLine · Noticia 4</h3>
+      <p><strong>Qué cambia:</strong> puedes limpiar lo que dejaron los agentes con copia de respaldo y sin pagar nada. Las reglas nuevas de base de datos no te cubren si guardas todo en Firestore.</p>
+      <p><strong>Primer paso:</strong> corre <code>npx fallow</code> en una rama aparte y revisa solo los archivos sin uso que no tengan la marca de baja confianza.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 1 hora para el diagnóstico, medio día para limpiar &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>3. Formaluz · Noticia 8</h3>
+      <p><strong>Qué cambia:</strong> puedes revisar voladizos y estabilidad antes de imprimir, tanto en diseños de tu estudio como en los de Claude 3D Builds. No encontré que revise calor ni seguridad eléctrica, así que eso sigue siendo tarea tuya.</p>
+      <p><strong>Primer paso:</strong> pásale una lámpara que ya imprimiste y que falló o necesitó soportes, y mira si detecta el problema; si no lo ve, descártalo.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 a 4 horas &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>4. Pauliland · Noticia 6</h3>
+      <p><strong>Qué cambia:</strong> una sola plantilla puede producir un video corto por producto para estados de WhatsApp o redes, con foto, nombre y precio.</p>
+      <p><strong>Primer paso:</strong> haz un video vertical de 10 segundos con tres productos y compara cuántos mensajes trae frente a una foto normal.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 a 3 horas &bull; <strong>Impacto:</strong> bajo a medio, sin datos que lo respalden todavía</p>
+      <p><span class="tag watch">Vigilar</span></p>
+    </div>
+
+    <div class="section-title">Oportunidades de emprendimiento</div>
+    <div class="card">
+      <p><strong>Hoy, ninguna.</strong> La más cercana sería un revisor de políticas para tiendas en línea colombianas, apoyado en la noticia 2. La consulta ya es gratuita, responder por un consejo legal equivocado es un riesgo serio y no encontré señales de que las tiendas pequeñas paguen por esto. Úsalo primero en tus dos marcas.</p>
+    </div>
+
+    <footer>
+      <p>Generado el 31/12/2026. La red de este entorno solo permitió consultar directamente npm, PyPI y archivos de GitHub; el resto se contrastó con resultados de búsqueda. No se instaló ni probó ninguna herramienta. Confirma en la fuente antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
