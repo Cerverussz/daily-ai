@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily AI Briefing - 31 de diciembre de 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #e0e0e0; line-height: 1.6; padding: 2rem 1rem; }
+    .container { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; border-bottom: 1px solid #2a2a2a; padding-bottom: 1.5rem; }
+    header h1 { font-size: 1.6rem; color: #fff; margin-bottom: 0.3rem; }
+    header p { color: #9a9a9a; font-size: 0.9rem; }
+    .section-title { font-size: 1.1rem; color: #8f9bff; text-transform: uppercase; letter-spacing: 1px; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #1e1e3a; }
+    .news-item, .card, .play { background: #1a1a1a; border-radius: 10px; padding: 1.2rem 1.4rem; margin-bottom: 1rem; border-left: 3px solid #333; overflow-wrap: anywhere; }
+    .news-item.hot { border-left-color: #ff6b35; }
+    .play { background: #16211b; border-left-color: #3fbf7f; }
+    .play .label { color: #5fd69a; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.4rem; }
+    .news-item h2, .card h3 { font-size: 1rem; color: #fff; margin-bottom: 0.5rem; }
+    .what, .card p { color: #ccc; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .why { color: #9ba6ff; font-size: 0.88rem; margin-bottom: 0.5rem; }
+    .news-item .source, .card .source { font-size: 0.82rem; margin-bottom: 0.3rem; }
+    a { color: #8f9bff; }
+    .check, .note { color: #9a9a9a; font-size: 0.8rem; }
+    .note { margin-bottom: 1rem; font-size: 0.88rem; }
+    code { background: #2a2a2a; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+    .tag { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: #0f0f0f; }
+    .tag.now { background: #5fd69a; } .tag.try { background: #ffc266; } .tag.watch { background: #b5b5b5; }
+    footer { text-align: center; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; color: #9a9a9a; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daily AI Briefing</h1>
+      <p class="date">31 de diciembre de 2026</p>
+      <p>Noticias filtradas para senior devs que construyen producto</p>
+    </header>
+
+    <div class="play">
+      <p class="label">La jugada del día</p>
+      <p>Arma un prototipo del pedido por WhatsApp de Pauliland con <code>create-whatsapp-app</code>, que simula la conversación en el navegador sin cuenta de Meta ni costo por mensaje (noticia 1). En unas 2 a 3 horas, según mi estimación, sabrás si automatizar los pedidos vale la pena antes de pagar por la API oficial.</p>
+    </div>
+
+    <div class="section-title">Aplicaciones profesionales de IA</div>
+    <div class="news-item hot">
+      <h2>1. 🔥 meta-cloud-api 4.0: crea y prueba un bot de WhatsApp sin cuenta de Meta</h2>
+      <p class="what">Es un SDK MIT en TypeScript para la API oficial de WhatsApp; su generador <code>create-whatsapp-app</code> arma un proyecto Next.js donde tú haces de cliente en el navegador, con una plantilla opcional de agente con Claude. La versión 4 exige Node.js 22 y elimina los manejadores de webhook por framework, que se reemplazan por uno solo.</p>
+      <p class="why"><strong>Por qué importa:</strong> puedes validar el flujo de venta completo antes de registrar un número, y según el proyecto el mismo código pasa luego a WhatsApp real.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/meta-cloud-api">npm: meta-cloud-api</a> &bull; <a href="https://www.npmjs.com/package/create-whatsapp-app">npm: create-whatsapp-app</a></p>
+      <p class="check">Versiones 4.0.0 y 0.4.0 del 31 dic, contenido confirmado en los paquetes. No es un producto de Meta. El módulo de pagos que anuncia es para India, no para Colombia. No lo probé.</p>
+    </div>
+    <div class="news-item hot">
+      <h2>2. 🔥 Appium MCP 3.28: tu agente prueba la app sin ver las contraseñas</h2>
+      <p class="what">Appium MCP deja que Claude u otro asistente maneje apps en Android y iOS, y genere pruebas. Ahora el modelo escribe un marcador como <code>{{secret:QA_PASSWORD}}</code> y el servidor pone el valor real justo antes de teclearlo; si luego aparece en un resultado, lo oculta.</p>
+      <p class="why"><strong>Por qué importa:</strong> quita un obstáculo para automatizar pruebas de flujos con inicio de sesión, aunque conviene seguir usando cuentas de prueba.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/appium-mcp">npm</a> &bull; <a href="https://github.com/appium/appium-mcp">GitHub</a></p>
+      <p class="check">Versión 3.28.0 del 31 dic, licencia Apache-2.0, confirmada en su registro de cambios. Las capturas y grabaciones de pantalla no se ocultan, y un servidor Appium remoto sí recibe el valor real.</p>
+    </div>
+    <div class="news-item hot">
+      <h2>3. 🔥 0security: agentes abiertos que buscan, prueban y corrigen fallas de seguridad</h2>
+      <p class="what">Revisa un repositorio o pull request, muestra la evidencia y escribe el arreglo en una rama; con Docker o Podman puede intentar el ataque en un contenedor aislado. También revisa apps con LLM, servidores MCP y la configuración de tus agentes de código, y usa el modelo que tú conectes.</p>
+      <p class="why"><strong>Por qué importa:</strong> intentar el ataque antes de reportarlo ayuda a separar las fallas reales del ruido, que es lo que más tiempo quita al revisar solo.</p>
+      <p class="source"><a href="https://www.producthunt.com/products/0security">Product Hunt</a> &bull; <a href="https://github.com/0sec-labs/0security">GitHub</a> &bull; <a href="https://huntmonitor.co/day/2026-12-31/">HuntMonitor</a></p>
+      <p class="check">Segundo en Product Hunt el 31 dic en el conteo que encontré; otra fuente fecha el lanzamiento el 30. Según resultados de búsqueda: sin modelo solo da pistas sin verificar, el núcleo es abierto y hay planes pagos. No encontré si revisa reglas de Firestore ni evaluaciones independientes.</p>
+    </div>
+
+    <div class="section-title">Innovación técnica con uso a corto plazo</div>
+    <div class="news-item">
+      <h2>4. Grok 5 sale en beta cerrada a USD 1 y USD 3 por millón de tokens</h2>
+      <p class="what">El nuevo modelo de la división de IA de SpaceX apunta a problemas difíciles de ingeniería, matemáticas y ciencia. El precio de beta sería la mitad del precio de lista: USD 2 de entrada y USD 6 de salida.</p>
+      <p class="why"><strong>Por qué importa:</strong> si el precio se mantiene, presiona a la baja el costo de los modelos grandes, pero todavía no puedes construir nada sobre él.</p>
+      <p class="source"><a href="https://www.datastudios.org/post/xai-grok-5-beta-api-pricing-1-input-3-output-576k-context">Data Studios</a> &bull; <a href="https://www.aipricing.guru/news/grok-5-beta-api-pricing-december-2026/">AI Pricing Guru</a></p>
+      <p class="check">Lanzado el 31 dic. Las fuentes coinciden en el precio, pero no en quién tiene acceso ni en el tamaño del contexto. No pude abrir la página oficial ni confirmar acceso desde Colombia.</p>
+    </div>
+    <div class="news-item">
+      <h2>5. Unsloth Creative Studio genera imagen, video y audio en tu equipo</h2>
+      <p class="what">Reúne modelos como FLUX, Qwen-Image, Wan y LTX en una app gratuita para Mac, Windows y Linux, y los ofrece por una API compatible con OpenAI. Funciona sin internet una vez descargados los modelos.</p>
+      <p class="why"><strong>Por qué importa:</strong> elimina el costo por imagen si ya tienes el equipo, pero cada modelo trae su propia licencia y no todas permiten uso comercial.</p>
+      <p class="source"><a href="https://unsloth.ai/creative">Unsloth</a> &bull; <a href="https://alphasignal.ai/news/unsloth-s-creative-studio-runs-image-video-and-audio-models-locally-for-free">AlphaSignal</a> &bull; <a href="https://theoyinbooke.substack.com/p/unsloth-studio-is-a-mac-app-now-i">Prueba en un Mac de 16 GB</a></p>
+      <p class="check">Publicado el 30 dic y en la lista de Product Hunt del 31; es beta. En una prueba de terceros con 16 GB, Unsloth se negó a cargar FLUX.2-klein por falta de memoria.</p>
+    </div>
+
+    <div class="section-title">Sports tech, salud y bienestar</div>
+    <div class="news-item">
+      <h2>6. garmin-mcp-app ya crea rutas en Garmin a partir de un archivo GPX</h2>
+      <p class="what">Este servidor MIT conecta tus datos de Garmin con Claude y ChatGPT: resumen diario, tendencias, plan semanal y entrenamientos que quedan en tu calendario. La 0.19 permite crear, listar y borrar rutas para navegar con el reloj.</p>
+      <p class="why"><strong>Por qué importa:</strong> muestra un flujo completo que tus usuarios van a esperar: de la ruta del evento al reloj, y del dato al entrenamiento.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/garmin-mcp-app">npm</a> &bull; <a href="https://github.com/chenhunghan/garmin-mcp-app">GitHub</a></p>
+      <p class="check">Versiones 0.19.0 a 0.19.3 del 31 dic, confirmadas en el paquete. Usa la API no oficial de Garmin: el propio autor advierte que puede fallar y que podría ir contra los términos. Sirve como referencia o para uso personal, no como base de un producto.</p>
+    </div>
+
+    <div class="section-title">Comercio y fabricación</div>
+    <div class="news-item hot">
+      <h2>7. 🔥 Baileys 7.4.0 corrige una fuga de memoria del servidor en mensajes de WhatsApp</h2>
+      <p class="what">Baileys es la librería no oficial que usan muchos bots de WhatsApp. Un dato mal formado enviado por otra persona podía hacer que restos de la memoria del proceso salieran dentro de un mensaje; afecta a la 7.3.1 y a las versiones anteriores que probaron sus autores.</p>
+      <p class="why"><strong>Por qué importa:</strong> si un bot o servicio tuyo la usa, aunque sea por debajo, esa memoria podría incluir datos sensibles y conviene actualizar ya.</p>
+      <p class="source"><a href="https://github.com/WhiskeySockets/Baileys/releases/tag/v7.4.0">Notas de la versión</a> &bull; <a href="https://baileys.wiki/release-notes/v7-4-0">Baileys Wiki</a> &bull; <a href="https://www.npmjs.com/package/baileys">npm</a></p>
+      <p class="check">Fecha confirmada en npm (31 dic); la falla, según las notas de la versión vistas en búsqueda. El riesgo aparece si reenvías miniaturas o contenido de otros. Lo de «datos sensibles» es mi lectura. Además, usar librerías no oficiales puede costarte el número.</p>
+    </div>
+    <div class="news-item">
+      <h2>8. Barro 0.4.0: tu agente modela piezas que encajan sobre un STL que ya tienes</h2>
+      <p class="what">Barro es un motor Apache-2.0 con MCP para modelar formas orgánicas e imprimirlas en 3D: el agente escribe un guion corto, mira las vistas, mide y exporta 3MF o STL. Ahora puede leer una malla existente, crear una pieza a su medida y calcular la holgura en milímetros.</p>
+      <p class="why"><strong>Por qué importa:</strong> ajustar un accesorio a un modelo ajeno suele exigir CAD manual, y aquí el agente puede medir en vez de adivinar.</p>
+      <p class="source"><a href="https://www.npmjs.com/package/barro-mcp">npm</a> &bull; <a href="https://github.com/Hekxagonal/barro">GitHub</a></p>
+      <p class="check">Versión del 31 dic, confirmada en el paquete. El proyecto tiene diez días en npm y no encontré reseñas. Corre en Windows, Linux y macOS. Su guía recomienda 0,2 a 0,4 mm de holgura en piezas que se deslizan.</p>
+    </div>
+    <p class="note">Ocho noticias pasaron el filtro. No encontré anuncios del día 31 sobre Claude, historias de founders con datos verificables ni pagos en Colombia. La última versión de Claude Code sigue siendo la 2.1.358, del 24 de diciembre.</p>
+
+    <div class="section-title">Contexto útil (no son noticias de ayer)</div>
+    <div class="card">
+      <h3>C1. El uso doble de Claude termina este domingo 3 de enero a las 7:00 p. m.</h3>
+      <p>Aplica a los planes Pro, Max, Ultra, Team y Enterprise por asiento, también en Claude Code, sin activar nada. No cubre la API ni los créditos de uso.</p>
+      <p class="source"><a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">Centro de ayuda de Claude</a></p>
+      <p class="check">La fuente dice 4:00 p. m. del Pacífico; la conversión a hora de Colombia es mía.</p>
+    </div>
+    <div class="card">
+      <h3>C2. Hoy entra en vigor el alza de la API de WhatsApp en Colombia</h3>
+      <p>Los mensajes de utilidad, autenticación y servicio pasan de USD 0,0008 a USD 0,0020; marketing sigue en USD 0,0125. La app de WhatsApp Business no cobra por mensaje.</p>
+      <p class="source"><a href="https://www.chattigo.com/en/blog/whatsapp-business-api-rates-2027/">Chattigo</a> &bull; <a href="https://www.swarmhit.com/blog/whatsapp-business-api-pricing">Swarmhit</a></p>
+      <p class="check">Cifras de terceros que coinciden; no pude abrir la tabla oficial de Meta.</p>
+    </div>
+
+    <div class="section-title">Para mis proyectos</div>
+    <div class="card">
+      <h3>1. Pauliland · Noticia 1</h3>
+      <p><strong>Qué cambia:</strong> puedes probar gratis un pedido completo (producto, color, dirección, forma de pago) y ver dónde se traba, antes de decidir si dejas la app normal. Con la tarifa nueva, 1.000 mensajes de servicio cobrados costarían unos USD 2; es mi cálculo y no incluye mensajes de marketing ni el modelo de IA.</p>
+      <p><strong>Primer paso:</strong> ejecuta <code>npm create whatsapp-app@latest pauliland-bot</code> y programa en <code>lib/bot.ts</code> el pedido de tus tres productos más vendidos.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 a 3 horas &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag now">Hacer ya</span></p>
+    </div>
+    <div class="card">
+      <h3>2. startLine · Noticia 3</h3>
+      <p><strong>Qué cambia:</strong> tienes otra forma gratuita, salvo el modelo, de buscar fallas antes de manejar más datos de deportistas con Garmin. No des por cubiertas las reglas de Firestore: revísalas aparte.</p>
+      <p><strong>Primer paso:</strong> lee su instalador, córrelo en un contenedor sobre una copia del repositorio sin archivos <code>.env</code> y verifica a mano los tres primeros hallazgos.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 a 4 horas, más el costo del modelo &bull; <strong>Impacto:</strong> medio a alto si encuentra algo real</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>3. startLine · Noticia 6</h3>
+      <p><strong>Qué cambia:</strong> «la ruta del evento en tu reloj» es una función concreta para tu propuesta de Garmin. No depende de datos de Strava y puedes empezar sin integración, con un GPX descargable.</p>
+      <p><strong>Primer paso:</strong> agrega un botón para descargar el GPX en la página de un evento y pregúntale a Garmin si su programa oficial te permitiría enviar la ruta directo al reloj.</p>
+      <p><strong>Esfuerzo (estimado):</strong> medio día si ya tienes los GPX &bull; <strong>Impacto:</strong> medio</p>
+      <p><span class="tag try">Probar</span></p>
+    </div>
+    <div class="card">
+      <h3>4. Pauliland · Noticia 8</h3>
+      <p><strong>Qué cambia:</strong> podrías pedirle a tu agente un accesorio que encaje en una figura que ya vendes, sin rediseñarla. Su guía apunta a figuras de estilo caricatura, así que lo veo menos útil para las lámparas de Formaluz.</p>
+      <p><strong>Primer paso:</strong> dale un STL tuyo, pide una base que encaje con 0,3 mm de holgura e imprímela.</p>
+      <p><strong>Esfuerzo (estimado):</strong> 2 horas más la impresión &bull; <strong>Impacto:</strong> bajo a medio</p>
+      <p><span class="tag watch">Vigilar</span></p>
+    </div>
+
+    <div class="section-title">Oportunidades de emprendimiento</div>
+    <div class="card">
+      <p><strong>Hoy, ninguna.</strong> La más cercana sería vender bots de pedidos por WhatsApp a tiendas pequeñas, apoyada en la noticia 1. La descarto porque ya hay oferta local con cobros por Bre-B, Nequi o PSE, como <a href="https://workflow-copilot.com/">Workflow Copilot</a>, <a href="https://seler.cloud/">Seler</a> y <a href="https://integrapay.com.co/">IntegraPay</a>, y no encontré un hueco claro que justifique quitarle tiempo a startLine. Si el prototipo de Pauliland te ahorra trabajo real, ahí tendrás un dato propio para reconsiderarlo.</p>
+    </div>
+
+    <footer>
+      <p>Generado el 01/01/2027. La red de este entorno no permitió abrir la mayoría de los sitios: los paquetes de npm y la documentación de Claude Code se consultaron directamente; el resto se contrastó con resultados de búsqueda. No se probó ninguna herramienta. Confirma en la fuente antes de decidir.</p>
+    </footer>
+  </div>
+</body>
+</html>
